@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161820">
+  <title>Технологии — Александр Селютин</title>
+  <meta name="description" content="Технологии Александра Селютина по направлениям разработки.">
+  <link rel="alternate" hreflang="en" href="en/technologies.html?lang=en">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <script src="language.js"></script>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <a class="skip" href="#main">К основному содержимому</a>
+  <header class="masthead"><div class="wrap mast-inner">
+    <nav class="menu" aria-label="Страницы сайта">
+      <a href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20v-1a7.5 6 0 0 1 15 0v1"/></svg><span>Обо мне</span></a>
+      <a href="career.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3 12c5 3 13 3 18 0m-9-.5V15"/></svg><span>Карьера</span></a>
+      <a href="technologies.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg><span>Технологии</span></a>
+      <a href="projects.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7V5.5A1.5 1.5 0 0 1 4.5 4h5l2 3h8A1.5 1.5 0 0 1 21 8.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5V7Z"/></svg><span>Проекты</span></a>
+      <a href="articles.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.5C9.4 4.5 6 4 3 4.8v14c3-.8 6.4-.3 9 1.7 2.6-2 6-2.5 9-1.7v-14c-3-.8-6.4-.3-9 1.7Zm0 0v14"/></svg><span>Статьи</span></a>
+    </nav>
+    <div class="preferences"><nav class="languages" aria-label="Язык сайта"><a href="technologies.html?lang=ru" data-language="ru" hreflang="ru" lang="ru" title="Русский" aria-label="Русский" aria-current="true"><svg class="flag" width="20" height="14" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#2458ab" d="M0 6.7h30v6.6H0z"/><path fill="#e64b46" d="M0 13.3h30V20H0z"/></svg>RU</a><a href="en/technologies.html?lang=en" data-language="en" hreflang="en" lang="en" title="English" aria-label="English"><svg class="flag" width="20" height="14" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#233e83" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20m0-20L0 20"/><path stroke="#c93449" stroke-width="1.5" d="m0 0 30 20m0-20L0 20"/><path stroke="#fff" stroke-width="7" d="M15 0v20M0 10h30"/><path stroke="#c93449" stroke-width="4" d="M15 0v20M0 10h30"/></svg>EN</a></nav><div class="themes" role="group" aria-label="Тема оформления" hidden><button type="button" data-theme-choice="auto" aria-label="Тема браузера" title="Тема браузера" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3m-4 0h8"/></svg></button><button type="button" data-theme-choice="light" aria-label="Светлая тема" title="Светлая тема" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg></button><button type="button" data-theme-choice="dark" aria-label="Тёмная тема" title="Тёмная тема" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 14.2A8.8 8.8 0 0 1 9.8 3.3 8.8 8.8 0 1 0 20.7 14.2Z"/></svg></button></div></div>
+  </div></header>
+  <main class="wrap inner-page" id="main">
+    <div class="page-intro"><h1 id="tech-title">Технологии</h1></div>
+    <div class="tech-stack">
+    <dl>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10h12v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zm12 1h2a2.5 2.5 0 0 1 0 5h-2M3 21h16M8 7c-2-2 2-2 0-5m4 5c-2-2 2-2 0-5"/></svg><span>JVM-стек</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>Java</li>
+            <li>Kotlin</li>
+            <li>Java Multithreading</li>
+            <li>Spring Framework</li>
+            <li>Spring Boot</li>
+            <li>Spring Cloud</li>
+            <li>Spring Security</li>
+            <li>Hibernate</li>
+            <li>Jetty</li>
+            <li>Hystrix</li>
+            <li>JasperReports</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>СУБД и SQL</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>PostgreSQL</li>
+            <li>Oracle Database</li>
+            <li>Oracle PL/SQL</li>
+            <li>Microsoft SQL Server</li>
+            <li>SQL</li>
+            <li>MongoDB</li>
+            <li>Redis</li>
+            <li>Tarantool</li>
+            <li>Couchbase</li>
+            <li>Amazon DynamoDB</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="9" width="6" height="6" rx="1.5"/><rect x="15.5" y="3" width="6" height="6" rx="1.5"/><rect x="15.5" y="15" width="6" height="6" rx="1.5"/><path d="M8.5 12H12m3.5-6H14a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1.5"/></svg><span>API и интеграции</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>REST API</li>
+            <li>OpenAPI</li>
+            <li>FIX</li>
+            <li>Apache Camel</li>
+            <li>Apache Kafka</li>
+            <li>IBM MQ</li>
+            <li>Camunda</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 18.5a5 5 0 1 1 .2-10A6.5 6.5 0 0 1 20 10.1a4.4 4.4 0 0 1-1.5 8.4z"/></svg><span>Облако и контейнеры</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>AWS</li>
+            <li>Amazon RDS</li>
+            <li>AWS CloudFormation</li>
+            <li>LocalStack</li>
+            <li>Docker</li>
+            <li>Kubernetes</li>
+            <li>OpenShift</li>
+            <li>Istio</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 7.5v9M18 9.5V11a3 3 0 0 1-3 3h-5a4 4 0 0 0-4 4"/></svg><span>DevOps и CI/CD</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>Linux</li>
+            <li>Git</li>
+            <li>Maven</li>
+            <li>Jenkins</li>
+            <li>GitHub Actions</li>
+            <li>Ansible</li>
+            <li>Renovate</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M5.5 11h2.3l1.5-3.5 2.3 6 1.7-3H16"/></svg><span>Поиск и мониторинг</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>Elasticsearch</li>
+            <li>Apache Lucene</li>
+            <li>ELK Stack</li>
+            <li>Prometheus</li>
+            <li>Grafana</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 4 8 8m-6-6L4.1 15.9a3 3 0 0 0 4.2 4.2L18.2 10M8 12h8"/></svg><span>Тестирование</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>JUnit 5</li>
+            <li>TestNG</li>
+            <li>Cucumber</li>
+            <li>pytest</li>
+            <li>JMeter</li>
+            <li>Vitest</li>
+            <li>happy-dom</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5 20 6v5.5c0 4.8-3.5 8-8 10-4.5-2-8-5.2-8-10V6z"/><path d="m8.5 11.8 2.3 2.3 4.7-5"/></svg><span>Качество кода</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>SonarQube</li>
+            <li>jpeek</li>
+            <li>mypy</li>
+            <li>ESLint</li>
+            <li>Prettier</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 3.5v17h17M8 16v-4m5 4V8m5 8V5"/></svg><span>Прикладная разработка и анализ данных</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>Python</li>
+            <li>C#</li>
+            <li>Flask</li>
+            <li>Pydantic</li>
+            <li>U-Net</li>
+            <li>DICOM</li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 7h11c2 0 3 1.5 3.5 4l1 5c.6 3.3-2.5 4.7-4.5 2.5l-2.4-2.7H9l-2.5 2.7C4.4 20.7 1.4 19.3 2 16l1-5c.5-2.5 1.6-4 3.5-4Z"/><path d="M7.5 9.5V14m-2.2-2.3h4.4M16 12h.02m2-2h.02" stroke-width="2"/></svg><span>Веб и браузерные игры</span></dt>
+        <dd>
+          <ul class="tech-chips">
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>Phaser</li>
+            <li>Vite</li>
+            <li>Yandex Games SDK</li>
+          </ul>
+        </dd>
+      </div>
+    </dl>
+    </div>
+  </main>
+  <footer><div class="wrap"><a class="signature" href="index.html">Александр Селютин</a><div class="footer-links"><a class="inline-link to-career" href="career.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3 12c5 3 13 3 18 0m-9-.5V15"/></svg><span>Карьера</span></a><a class="inline-link" href="https://t.me/mr_galua"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 3 2.5 10.4l6.3 2.4L17 7.5l-6.4 6.7.2 4.7 2.9-2.7 4.2 3L21 3Z"/></svg><span>Telegram</span></a><a class="inline-link" href="https://github.com/selutin99"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7m12 5v-3.1a2.7 2.7 0 0 0-.8-2.1c2.8-.3 5.8-1.4 5.8-6.3a5 5 0 0 0-1.3-3.4 4.7 4.7 0 0 0-.1-3.4s-1.1-.4-3.6 1.3a12.3 12.3 0 0 0-6 0C6.5 2.6 5.4 3 5.4 3a4.7 4.7 0 0 0-.1 3.4A5 5 0 0 0 4 9.8c0 4.9 3 6 5.8 6.3a2.7 2.7 0 0 0-.8 2.1v3.1"/></svg><span>GitHub</span></a><a class="inline-link" href="https://orcid.org/0000-0002-3949-949X"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="16" r="2.4"/><circle cx="17.5" cy="12.5" r="2"/><circle cx="11" cy="5.5" r="2.4"/><path d="m8.7 13.6 1.7-5.8m2.5-.7 3.3 3.8m-1 2.4-5 1.8"/></svg><span>ORCID</span></a></div></div></footer>
+</body>
+</html>
