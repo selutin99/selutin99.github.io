@@ -1,0 +1,150 @@
+[
+  {
+    "label": {
+      "ru": "JVM-стек",
+      "en": "JVM stack"
+    },
+    "icon": "code",
+    "technologies": [
+      "Java",
+      "Kotlin",
+      "Java Multithreading",
+      "Spring Framework",
+      "Spring Boot",
+      "Spring Cloud",
+      "Spring Security",
+      "Hibernate",
+      "Jetty",
+      "Hystrix",
+      "JasperReports"
+    ]
+  },
+  {
+    "label": {
+      "ru": "СУБД и SQL",
+      "en": "DBMS & SQL"
+    },
+    "icon": "database",
+    "technologies": [
+      "PostgreSQL",
+      "Oracle Database",
+      "Oracle PL/SQL",
+      "Microsoft SQL Server",
+      "SQL",
+      "MongoDB",
+      "Redis",
+      "Tarantool",
+      "Couchbase",
+      "Amazon DynamoDB"
+    ]
+  },
+  {
+    "label": {
+      "ru": "API и интеграции",
+      "en": "APIs and integration"
+    },
+    "icon": "integration",
+    "technologies": [
+      "REST API",
+      "OpenAPI",
+      "FIX",
+      "Apache Camel",
+      "Apache Kafka",
+      "IBM MQ",
+      "Camunda"
+    ]
+  },
+  {
+    "label": {
+      "ru": "Облако и контейнеры",
+      "en": "Cloud and containers"
+    },
+    "icon": "cloud",
+    "technologies": [
+      "AWS",
+      "Amazon RDS",
+      "AWS CloudFormation",
+      "LocalStack",
+      "Docker",
+      "Kubernetes",
+      "OpenShift",
+      "Istio"
+    ]
+  },
+  {
+    "label": {
+      "ru": "DevOps и CI/CD",
+      "en": "DevOps and CI/CD"
+    },
+    "icon": "branch",
+    "technologies": [
+      "Linux",
+      "Git",
+      "Maven",
+      "Jenkins",
+      "GitHub Actions",
+      "Ansible",
+      "Renovate"
+    ]
+  },
+  {
+    "label": {
+      "ru": "Поиск и мониторинг",
+      "en": "Search and monitoring"
+    },
+    "icon": "activity",
+    "technologies": [
+      "Elasticsearch",
+      "Apache Lucene",
+      "ELK Stack",
+      "Prometheus",
+      "Grafana"
+    ]
+  },
+  {
+    "label": {
+      "ru": "Тестирование",
+      "en": "Testing"
+    },
+    "icon": "test-tube",
+    "technologies": [
+      "JUnit 5",
+      "TestNG",
+      "Cucumber",
+      "pytest",
+      "JMeter",
+      "Vitest",
+      "happy-dom"
+    ]
+  },
+  {
+    "label": {
+      "ru": "Качество кода",
+      "en": "Code quality"
+    },
+    "icon": "shield",
+    "technologies": ["SonarQube", "jpeek", "mypy", "ESLint", "Prettier"]
+  },
+  {
+    "label": {
+      "ru": "Прикладная разработка и анализ данных",
+      "en": "Application development and data analysis"
+    },
+    "icon": "bar-chart",
+    "technologies": ["Python", "C#", "Flask", "Pydantic", "U-Net", "DICOM"]
+  },
+  {
+    "label": {
+      "ru": "Веб и браузерные игры",
+      "en": "Web and browser games"
+    },
+    "icon": "gamepad",
+    "technologies": [
+      "JavaScript",
+      "TypeScript",
+      "Phaser",
+      "Vite",
+      "Yandex Games SDK"
+    ]
+  }
+]

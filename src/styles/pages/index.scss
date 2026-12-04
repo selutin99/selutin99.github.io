@@ -1,0 +1,76 @@
+.home {
+  max-width: 55rem;
+  padding-block: clamp(2.2rem, 5vw, 4.8rem);
+}
+
+.profile-head {
+  display: grid;
+  grid-template-columns: clamp(6.5rem, 11vw, 9.5rem) 1fr;
+  align-items: center;
+  gap: clamp(1.1rem, 3vw, 2.45rem);
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 1.15rem;
+}
+
+.profile h1 {
+  font-size: clamp(2.05rem, 4vw, 3.4rem);
+}
+
+.role {
+  margin-top: 0.55rem;
+  font-size: clamp(1rem, 1.7vw, 1.17rem);
+  font-weight: 540;
+}
+
+.location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.location .icon {
+  width: 0.96rem;
+  height: 0.96rem;
+}
+
+.profile-description {
+  border-top: 1px solid var(--line);
+  padding-top: 1.45rem;
+  color: var(--ink);
+  font-size: clamp(1rem, 1.4vw, 1.07rem);
+  line-height: 1.73;
+}
+
+.profile-description p + p {
+  margin-top: 1rem;
+}
+
+@media (width <= 31rem) {
+  .profile-head {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0.8rem;
+  }
+
+  .profile h1 {
+    font-size: clamp(1.6rem, 6.6vw, 2.1rem);
+  }
+
+  .portrait {
+    border-radius: 0.85rem;
+  }
+
+  .role {
+    margin-top: 0.35rem;
+    font-size: 0.94rem;
+  }
+}

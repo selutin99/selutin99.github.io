@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.idea/
+.DS_Store
+*.local
+*.log
+
+# Generated entry points for bookmarks to the original local site.
+/*.html
+/en/*.html

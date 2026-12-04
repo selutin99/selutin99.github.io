@@ -1,0 +1,74 @@
+{
+  "telegram": {
+    "label": "Telegram",
+    "url": "https://t.me/mr_galua",
+    "icon": "telegram"
+  },
+  "hh": {
+    "label": "hh.ru",
+    "url": "https://saratov.hh.ru/resume/7dce73d2ff057c39b80039ed1f6f7a6767324c",
+    "icon": "hh"
+  },
+  "github": {
+    "label": "GitHub",
+    "url": "https://github.com/selutin99",
+    "icon": "github"
+  },
+  "linkedin": {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/alexander-selyutin-java/",
+    "icon": "linkedin"
+  },
+  "habr": {
+    "label": {
+      "ru": "Хабр",
+      "en": "Habr"
+    },
+    "url": "https://habr.com/ru/users/galua/articles/",
+    "icon": "habr"
+  },
+  "habrCareer": {
+    "label": {
+      "ru": "Хабр Карьера",
+      "en": "Habr Career"
+    },
+    "url": "https://career.habr.com/selutin99",
+    "icon": "briefcase"
+  },
+  "institute": {
+    "label": {
+      "ru": "ИПТМУ РАН",
+      "en": "IPMC RAS"
+    },
+    "url": "https://iptmuran.ru/personality/селютин-александр-дмитриевич/",
+    "icon": "institute",
+    "title": {
+      "ru": "Институт проблем точной механики и управления РАН",
+      "en": "Institute of Precision Mechanics and Control, Russian Academy of Sciences"
+    },
+    "hreflang": "ru"
+  },
+  "orcid": {
+    "label": "ORCID",
+    "url": "https://orcid.org/0000-0002-3949-949X",
+    "icon": "orcid"
+  },
+  "scopus": {
+    "label": "Scopus",
+    "url": "https://www.scopus.com/authid/detail.uri?authorId=57821992100",
+    "icon": "search"
+  },
+  "wos": {
+    "label": "Web of Science",
+    "url": "https://publons.com/researcher/PLR-9288-2026",
+    "icon": "globe"
+  },
+  "elibrary": {
+    "label": {
+      "ru": "eLIBRARY.RU · РИНЦ",
+      "en": "eLIBRARY.RU"
+    },
+    "url": "https://elibrary.ru/author_profile.asp?id=1187175",
+    "icon": "books"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "name": {
+    "ru": "Александр Селютин",
+    "en": "Alexander Selyutin"
+  },
+  "skip": {
+    "ru": "К основному содержимому",
+    "en": "Skip to content"
+  },
+  "navigationLabel": {
+    "ru": "Страницы сайта",
+    "en": "Main navigation"
+  },
+  "pages": [
+    {
+      "id": "index",
+      "label": {
+        "ru": "Обо мне",
+        "en": "About"
+      },
+      "icon": "user",
+      "title": {
+        "ru": "Александр Селютин — личный сайт",
+        "en": "Alexander Selyutin — personal website"
+      },
+      "description": {
+        "ru": "Разработка, исследования, преподавание и игры. Карьера и контакты Александра Селютина.",
+        "en": "Software engineering, research, teaching and browser games. Career and contact details for Alexander Selyutin."
+      }
+    },
+    {
+      "id": "career",
+      "label": {
+        "ru": "Карьера",
+        "en": "Career"
+      },
+      "icon": "briefcase",
+      "title": {
+        "ru": "Карьера — Александр Селютин",
+        "en": "Career — Alexander Selyutin"
+      },
+      "description": {
+        "ru": "Опыт работы Александра Селютина в Java-разработке.",
+        "en": "Alexander Selyutin’s professional experience in Java development."
+      },
+      "script": "experience"
+    },
+    {
+      "id": "technologies",
+      "label": {
+        "ru": "Технологии",
+        "en": "Technologies"
+      },
+      "icon": "layers",
+      "title": {
+        "ru": "Технологии — Александр Селютин",
+        "en": "Technologies — Alexander Selyutin"
+      },
+      "description": {
+        "ru": "Технологии Александра Селютина по направлениям разработки.",
+        "en": "Alexander Selyutin’s technology stack, grouped by field."
+      }
+    },
+    {
+      "id": "projects",
+      "label": {
+        "ru": "Проекты",
+        "en": "Projects"
+      },
+      "icon": "projects",
+      "title": {
+        "ru": "Проекты — Александр Селютин",
+        "en": "Projects — Alexander Selyutin"
+      },
+      "description": {
+        "ru": "lumbar-spine для анализа МРТ, курсы galua-study на Stepik и игры galua-gameforge.",
+        "en": "lumbar-spine for MRI analysis, galua-study courses on Stepik and galua-gameforge games."
+      }
+    },
+    {
+      "id": "articles",
+      "label": {
+        "ru": "Статьи",
+        "en": "Articles"
+      },
+      "icon": "articles",
+      "title": {
+        "ru": "Статьи — Александр Селютин",
+        "en": "Articles — Alexander Selyutin"
+      },
+      "description": {
+        "ru": "Научные публикации и статьи Александра Селютина на Хабре с прямыми ссылками на оригиналы.",
+        "en": "Research publications and Habr articles by Alexander Selyutin, with links to the originals."
+      },
+      "script": "publications"
+    }
+  ],
+  "languageLabel": {
+    "ru": "Язык сайта",
+    "en": "Site language"
+  },
+  "themeLabel": {
+    "ru": "Тема оформления",
+    "en": "Color theme"
+  },
+  "themes": [
+    {
+      "id": "auto",
+      "label": {
+        "ru": "Тема браузера",
+        "en": "Use browser theme"
+      },
+      "icon": "monitor"
+    },
+    {
+      "id": "light",
+      "label": {
+        "ru": "Светлая тема",
+        "en": "Light theme"
+      },
+      "icon": "sun"
+    },
+    {
+      "id": "dark",
+      "label": {
+        "ru": "Тёмная тема",
+        "en": "Dark theme"
+      },
+      "icon": "moon"
+    }
+  ],
+  "researchTitle": {
+    "ru": "Научные профили",
+    "en": "Research profiles"
+  },
+  "socialLinks": ["telegram", "hh", "github", "linkedin", "habr", "habrCareer"],
+  "researchLinks": ["institute", "orcid", "scopus", "wos", "elibrary"],
+  "backToTop": {
+    "ru": "Наверх",
+    "en": "Back to top"
+  }
+}

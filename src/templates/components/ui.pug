@@ -1,0 +1,17 @@
+mixin icon(name, flag = false)
+  svg(class=flag ? "flag" : "icon" viewBox=flag ? "0 0 30 20" : "0 0 24 24" aria-hidden="true" focusable="false")
+    use(href="#icon-" + name)
+
+mixin resourceLink(link)
+  a.inline-link(href=link.url title=link.title hreflang=link.hreflang)
+    +icon(link.icon)
+    span= link.label
+
+mixin chips(items)
+  ul.tech-chips
+    each item in items
+      li= item
+
+mixin intro(id)
+  .page-intro
+    h1(id=id)= page.label

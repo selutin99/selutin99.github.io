@@ -1,0 +1,20 @@
+extends ../layout
+
+block main
+  main.wrap.home#main
+    section.profile(aria-labelledby="name")
+      .profile-head
+        img.portrait(src=assets + "images/alexander-selyutin.jpg" alt=site.name width="460" height="460")
+        div
+          h1#name= site.name
+          p.role= content.role
+          span.location
+            +icon("pin")
+            = content.location
+      nav.profile-links(aria-label=content.contactsTitle)
+        each key in site.socialLinks
+          +resourceLink(links[key])
+      include ../components/research-profiles
+      .profile-description
+        each paragraph in content.paragraphs
+          p= paragraph

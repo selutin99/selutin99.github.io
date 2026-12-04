@@ -1,0 +1,141 @@
+{
+  "medical": {
+    "name": "lumbar-spine",
+    "url": "https://github.com/lumbar-spine",
+    "title": {
+      "ru": "lumbar-spine на GitHub",
+      "en": "lumbar-spine on GitHub"
+    },
+    "image": "lumbar-spine.png",
+    "description": {
+      "ru": "Разработал программу для анализа МРТ поясничного отдела позвоночника. Нейросеть выделяет межпозвоночные диски, чтобы рентгенолог мог оценить их состояние.",
+      "en": "I developed software for analyzing lumbar spine MRI scans. A neural network segments the intervertebral discs so a radiologist can assess their condition."
+    },
+    "historyTitle": {
+      "ru": "История проекта",
+      "en": "Project history"
+    },
+    "history": [
+      {
+        "label": {
+          "ru": "Грант «УМНИК» № 16252ГУ/2021",
+          "en": "UMNIK grant No. 16252ГУ/2021"
+        },
+        "url": "https://fasie.ru/programs/programma-umnik/",
+        "icon": "medal"
+      },
+      {
+        "label": {
+          "ru": "«УМНИК Нейронет: стоило ли ввязываться» на Хабре",
+          "en": "My article about the UMNIK grant on Habr"
+        },
+        "url": "https://habr.com/ru/articles/767544/",
+        "icon": "book"
+      }
+    ],
+    "stepsLabel": {
+      "ru": "Как работает программа",
+      "en": "How it works"
+    },
+    "steps": [
+      {
+        "label": {
+          "ru": "Снимок МРТ",
+          "en": "MRI scan"
+        },
+        "icon": "scan"
+      },
+      {
+        "label": {
+          "ru": "Сегментация",
+          "en": "Segmentation"
+        },
+        "icon": "layers"
+      },
+      {
+        "label": {
+          "ru": "Оценка дисков",
+          "en": "Disc assessment"
+        },
+        "icon": "chart"
+      }
+    ]
+  },
+  "study": {
+    "name": "galua-study",
+    "url": "https://github.com/galua-study",
+    "title": {
+      "ru": "galua-study на GitHub",
+      "en": "galua-study on GitHub"
+    },
+    "image": "galua-study.png",
+    "description": {
+      "ru": "На Stepik веду два практических курса для тех, кто пишет на Python. В одном разбираю типы и проверку данных, в другом мы собираем веб-приложение на Flask.",
+      "en": "I teach two hands-on courses on Stepik for Python developers. One explores types and data validation. In the other, we build a web application with Flask. Both courses are in Russian."
+    },
+    "courses": [
+      {
+        "label": {
+          "ru": "Типизированный Python",
+          "en": "Typed Python"
+        },
+        "detail": "mypy, generics, Pydantic",
+        "url": "https://stepik.org/course/294191/",
+        "image": "stepik-294191.png"
+      },
+      {
+        "label": {
+          "ru": "Flask: подробный курс веб-разработки",
+          "en": "Web Development with Flask"
+        },
+        "detail": {
+          "ru": "Базы данных, авторизация, REST API",
+          "en": "Databases, authentication, REST APIs"
+        },
+        "url": "https://stepik.org/course/307044/",
+        "image": "stepik-307044.png"
+      }
+    ]
+  },
+  "games": {
+    "name": "galua-gameforge",
+    "url": "https://github.com/galua-gameforge",
+    "title": {
+      "ru": "galua-gameforge на GitHub",
+      "en": "galua-gameforge on GitHub"
+    },
+    "image": "galua-gameforge.png",
+    "description": {
+      "ru": "Делаю игры для компьютера и телефона. В моей версии 2048 есть бонусы, в судоку — три уровня сложности, а в Blackjack: World Tour — путешествие по пяти локациям с виртуальными фишками.",
+      "en": "I make games for desktop and mobile. My take on 2048 adds bonuses, Sudoku offers three difficulty levels, and Blackjack: World Tour takes players through five destinations with virtual chips."
+    },
+    "play": {
+      "label": {
+        "ru": "Играть на Яндекс Играх",
+        "en": "Play on Yandex Games"
+      },
+      "url": "https://yandex.ru/games/developer/151126",
+      "icon": "gamepad"
+    },
+    "games": [
+      {
+        "label": {
+          "ru": "2048 с бонусами",
+          "en": "2048 Bonuses"
+        },
+        "image": "game-2048.png"
+      },
+      {
+        "label": {
+          "ru": "Судоку",
+          "en": "Sudoku"
+        },
+        "image": "game-sudoku.png"
+      },
+      {
+        "label": "Blackjack: World Tour",
+        "image": "game-blackjack.png"
+      }
+    ]
+  }
+}

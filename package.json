@@ -1,0 +1,42 @@
+{
+  "name": "aseliutin-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "build": "npm run typecheck && tsx scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "preview": "tsx scripts/preview.ts",
+    "lint": "eslint \"src/**/*.ts\" \"scripts/**/*.ts\" \"test/**/*.ts\" eslint.config.js && stylelint \"src/styles/**/*.scss\"",
+    "lint:fix": "eslint --fix \"src/**/*.ts\" \"scripts/**/*.ts\" \"test/**/*.ts\" eslint.config.js && stylelint --fix \"src/styles/**/*.scss\"",
+    "format": "prettier --write src scripts test .github README.md package.json tsconfig.json eslint.config.js .htmlvalidate.json .stylelintrc.json",
+    "format:check": "prettier --check src scripts test .github README.md package.json tsconfig.json eslint.config.js .htmlvalidate.json .stylelintrc.json",
+    "test": "tsx --test test/*.test.ts",
+    "validate": "html-validate \"dist/**/*.html\" && tsx scripts/check-links.ts",
+    "check": "npm run lint && npm run format:check && npm test && npm run build && npm run validate"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.7",
+    "@types/pug": "2.0.10",
+    "chokidar": "4.0.3",
+    "esbuild": "0.27.7",
+    "eslint": "10.16.0",
+    "globals": "16.5.0",
+    "html-validate": "10.17.1",
+    "linkedom": "0.18.15",
+    "prettier": "3.10.2",
+    "pug": "3.0.4",
+    "sass": "1.108.2",
+    "sirv": "3.0.2",
+    "stylelint": "16.26.1",
+    "stylelint-config-standard-scss": "15.0.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

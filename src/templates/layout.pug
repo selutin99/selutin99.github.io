@@ -1,0 +1,29 @@
+include components/ui
+
+doctype html
+html(lang=language)
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    meta(name="color-scheme" content="light dark")
+    meta(name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff")
+    meta(name="theme-color" media="(prefers-color-scheme: dark)" content="#161820")
+    title= page.title
+    meta(name="description" content=page.description)
+    link(rel="alternate" hreflang=alternate href=languageUrl(alternate))
+    link(rel="icon" href=assets + "images/monogram.svg" type="image/svg+xml")
+    script(src=assets + "js/language.js")
+    script(src=assets + "js/theme.js")
+    link(rel="stylesheet" href=assets + "css/common.css")
+    link(rel="stylesheet" href=assets + "css/" + page.id + ".css")
+    script(defer src=assets + "js/back-to-top.js")
+    if page.script
+      script(defer src=assets + "js/" + page.script + ".js")
+  body
+    a.skip(href="#main")= site.skip
+    include components/header
+    block main
+    a.back-to-top(href="#top")
+      +icon("arrow-up")
+      span= site.backToTop
+    include components/icons.svg

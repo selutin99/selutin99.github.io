@@ -1,0 +1,780 @@
+{
+  "filtersLabel": {
+    "ru": "Фильтр публикаций",
+    "en": "Publication filter"
+  },
+  "filters": [
+    {
+      "id": "all",
+      "label": {
+        "ru": "Все",
+        "en": "All"
+      },
+      "icon": "grid"
+    },
+    {
+      "id": "rinc",
+      "label": {
+        "ru": "РИНЦ",
+        "en": "RINTs"
+      },
+      "icon": "books"
+    },
+    {
+      "id": "vak",
+      "label": {
+        "ru": "ВАК",
+        "en": "VAK"
+      },
+      "icon": "award"
+    },
+    {
+      "id": "wos",
+      "label": "Web of Science",
+      "icon": "globe",
+      "title": "Web of Science Core Collection"
+    },
+    {
+      "id": "scopus",
+      "label": "Scopus",
+      "icon": "search"
+    },
+    {
+      "id": "other",
+      "label": {
+        "ru": "Другие материалы",
+        "en": "Other publications"
+      },
+      "icon": "document"
+    }
+  ],
+  "years": [
+    {
+      "year": "2025",
+      "papers": [
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "IEEE · MLSD",
+          "title": "Distance of Coupling as a Software Code Quality Metric for Large-Scale Systems",
+          "url": "https://doi.org/10.1109/MLSD65526.2025.11220715",
+          "language": {
+            "ru": "en",
+            "en": null
+          },
+          "summary": {
+            "ru": "Исследуем, что связи между классами говорят о качестве архитектуры крупной системы.",
+            "en": "We examine what dependencies between classes reveal about the design of a large software system."
+          }
+        },
+        {
+          "tags": ["other"],
+          "icon": "habr",
+          "category": {
+            "ru": "Хабр",
+            "en": "Habr"
+          },
+          "venue": "Java",
+          "title": {
+            "ru": "jpeek – когда SonarQube мало",
+            "en": "jpeek: When SonarQube Isn’t Enough"
+          },
+          "url": "https://habr.com/ru/articles/912556/",
+          "summary": {
+            "ru": "Разбираю отчёт jpeek на примере Java-проекта и показываю, как читать метрики связности классов.",
+            "en": "I walk through a jpeek report from a Java project and explain how to read its class cohesion metrics."
+          }
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "papers": [
+        {
+          "tags": ["vak"],
+          "icon": "orcid",
+          "category": {
+            "ru": "ВАК",
+            "en": "VAK"
+          },
+          "venue": {
+            "ru": "Автоматизация. Современные технологии",
+            "en": "Automation. Modern Technologies"
+          },
+          "title": {
+            "ru": "Модели и методы управления качеством ERP-систем",
+            "en": "Models and Methods for ERP System Quality Management"
+          },
+          "url": "https://www.mashin.ru/eshop/journals/avtomatizaciya_i_sovremennye_tehnologii/2029/25/",
+          "summary": {
+            "ru": "Моделируем, как со временем меняется 21 характеристика качества промышленной ERP-системы.",
+            "en": "We model how 21 quality characteristics of an industrial ERP system change over time."
+          }
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "IEEE · MLSD",
+          "title": {
+            "ru": "Системно-динамическая модель оценки качества информационных модулей ERP-систем",
+            "en": "System Dynamic Model for Evaluating the Information Modules Quality of ERP-Systems"
+          },
+          "url": "https://doi.org/10.1109/MLSD61779.2024.10739587"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "ВСПУ-2024",
+            "en": "VSPU 2024"
+          },
+          "title": {
+            "ru": "Модель системной динамики для оценки качества ERP-систем",
+            "en": "A System Dynamics Model for Assessing ERP System Quality"
+          },
+          "url": "https://vspu2024.ipu.ru/node/14496"
+        },
+        {
+          "tags": ["vak"],
+          "icon": "orcid",
+          "category": {
+            "ru": "ВАК",
+            "en": "VAK"
+          },
+          "venue": {
+            "ru": "Естественные и технические науки",
+            "en": "Natural and Technical Sciences"
+          },
+          "title": {
+            "ru": "Количественный анализ качества ERP-систем",
+            "en": "Quantitative Analysis of ERP System Quality"
+          },
+          "url": "https://rucont.ru/efd/818607"
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "Springer · Lecture Notes in Networks and Systems",
+          "title": "Modeling and Characterization of the Air Transport System Using System Dynamics",
+          "url": "https://doi.org/10.1007/978-3-031-54813-0_11",
+          "language": {
+            "ru": "en",
+            "en": null
+          }
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "Springer · CoMeSySo",
+          "title": "Neural Network Development for Quality Analysis of ERP Systems",
+          "url": "https://doi.org/10.1007/978-3-031-53549-9_24",
+          "language": {
+            "ru": "en",
+            "en": null
+          },
+          "summary": {
+            "ru": "Предлагаем нейросетевую модель для оценки качества систем управления ресурсами предприятия.",
+            "en": "We develop a neural network to assess the quality of enterprise resource planning software."
+          }
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "papers": [
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Математическое и компьютерное моделирование в экономике, страховании и управлении рисками",
+            "en": "Mathematical and Computer Modeling in Economics, Insurance and Risk Management"
+          },
+          "title": {
+            "ru": "Роль анализа качества ERP-систем в управлении рисками в финансовой сфере",
+            "en": "The Role of ERP Quality Analysis in Financial Risk Management"
+          },
+          "url": "https://www.sgu.ru/sites/default/files/page/files/mkmesur-2023.pdf#page=127"
+        },
+        {
+          "tags": ["vak", "wos", "scopus"],
+          "icon": "orcid",
+          "category": {
+            "ru": "ВАК · Web of Science Core Collection · Scopus",
+            "en": "VAK · Web of Science Core Collection · Scopus"
+          },
+          "venue": {
+            "ru": "Автоматика и телемеханика",
+            "en": "Automation and Remote Control"
+          },
+          "title": {
+            "ru": "Модели и методы проверки достижимости целей и выполнимости планов в крупномасштабных системах на примере целей и планов ликвидации последствий наводнения",
+            "en": "Models and Methods for Checking the Attainability of Goals and Feasibility of Plans in Large-Scale Systems Using the Example of Goals and Plans for Elimination of the Consequences of Flood"
+          },
+          "url": "https://iptmuran.ru/publications/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%B8-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82/"
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "IEEE · MLSD",
+          "title": {
+            "ru": "Разработка нейросетевой модели для анализа качества ERP-систем",
+            "en": "Development of a Predictive Multilayer Perceptron for Quality Analysis of an ERP Systems"
+          },
+          "url": "https://doi.org/10.1109/mlsd58227.2023.10303871"
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "IEEE · MLSD",
+          "title": {
+            "ru": "Модель и методы поддержки принятия решений для анализа последствий атмосферных выбросов химически опасных веществ на нефтеперерабатывающем предприятии",
+            "en": "Decision Support Model and Methods for the Analysis of the Consequences of Atmospheric Emissions of Chemically Hazardous Substances at an Oil Refinery"
+          },
+          "url": "https://doi.org/10.1109/mlsd58227.2023.10303973"
+        },
+        {
+          "tags": ["other"],
+          "icon": "habr",
+          "category": {
+            "ru": "Хабр",
+            "en": "Habr"
+          },
+          "venue": {
+            "ru": "Личный опыт",
+            "en": "Personal experience"
+          },
+          "title": {
+            "ru": "УМНИК Нейронет: стоило ли ввязываться",
+            "en": "UMNIK Neuronet: Was It Worth It?"
+          },
+          "url": "https://habr.com/ru/articles/767544/",
+          "summary": {
+            "ru": "Рассказываю, как получил грант на разработку программы анализа МРТ и что потребовалось для отчётности.",
+            "en": "My experience securing a grant for MRI analysis software and completing the reporting that came with it."
+          }
+        },
+        {
+          "tags": ["other"],
+          "icon": "orcid",
+          "category": {
+            "ru": "Монография",
+            "en": "Monograph"
+          },
+          "venue": {
+            "ru": "СГУ · ISBN 978-5-292-04823-7",
+            "en": "Saratov State University · ISBN 978-5-292-04823-7"
+          },
+          "title": {
+            "ru": "Математические модели и методы анализа выполнимости планов управления сложными системами в условиях критических комбинаций событий",
+            "en": "Mathematical Models and Methods for Assessing the Feasibility of Complex System Management Plans Under Critical Event Combinations"
+          },
+          "url": "https://elibrary.ru/item.asp?id=54686252"
+        },
+        {
+          "tags": ["vak", "scopus"],
+          "icon": "orcid",
+          "category": {
+            "ru": "ВАК · Scopus",
+            "en": "VAK · Scopus"
+          },
+          "venue": {
+            "ru": "Мехатроника, автоматизация, управление",
+            "en": "Mechatronics, Automation, Control"
+          },
+          "title": {
+            "ru": "Задача идентификации производственных ситуаций в системах управления производственными процессами авиаремонтного предприятия",
+            "en": "Identifying Production Situations in Aircraft Repair Process Management Systems"
+          },
+          "url": "https://doi.org/10.17587/mau.24.451-461"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
+          },
+          "title": {
+            "ru": "Анализ качества ERP-систем с открытым исходным кодом с использованием модели нечеткого вывода",
+            "en": "Analyzing Open-Source ERP System Quality with a Fuzzy Inference Model"
+          },
+          "url": "http://kpu.sstu.ru/files/file_1690906299.pdf"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
+          },
+          "title": {
+            "ru": "Разработка алгоритмов компьютерной коррекции результатов нейросетевой сегментации межпозвоночных дисков и количественной оценки параметров обнаруженных патологий",
+            "en": "Algorithms for Correcting Neural Network Disc Segmentation and Quantifying Detected Pathologies"
+          },
+          "url": "http://kpu.sstu.ru/files/file_1690906299.pdf"
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "Springer · Networks and Systems in Cybernetics",
+          "title": "Data Forecasting Models and Decision-Making Methods in the Management System of a Flooded Object or Territory",
+          "url": "https://doi.org/10.1007/978-3-031-35317-8_9",
+          "language": {
+            "ru": "en",
+            "en": null
+          }
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "Springer · Networks and Systems in Cybernetics",
+          "title": "Models and Algorithms for Process Management of Enterprises Equipment Repair in the Oil and Gas Industry",
+          "url": "https://doi.org/10.1007/978-3-031-35317-8_7",
+          "language": {
+            "ru": "en",
+            "en": null
+          }
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Информационные системы и технологии",
+            "en": "Information Systems and Technologies"
+          },
+          "title": {
+            "ru": "Оценка моделей качества свободного программного обеспечения на соответствие стандарту ISO 25010",
+            "en": "Assessing Open-Source Software Quality Models Against ISO 25010"
+          },
+          "url": "https://samsmu.ru/files/news/2023/0106/sbornik_190623.pdf#page=84"
+        },
+        {
+          "tags": ["vak"],
+          "icon": "orcid",
+          "category": {
+            "ru": "ВАК",
+            "en": "VAK"
+          },
+          "venue": {
+            "ru": "Современная наука",
+            "en": "Modern Science"
+          },
+          "title": {
+            "ru": "Анализ качества Oracle ERP Cloud",
+            "en": "Quality Analysis of Oracle ERP Cloud"
+          },
+          "url": "http://www.nauteh-journal.ru/index.php/3/2023/%E2%84%9604/2/84791642-6130-4acc-98b4-7a17dd269c7c",
+          "summary": {
+            "ru": "Рассматриваем, по каким характеристикам можно оценивать качество облачной ERP-системы.",
+            "en": "We explore which characteristics are useful for assessing a cloud ERP system."
+          }
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "Springer · AIES",
+          "title": "Computer Analysis of Lumbar Spine Magnetic Resonance Imaging Scans via Neural Network Algorithms",
+          "url": "https://doi.org/10.1007/978-3-031-22938-1_39",
+          "language": {
+            "ru": "en",
+            "en": null
+          },
+          "summary": {
+            "ru": "Применяем нейросетевые алгоритмы для анализа МРТ поясничного отдела позвоночника.",
+            "en": "We apply neural networks to magnetic resonance images of the lumbar spine."
+          }
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "papers": [
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "IEEE · MLSD",
+          "title": {
+            "ru": "Повышение качества программного обеспечения у систем поддержки принятия решений и управления по критерию минимума потерь от вредных воздействий загрязнителей атмосферы",
+            "en": "Improving the Quality of Control Systems According to the Criterion of Minimum Loss from the Effects of Atmospheric Pollutants"
+          },
+          "url": "https://doi.org/10.1109/mlsd55143.2022.9934572"
+        },
+        {
+          "tags": ["scopus"],
+          "icon": "orcid",
+          "category": "Scopus",
+          "venue": "IEEE · MLSD",
+          "title": {
+            "ru": "Мониторинг качества программного обеспечения компрессорной станции с использованием внешних программных комплексов",
+            "en": "Models, Algorithms and Software Complexes for Operational Monitoring of the Software Quality of the Compressor Station of an Industrial Enterprise"
+          },
+          "url": "https://doi.org/10.1109/mlsd55143.2022.9934446"
+        },
+        {
+          "tags": ["wos", "scopus"],
+          "icon": "orcid",
+          "category": "Web of Science Core Collection · Scopus",
+          "venue": "IFAC-PapersOnLine",
+          "title": "Management of compressed air production at an industrial enterprise according to technical and economic criteria",
+          "url": "https://doi.org/10.1016/j.ifacol.2022.07.032",
+          "language": {
+            "ru": "en",
+            "en": null
+          }
+        },
+        {
+          "tags": ["wos", "scopus"],
+          "icon": "orcid",
+          "category": "Web of Science Core Collection · Scopus",
+          "venue": "Springer · CSOC",
+          "title": "Models and Algorithms for Analysis the Software Quality of the System of Automatic Segmentation and Pathology Analysis of the Lumbar Spine MRI Images",
+          "url": "https://doi.org/10.1007/978-3-031-09070-7_37",
+          "language": {
+            "ru": "en",
+            "en": null
+          }
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": "eLIBRARY.RU",
+          "title": {
+            "ru": "Разработка программного обеспечения для интерактивного редактирования DICOM снимков",
+            "en": "Developing Software for Interactive Editing of DICOM Images"
+          },
+          "url": "https://elibrary.ru/item.asp?id=49354712"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "СибАК",
+            "en": "SibAC"
+          },
+          "title": {
+            "ru": "Сравнительный анализ современных систем обработки снимков МРТ",
+            "en": "A Comparative Analysis of Modern MRI Processing Systems"
+          },
+          "url": "https://sibac.info/studconf/tech/cxii/246558"
+        },
+        {
+          "tags": ["other"],
+          "icon": "habr",
+          "category": {
+            "ru": "Хабр",
+            "en": "Habr"
+          },
+          "venue": "DevOps",
+          "title": {
+            "ru": "Настройка CI/CD с AWS и Github Actions",
+            "en": "Setting Up CI/CD with AWS and GitHub Actions"
+          },
+          "url": "https://habr.com/ru/articles/657549/",
+          "summary": {
+            "ru": "Показываю, как собрать пайплайн для Flask-приложения с GitHub Actions и развернуть его в AWS.",
+            "en": "I build a deployment pipeline for a Flask application using GitHub Actions and AWS."
+          }
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "papers": [
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": "eLIBRARY.RU",
+          "title": {
+            "ru": "Цифровое решение: рекомендательная система для пользователей московских библиотек",
+            "en": "A Digital Recommendation System for Moscow Library Users"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=47213969"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
+          },
+          "title": {
+            "ru": "Моделирование системы повышения качества программного обеспечения с использованием модели ISO 9126",
+            "en": "Modeling a Software Quality Improvement System Using ISO 9126"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=47189651"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": "eLIBRARY.RU",
+          "title": {
+            "ru": "Способ автоматического обнаружения грыж Шморля на снимках МРТ поясничного отдела позвоночника",
+            "en": "Automatic Detection of Schmorl’s Nodes on Lumbar Spine MRI Scans"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=47189650"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "СибАК",
+            "en": "SibAC"
+          },
+          "title": {
+            "ru": "Системы сегментации и анализа патологий межпозвоночных дисков на снимках МРТ поясничного отдела позвоночника",
+            "en": "Systems for Segmenting and Analyzing Intervertebral Disc Pathologies on Lumbar MRI Scans"
+          },
+          "url": "https://sibac.info/studconf/tech/xcvii/199784"
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "papers": [
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "СибАК",
+            "en": "SibAC"
+          },
+          "title": {
+            "ru": "Диагностика диабета по пульсовому давлению",
+            "en": "Diagnosing Diabetes Using Pulse Pressure"
+          },
+          "url": "https://sibac.info/studconf/natur/xciii/190231"
+        },
+        {
+          "tags": ["vak"],
+          "icon": "orcid",
+          "category": {
+            "ru": "ВАК",
+            "en": "VAK"
+          },
+          "venue": {
+            "ru": "Современная наука",
+            "en": "Modern Science"
+          },
+          "title": {
+            "ru": "Разработка нейросетевой модели для диагностирования болезней желудочно-кишечного тракта у собак",
+            "en": "Developing a Neural Network Model for Diagnosing Gastrointestinal Diseases in Dogs"
+          },
+          "url": "http://www.nauteh-journal.ru/index.php/3/2020/%E2%84%9612/088c84b3-0cc1-4d62-8926-8e59532a43a9"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Научный форум",
+            "en": "Nauchforum"
+          },
+          "title": {
+            "ru": "Разработка нейросетевой модели для диагностирования болей в пояснице",
+            "en": "Developing a Neural Network Model for Diagnosing Low Back Pain"
+          },
+          "url": "https://nauchforum.ru/journal/stud/118/75783"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "СибАК",
+            "en": "SibAC"
+          },
+          "title": {
+            "ru": "Разработка нейросетевой модели, прогнозирующей вероятность успеха малого бизнеса в Саратовской области в условиях пандемии",
+            "en": "A Neural Network Model for Predicting Small Business Success in the Saratov Region During the Pandemic"
+          },
+          "url": "https://sibac.info/studconf/science/xcv/182492"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "СибАК",
+            "en": "SibAC"
+          },
+          "title": {
+            "ru": "Разработка нейросетевой модели для диагностики сердечных заболеваний",
+            "en": "Developing a Neural Network Model for Diagnosing Heart Disease"
+          },
+          "url": "https://sibac.info/studconf/tech/xc/181340"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": "eLIBRARY.RU",
+          "title": {
+            "ru": "Разработка программного обеспечения построения нечётких деревьев решений",
+            "en": "Software for Building Fuzzy Decision Trees"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=43787988"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
+          },
+          "title": {
+            "ru": "Модели и алгоритмы для повышения эффективности наборов REST-сервисов",
+            "en": "Models and Algorithms for Improving the Efficiency of REST Service Collections"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=43787987"
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "papers": [
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": "eLIBRARY.RU",
+          "title": {
+            "ru": "Разработка информационной системы для классификации мозговых опухолей на снимках МРТ",
+            "en": "An Information System for Classifying Brain Tumors on MRI Scans"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=39246687"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": "eLIBRARY.RU",
+          "title": {
+            "ru": "Разработка информационной системы для дифференцирования лихорадки, вызванной инфекционными заболеваниями от лихорадки неясного генеза",
+            "en": "An Information System for Distinguishing Infectious Fever from Fever of Unknown Origin"
+          },
+          "url": "https://www.elibrary.ru/item.asp?id=40102648"
+        }
+      ]
+    },
+    {
+      "year": "2018",
+      "papers": [
+        {
+          "tags": ["other"],
+          "icon": "orcid",
+          "category": {
+            "ru": "Научная публикация",
+            "en": "Research publication"
+          },
+          "venue": "FORTUS",
+          "title": {
+            "ru": "Эконометрический анализ факторов, формирующих курс российского рубля",
+            "en": "An Econometric Analysis of Factors Shaping the Russian Ruble Exchange Rate"
+          },
+          "url": "https://fortus-science.ru/index.php/rgu3/article/view/91"
+        },
+        {
+          "tags": ["rinc"],
+          "icon": "orcid",
+          "category": {
+            "ru": "РИНЦ",
+            "en": "RINTs"
+          },
+          "venue": {
+            "ru": "Молодой учёный",
+            "en": "Young Scientist"
+          },
+          "title": {
+            "ru": "Аппроксимация полиномов n степени методом наименьших квадратов",
+            "en": "Approximating Polynomials of Degree n with Least Squares"
+          },
+          "url": "https://moluch.ru/archive/202/49571/",
+          "summary": {
+            "ru": "Вывожу формулы для подбора коэффициентов полинома и показываю, как реализовал расчёт на C#.",
+            "en": "I derive formulas for fitting a polynomial and show how I implemented the calculation in C#."
+          }
+        }
+      ]
+    }
+  ]
+}

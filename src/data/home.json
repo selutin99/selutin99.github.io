@@ -1,0 +1,24 @@
+{
+  "role": {
+    "ru": "Инженер-программист, кандидат технических наук",
+    "en": "Software engineer, Candidate of Technical Sciences"
+  },
+  "location": {
+    "ru": "Саратов, Россия",
+    "en": "Saratov, Russia"
+  },
+  "contactsTitle": {
+    "ru": "Контакты и профили",
+    "en": "Contact and profiles"
+  },
+  "paragraphs": [
+    {
+      "ru": "Java/Kotlin разработчик с более чем 6-летним коммерческим опытом работы в командах от 2 до 30 человек как удаленно, так и на месте. Имею полугодовой опыт управления командой разработки. Также имею опыт работы с полным циклом разработки ПО: от сбора бизнес-требований, проектирования и реализации технических решений до функционального и нагрузочного тестирования и выпуска в продакшн. Мои ключевые компетенции: Spring Boot, Spring Cloud, Java Multithreading, Apache Camel и Oracle PL/SQL.",
+      "en": "I’m a Java/Kotlin developer with more than six years of professional experience in teams of 2 to 30 people, working both remotely and on site. I have six months of experience leading a development team. I’ve worked across the full software development lifecycle, from gathering business requirements and designing and implementing technical solutions to functional and load testing and production releases. My core skills are Spring Boot, Spring Cloud, Java multithreading, Apache Camel and Oracle PL/SQL."
+    },
+    {
+      "ru": "Помимо основной экспертизы, я реализовал собственный MedTech AI проект (lumbar-spine, 2021–2023), получив грант №16252ГУ/2021 от Фонда Содействия Инновациям. Активно развиваю личный бренд, преподавая Java через свои образовательные проекты и публикуя статьи на IT-тематику. Также занимаюсь научными исследованиями в области качества программного обеспечения с коллегами из ИПТМУ РАН (ФИЦ СНЦ РАН).",
+      "en": "I also built lumbar-spine (2021–2023), a medical AI project supported by grant No. 16252ГУ/2021 from the Foundation for Assistance to Innovations. I develop my public profile by teaching Java through my educational projects and publishing articles on IT. I also research software quality with colleagues at the Institute of Precision Mechanics and Control of the Russian Academy of Sciences, part of its Saratov Scientific Centre."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+extends ../layout
+
+block main
+  main.wrap.inner-page#main
+    +intro("tech-title")
+    .tech-stack
+      dl
+        each group in content
+          div
+            dt
+              +icon(group.icon)
+              span= group.label
+            dd
+              +chips(group.technologies)

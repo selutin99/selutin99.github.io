@@ -1,0 +1,30 @@
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-end;
+  gap: 0.4rem;
+  margin: 0 1rem 1rem;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--bg);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 580;
+}
+
+.back-to-top.is-floating {
+  position: fixed;
+  inset-inline-end: max(0.75rem, env(safe-area-inset-right));
+  inset-block-end: max(0.75rem, env(safe-area-inset-bottom));
+  z-index: 2;
+  margin: 0;
+}
+
+.back-to-top:hover {
+  background: var(--active);
+}
+
+body:has(.back-to-top.is-floating) main {
+  padding-bottom: max(4.5rem, env(safe-area-inset-bottom));
+}

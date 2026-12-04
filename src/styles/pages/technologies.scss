@@ -1,0 +1,30 @@
+.tech-stack {
+  max-width: 57rem;
+}
+
+.tech-stack dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.15rem 2rem;
+  margin: 1.25rem 0 0;
+}
+
+.tech-stack dl > div {
+  border-top: 1px solid var(--line);
+  padding-top: 0.75rem;
+}
+
+.tech-stack dt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 650;
+}
+
+.tech-stack dt .icon {
+  color: var(--accent);
+}
+
+.tech-stack dd {
+  margin: 0.6rem 0 0;
+}

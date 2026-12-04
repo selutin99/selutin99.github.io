@@ -1,0 +1,44 @@
+extends ../layout
+
+mixin projectInfo(project)
+  .project-body
+    h2(lang="en")
+      a.project-title(href=project.url title=project.title)
+        img.project-avatar(src=assets + "images/projects/" + project.image width="36" height="36" alt="")
+        span= project.name
+    p= project.description
+    block
+
+block main
+  main.wrap.inner-page#main
+    +intro()
+    section.project-row.medical
+      +projectInfo(content.medical)
+        h3.project-history-title= content.medical.historyTitle
+        .resource-links.project-history-links
+          each link in content.medical.history
+            +resourceLink(link)
+      .scan-steps(role="group" aria-label=content.medical.stepsLabel)
+        each step in content.medical.steps
+          div
+            span
+              +icon(step.icon)
+            strong= step.label
+    section.project-row.learning
+      +projectInfo(content.study)
+      .course-list
+        each course in content.study.courses
+          a.resource(href=course.url)
+            img(src=assets + "images/projects/" + course.image width="60" height="60" alt="")
+            span
+              strong= course.label
+              small= course.detail
+    section.project-row.game-project
+      +projectInfo(content.games)
+        .resource-links
+          +resourceLink(content.games.play)
+      ul.game-list
+        each game in content.games.games
+          li
+            img(src=assets + "images/projects/" + game.image width="66" height="66" alt="")
+            span= game.label

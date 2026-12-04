@@ -1,0 +1,29 @@
+extends ../layout
+
+block main
+  main.wrap.inner-page#main
+    +intro()
+    include ../components/research-profiles
+    .filters(role="group" aria-label=content.filtersLabel hidden)
+      each filter in content.filters
+        button(type="button" data-filter=filter.id title=filter.title aria-pressed=filter.id === "all" ? "true" : "false" aria-controls="papers")
+          +icon(filter.icon)
+          = filter.label
+          span
+    span.sr-only#results(aria-live="polite")
+    #papers
+      each group in content.years
+        section.year-group(aria-labelledby="year-" + group.year)
+          h2(id="year-" + group.year)= group.year
+          .year-papers
+            each paper in group.papers
+              article.paper(data-tags=paper.tags.join(" "))
+                .paper-meta
+                  span
+                    +icon(paper.icon)
+                    = paper.category
+                  span= paper.venue
+                h3
+                  a(href=paper.url lang=paper.language)= paper.title
+                if paper.summary
+                  p= paper.summary

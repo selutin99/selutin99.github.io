@@ -1,0 +1,104 @@
+.career {
+  max-width: 57rem;
+}
+
+.experience-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 1rem;
+}
+
+#experience-total {
+  color: var(--accent);
+  background: var(--active);
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.95rem;
+  font-weight: 580;
+}
+
+.job-length:not(:empty)::before {
+  content: " · ";
+}
+
+.job-context {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-block: 0.2rem 0.65rem;
+  overflow-wrap: anywhere;
+}
+
+.job-details {
+  list-style-type: "–  ";
+  padding-inline-start: 1.15rem;
+  margin-block: 0.65rem;
+  line-height: 1.6;
+}
+
+.jobs {
+  padding: 0;
+  list-style: none;
+  margin-top: 1.2rem;
+}
+
+.company-logo {
+  width: 2.85rem;
+  height: 2.85rem;
+  object-fit: contain;
+  border-radius: 0.72rem;
+}
+
+.jobs > li {
+  display: grid;
+  grid-template-columns: 2.85rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 1.05rem 0 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.job-details li + li {
+  margin-top: 0.32rem;
+}
+
+.job-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+}
+
+.company {
+  font-weight: 610;
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+.company:hover,
+.company:focus-visible {
+  text-decoration: underline;
+}
+
+.date {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.jobs h3 {
+  margin: 0.28rem 0;
+  font-size: 1.2rem;
+  letter-spacing: -0.025em;
+}
+
+.job-tech-label {
+  margin: 0.85rem 0 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+@media (width <= 31rem) {
+  .jobs > li {
+    gap: 0.75rem;
+  }
+}

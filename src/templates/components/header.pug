@@ -1,0 +1,17 @@
+header.masthead#top(tabindex="-1")
+  .wrap.mast-inner
+    nav.menu(aria-label=site.navigationLabel)
+      each item in site.pages
+        a(href=item.id + ".html" data-site-link aria-current=item.id === page.id ? "page" : null)
+          +icon(item.icon)
+          span= item.label
+    .preferences
+      nav.languages(aria-label=site.languageLabel)
+        each option in languages
+          a(href=languageUrl(option.id) data-site-link data-language=option.id hreflang=option.id lang=option.id title=option.name aria-label=option.name aria-current=language === option.id ? "true" : null)
+            +icon("flag-" + option.id, true)
+            = option.id.toUpperCase()
+      .themes(role="group" aria-label=site.themeLabel hidden)
+        each theme in site.themes
+          button(type="button" data-theme-choice=theme.id aria-label=theme.label title=theme.label aria-pressed=theme.id === "auto" ? "true" : "false")
+            +icon(theme.icon)
