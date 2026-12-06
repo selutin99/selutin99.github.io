@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .idea/
+.run/
 .DS_Store
 *.local
 *.log
