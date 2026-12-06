@@ -62,7 +62,7 @@
             {
               "strong": "Built and deployed a microservice from scratch"
             },
-            " that uses the FIX protocol to integrate with external trading systems."
+            " that uses the FIX protocol to integrate with external trading systems"
           ]
         },
         {
@@ -78,7 +78,7 @@
             {
               "strong": "more than 200,000"
             },
-            " Russian-language financial instruments."
+            " Russian-language financial instruments"
           ]
         },
         {
@@ -94,7 +94,7 @@
             {
               "strong": "by 1.5 GB per container"
             },
-            " and improving stability at peak load."
+            " and improving stability at peak load"
           ]
         },
         {
@@ -110,7 +110,7 @@
             {
               "strong": "two Java microservices"
             },
-            " from scratch to handle corporate actions."
+            " from scratch to handle corporate actions"
           ]
         },
         {
@@ -124,8 +124,7 @@
             "Migrated the project’s services to OpenAPI, cutting onboarding time for new developers ",
             {
               "strong": "from two weeks to 3–4 days"
-            },
-            "."
+            }
           ]
         },
         {
@@ -141,7 +140,7 @@
             {
               "strong": "more than 500,000"
             },
-            " financial instruments."
+            " financial instruments"
           ]
         }
       ],
@@ -232,8 +231,7 @@
             "Moved the system’s core components to Sberbank’s new internal engine for rendering dynamic UI forms, shortening development time for new forms by ",
             {
               "strong": "about two months"
-            },
-            "."
+            }
           ]
         },
         {
@@ -247,8 +245,7 @@
             "Introduced end-to-end automated tests with Cucumber, increasing regression test coverage ",
             {
               "strong": "by 20%"
-            },
-            "."
+            }
           ]
         },
         {
@@ -264,7 +261,7 @@
             {
               "em": "Jasper Reports"
             },
-            " to automate the creation of customer documents."
+            " to automate the creation of customer documents"
           ]
         }
       ],
@@ -346,7 +343,7 @@
             {
               "strong": "six months"
             },
-            " of manual migration work."
+            " of manual migration work"
           ]
         },
         {
@@ -360,8 +357,7 @@
             "Set up LocalStack to run AWS services locally, shortening integration testing by about ",
             {
               "strong": "two months"
-            },
-            "."
+            }
           ]
         },
         {
@@ -376,8 +372,7 @@
             "Ran load tests with JMeter to identify bottlenecks. Increased peak microservice throughput ",
             {
               "strong": "from 1,000 to 2,500 events per second"
-            },
-            "."
+            }
           ]
         }
       ],
@@ -447,8 +442,7 @@
             "Built and deployed a RESTful API to handle more than ",
             {
               "strong": "1,500 daily customer support requests"
-            },
-            "."
+            }
           ]
         },
         {
@@ -466,7 +460,7 @@
               "link": "o2Shop",
               "text": "integrate the storefront"
             },
-            ", speeding up product catalogue display."
+            ", speeding up product catalogue display"
           ]
         },
         {
@@ -480,8 +474,7 @@
             "Configured and optimized full-text search with Apache Lucene, cutting search response times ",
             {
               "strong": "from 2 seconds to 0.5 seconds"
-            },
-            "."
+            }
           ]
         }
       ],
