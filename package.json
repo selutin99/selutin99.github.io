@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "22.20.7",
+    "@types/node": "26.6.11",
     "@types/pug": "2.0.10",
     "chokidar": "4.0.3",
     "esbuild": "0.28.2",
