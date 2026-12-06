@@ -33,33 +33,116 @@
       },
       "role": "Java Technical Lead",
       "description": {
-        "ru": "Разрабатываю брокерскую систему Альфа-Банка для поддержки операций с финансовыми инструментами",
-        "en": "I develop Alfa-Bank’s brokerage system for trading financial instruments."
+        "ru": [
+          "Разрабатываю брокерскую систему ",
+          {
+            "link": "alfaBank",
+            "text": "Альфа-Банка"
+          },
+          " для поддержки операций с финансовыми инструментами"
+        ],
+        "en": [
+          "I develop ",
+          {
+            "link": "alfaBank",
+            "text": "Alfa-Bank’s"
+          },
+          " brokerage system for trading financial instruments."
+        ]
       },
       "details": [
         {
-          "ru": "С нуля разработал и внедрил микросервис, работающий по FIX-протоколу для интеграции с внешними торговыми системами",
-          "en": "Built and deployed a microservice from scratch that uses the FIX protocol to integrate with external trading systems."
+          "ru": [
+            {
+              "strong": "С нуля разработал и внедрил микросервис"
+            },
+            ", работающий по FIX-протоколу для интеграции с внешними торговыми системами"
+          ],
+          "en": [
+            {
+              "strong": "Built and deployed a microservice from scratch"
+            },
+            " that uses the FIX protocol to integrate with external trading systems."
+          ]
         },
         {
-          "ru": "Разработал кастомный нечеткий поиск по кириллице для Elasticsearch, увеличив охват совпадений более чем для 200 000 русскоязычных финансовых инструментов",
-          "en": "Developed custom fuzzy search for Cyrillic text in Elasticsearch, expanding match coverage across more than 200,000 Russian-language financial instruments."
+          "ru": [
+            "Разработал кастомный нечеткий поиск по кириллице для Elasticsearch, увеличив охват совпадений ",
+            {
+              "strong": "более чем для 200 000"
+            },
+            " русскоязычных финансовых инструментов"
+          ],
+          "en": [
+            "Developed custom fuzzy search for Cyrillic text in Elasticsearch, expanding match coverage across ",
+            {
+              "strong": "more than 200,000"
+            },
+            " Russian-language financial instruments."
+          ]
         },
         {
-          "ru": "Оптимизировал распределение ресурсов контейнеров Kafka, сократив использование памяти на 1,5 ГБ на контейнер, повысив стабильность в часы пиковой загрузки",
-          "en": "Optimized resource allocation for Kafka containers, cutting memory use by 1.5 GB per container and improving stability at peak load."
+          "ru": [
+            "Оптимизировал распределение ресурсов контейнеров Kafka, сократив использование памяти ",
+            {
+              "strong": "на 1,5 ГБ на контейнер"
+            },
+            ", повысив стабильность в часы пиковой загрузки"
+          ],
+          "en": [
+            "Optimized resource allocation for Kafka containers, cutting memory use ",
+            {
+              "strong": "by 1.5 GB per container"
+            },
+            " and improving stability at peak load."
+          ]
         },
         {
-          "ru": "С нуля разработал и внедрил два Java микросервиса для работы с корпоративными действиями",
-          "en": "Built and deployed two Java microservices from scratch to handle corporate actions."
+          "ru": [
+            "С нуля разработал и внедрил ",
+            {
+              "strong": "два Java микросервиса"
+            },
+            " для работы с корпоративными действиями"
+          ],
+          "en": [
+            "Built and deployed ",
+            {
+              "strong": "two Java microservices"
+            },
+            " from scratch to handle corporate actions."
+          ]
         },
         {
-          "ru": "Мигрировал сервисы проекта на OpenAPI, сократив время онбординга для новых разработчиков с 2 недель до 3-4 дней",
-          "en": "Migrated the project’s services to OpenAPI, cutting onboarding time for new developers from two weeks to 3–4 days."
+          "ru": [
+            "Мигрировал сервисы проекта на OpenAPI, сократив время онбординга для новых разработчиков ",
+            {
+              "strong": "с 2 недель до 3-4 дней"
+            }
+          ],
+          "en": [
+            "Migrated the project’s services to OpenAPI, cutting onboarding time for new developers ",
+            {
+              "strong": "from two weeks to 3–4 days"
+            },
+            "."
+          ]
         },
         {
-          "ru": "Руководил переходом с Tarantool на ElasticSearch для обеспечения полнотекстового поиска на более чем 500 000 финансовых инструментах",
-          "en": "Led the migration from Tarantool to ElasticSearch to support full-text search across more than 500,000 financial instruments."
+          "ru": [
+            "Руководил переходом с Tarantool на ElasticSearch для обеспечения полнотекстового поиска ",
+            {
+              "strong": "на более чем 500 000"
+            },
+            " финансовых инструментах"
+          ],
+          "en": [
+            "Led the migration from Tarantool to ElasticSearch to support full-text search across ",
+            {
+              "strong": "more than 500,000"
+            },
+            " financial instruments."
+          ]
         }
       ],
       "technologies": [
@@ -121,21 +204,68 @@
       },
       "role": "Senior Java Developer",
       "description": {
-        "ru": "Разрабатывал систему доставки кредитных карт на дом для Сбербанка",
-        "en": "I developed Sberbank’s system for delivering credit cards to customers’ homes."
+        "ru": [
+          "Разрабатывал систему доставки кредитных карт на дом для ",
+          {
+            "link": "sberCreditCard",
+            "text": "Сбербанка"
+          }
+        ],
+        "en": [
+          "I developed ",
+          {
+            "link": "sberCreditCard",
+            "text": "Sberbank’s"
+          },
+          " system for delivering credit cards to customers’ homes."
+        ]
       },
       "details": [
         {
-          "ru": "Перенес основные компоненты системы на новый внутренний движок Сбербанка для отрисовки динамических форм пользовательского интерфейса, сократив время разработки новых форм на ~2 месяца",
-          "en": "Moved the system’s core components to Sberbank’s new internal engine for rendering dynamic UI forms, shortening development time for new forms by about two months."
+          "ru": [
+            "Перенес основные компоненты системы на новый внутренний движок Сбербанка для отрисовки динамических форм пользовательского интерфейса, сократив время разработки новых форм на ",
+            {
+              "strong": "~2 месяца"
+            }
+          ],
+          "en": [
+            "Moved the system’s core components to Sberbank’s new internal engine for rendering dynamic UI forms, shortening development time for new forms by ",
+            {
+              "strong": "about two months"
+            },
+            "."
+          ]
         },
         {
-          "ru": "Внедрил сквозные автотесты с помощью Cucumber, увеличив покрытие регрессионными тестами на 20%",
-          "en": "Introduced end-to-end automated tests with Cucumber, increasing regression test coverage by 20%."
+          "ru": [
+            "Внедрил сквозные автотесты с помощью Cucumber, увеличив покрытие регрессионными тестами ",
+            {
+              "strong": "на 20%"
+            }
+          ],
+          "en": [
+            "Introduced end-to-end automated tests with Cucumber, increasing regression test coverage ",
+            {
+              "strong": "by 20%"
+            },
+            "."
+          ]
         },
         {
-          "ru": "Интегрировал формирование динамических отчетов с помощью Jasper Reports для автоматизации создания документов клиентов",
-          "en": "Integrated dynamic reporting with Jasper Reports to automate the creation of customer documents."
+          "ru": [
+            "Интегрировал формирование динамических отчетов с помощью ",
+            {
+              "em": "Jasper Reports"
+            },
+            " для автоматизации создания документов клиентов"
+          ],
+          "en": [
+            "Integrated dynamic reporting with ",
+            {
+              "em": "Jasper Reports"
+            },
+            " to automate the creation of customer documents."
+          ]
         }
       ],
       "technologies": [
@@ -177,21 +307,78 @@
       },
       "role": "Middle Java Developer",
       "description": {
-        "ru": "Разрабатывал микросервисы миграции данных для EBSCO (отдел по работе с академическими библиотеками)",
-        "en": "I developed data migration microservices for EBSCO’s academic libraries division."
+        "ru": [
+          "Разрабатывал микросервисы миграции данных для ",
+          {
+            "link": "ebscoLibraries",
+            "text": "EBSCO (отдел по работе с академическими библиотеками)"
+          }
+        ],
+        "en": [
+          "I developed data migration microservices for ",
+          {
+            "link": "ebscoLibraries",
+            "text": "EBSCO’s academic libraries division"
+          },
+          "."
+        ]
       },
       "details": [
         {
-          "ru": "Разработал микросервис для преобразования пользовательских данных в новый формат, уменьшив затраты на ручную миграцию примерно на 6 месяцев",
-          "en": "Built a microservice to convert user data to a new format, saving about six months of manual migration work."
+          "ru": [
+            "Разработал ",
+            {
+              "link": "ebscoAccount",
+              "text": "микросервис для преобразования пользовательских данных в новый формат"
+            },
+            ", уменьшив затраты на ручную миграцию примерно на ",
+            {
+              "strong": "6 месяцев"
+            }
+          ],
+          "en": [
+            "Built ",
+            {
+              "link": "ebscoAccount",
+              "text": "a microservice to convert user data to a new format"
+            },
+            ", saving about ",
+            {
+              "strong": "six months"
+            },
+            " of manual migration work."
+          ]
         },
         {
-          "ru": "Настроил LocalStack для локального развертывания сервисов AWS, сократив время интеграционного тестирования примерно на 2 месяца",
-          "en": "Set up LocalStack to run AWS services locally, shortening integration testing by about two months."
+          "ru": [
+            "Настроил LocalStack для локального развертывания сервисов AWS, сократив время интеграционного тестирования примерно на ",
+            {
+              "strong": "2 месяца"
+            }
+          ],
+          "en": [
+            "Set up LocalStack to run AWS services locally, shortening integration testing by about ",
+            {
+              "strong": "two months"
+            },
+            "."
+          ]
         },
         {
-          "ru": "Провел нагрузочное тестирование с помощью JMeter, выявив узкие места. Увеличил пропускную способность микросервисов с 1000 до 2500 событий в секунду в период пиковой нагрузки",
-          "en": "Ran load tests with JMeter to identify bottlenecks. Increased peak microservice throughput from 1,000 to 2,500 events per second."
+          "ru": [
+            "Провел нагрузочное тестирование с помощью JMeter, выявив узкие места. Увеличил пропускную способность микросервисов ",
+            {
+              "strong": "с 1000 до 2500 событий в секунду"
+            },
+            " в период пиковой нагрузки"
+          ],
+          "en": [
+            "Ran load tests with JMeter to identify bottlenecks. Increased peak microservice throughput ",
+            {
+              "strong": "from 1,000 to 2,500 events per second"
+            },
+            "."
+          ]
         }
       ],
       "technologies": [
@@ -231,21 +418,71 @@
       },
       "role": "Junior Java Developer",
       "description": {
-        "ru": "Разрабатывал систему обработки и передачи данных для английского телеком оператора O2UK",
-        "en": "I developed a data processing and transmission system for the British telecom operator O2UK."
+        "ru": [
+          "Разрабатывал систему обработки и передачи данных для английского телеком оператора ",
+          {
+            "link": "o2uk",
+            "text": "O2UK"
+          }
+        ],
+        "en": [
+          "I developed a data processing and transmission system for the British telecom operator ",
+          {
+            "link": "o2uk",
+            "text": "O2UK"
+          },
+          "."
+        ]
       },
       "details": [
         {
-          "ru": "Разработал и внедрил RESTful API для обработки более 1 500 ежедневных запросов пользователей в службу поддержки",
-          "en": "Built and deployed a RESTful API to handle more than 1,500 daily customer support requests."
+          "ru": [
+            "Разработал и внедрил RESTful API для обработки более ",
+            {
+              "strong": "1 500 ежедневных запросов"
+            },
+            " пользователей в службу поддержки"
+          ],
+          "en": [
+            "Built and deployed a RESTful API to handle more than ",
+            {
+              "strong": "1,500 daily customer support requests"
+            },
+            "."
+          ]
         },
         {
-          "ru": "Разработал API для интеграции с витриной, повысив скорость отображения каталога товаров",
-          "en": "Developed an API to integrate the storefront, speeding up product catalogue display."
+          "ru": [
+            "Разработал API для ",
+            {
+              "link": "o2Shop",
+              "text": "интеграции с витриной"
+            },
+            ", повысив скорость отображения каталога товаров"
+          ],
+          "en": [
+            "Developed an API to ",
+            {
+              "link": "o2Shop",
+              "text": "integrate the storefront"
+            },
+            ", speeding up product catalogue display."
+          ]
         },
         {
-          "ru": "Настроил и оптимизировал полнотекстовый поиск (Apache Lucene), сократив время ответа на поисковые запросы с 2 до 0,5 секунд",
-          "en": "Configured and optimized full-text search with Apache Lucene, cutting search response times from 2 seconds to 0.5 seconds."
+          "ru": [
+            "Настроил и оптимизировал полнотекстовый поиск (Apache Lucene), сократив время ответа на поисковые запросы ",
+            {
+              "strong": "с 2 до 0,5 секунд"
+            }
+          ],
+          "en": [
+            "Configured and optimized full-text search with Apache Lucene, cutting search response times ",
+            {
+              "strong": "from 2 seconds to 0.5 seconds"
+            },
+            "."
+          ]
         }
       ],
       "technologies": [

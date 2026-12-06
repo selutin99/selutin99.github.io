@@ -1,9 +1,39 @@
 mixin icon(name, flag = false)
   svg(class=flag ? "flag" : "icon" viewBox=flag ? "0 0 30 20" : "0 0 24 24" aria-hidden="true" focusable="false")
-    use(href="#icon-" + name)
+    use(href=assets + "icons.svg#icon-" + name)
+
+mixin tabLink(url)
+  a(href=url target="_blank" rel="noopener noreferrer")&attributes(attributes)
+    block
+
+mixin profileGroup(group)
+  nav.profile-links(aria-label=group.title)
+    each key in group.links
+      +resourceLink(links[key])
+
+mixin richText(parts, italicizeNumbers = false)
+  each part in (Array.isArray(parts) ? parts : [parts])
+    if typeof part === "string"
+      = part
+    else if part.link
+      +tabLink(links[part.link].url).text-link
+        = part.text || links[part.link].label
+    else if part.em
+      em= part.em
+    else if part.strong
+      strong
+        if italicizeNumbers
+          - const number = /(~?\d+(?:[.,]\d+|[ \u00a0\u202f]\d{3})*(?:[-–]\d+)?%?)/
+          each fragment, index in part.strong.split(number)
+            if index % 2
+              em= fragment
+            else
+              = fragment
+        else
+          = part.strong
 
 mixin resourceLink(link)
-  a.inline-link(href=link.url title=link.title hreflang=link.hreflang)
+  +tabLink(link.url).inline-link(title=link.title hreflang=link.hreflang)
     +icon(link.icon)
     span= link.label
 
@@ -15,3 +45,4 @@ mixin chips(items)
 mixin intro(id)
   .page-intro
     h1(id=id)= page.label
+    block

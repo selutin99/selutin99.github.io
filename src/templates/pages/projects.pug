@@ -1,38 +1,26 @@
 extends ../layout
 
-mixin projectInfo(project)
+mixin projectInfo(project, url = project.url, nameLanguage = "en")
   .project-body
-    h2(lang="en")
-      a.project-title(href=project.url title=project.title)
+    h2(lang=nameLanguage)
+      +tabLink(url).project-title(title=project.title)
         img.project-avatar(src=assets + "images/projects/" + project.image width="36" height="36" alt="")
         span= project.name
     p= project.description
     block
 
 block main
-  main.wrap.inner-page#main
+  main.wrap.inner-page#main(tabindex="-1")
     +intro()
-    section.project-row.medical
-      +projectInfo(content.medical)
-        h3.project-history-title= content.medical.historyTitle
-        .resource-links.project-history-links
-          each link in content.medical.history
-            +resourceLink(link)
-      .scan-steps(role="group" aria-label=content.medical.stepsLabel)
-        each step in content.medical.steps
-          div
-            span
-              +icon(step.icon)
-            strong= step.label
     section.project-row.learning
       +projectInfo(content.study)
+        .resource-links
+          +resourceLink(content.study.profile)
       .course-list
         each course in content.study.courses
-          a.resource(href=course.url)
+          +tabLink(course.url).resource
             img(src=assets + "images/projects/" + course.image width="60" height="60" alt="")
-            span
-              strong= course.label
-              small= course.detail
+            strong= course.label
     section.project-row.game-project
       +projectInfo(content.games)
         .resource-links
@@ -42,3 +30,20 @@ block main
           li
             img(src=assets + "images/projects/" + game.image width="66" height="66" alt="")
             span= game.label
+    section.project-row.medical
+      +projectInfo(content.medical)
+        .resource-links
+          each link in content.medical.history
+            +resourceLink(link)
+      .scan-steps(role="group" aria-label=content.medical.stepsLabel)
+        each step in content.medical.steps
+          div
+            span
+              +icon(step.icon)
+            strong= step.label
+    section.project-row
+      +projectInfo(content.channel, links.youtube.url, language)
+      ul.video-list
+        each video in content.channel.videos
+          li
+            +resourceLink({ ...video, icon: "youtube" })

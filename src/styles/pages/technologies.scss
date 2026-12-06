@@ -1,15 +1,15 @@
-.tech-stack {
-  max-width: 57rem;
-}
-
 .tech-stack dl {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
   gap: 1.15rem 2rem;
   margin: 1.25rem 0 0;
 }
 
 .tech-stack dl > div {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 0.6rem;
   border-top: 1px solid var(--line);
   padding-top: 0.75rem;
 }
@@ -17,6 +17,8 @@
 .tech-stack dt {
   display: flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: 0.5rem;
   font-weight: 650;
 }
@@ -26,5 +28,24 @@
 }
 
 .tech-stack dd {
-  margin: 0.6rem 0 0;
+  container-type: inline-size;
+  margin: 0;
+}
+
+.tech-stack .tech-chips {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+}
+
+.tech-stack .tech-chips > li {
+  min-height: 2.85rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+@container (width >= 29rem) {
+  .tech-stack .tech-chips {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }

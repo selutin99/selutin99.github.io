@@ -1,0 +1,18 @@
+extends ../layout
+
+block main
+  main.wrap.inner-page#main(tabindex="-1")
+    +intro()
+    ol.credential-list
+      each stage in content.stages
+        li
+          p.credential-date= stage.period
+          div
+            h2= stage.title
+            p.credential-issuer
+              +richText(stage.institution)
+            p.credential-note
+              +richText(stage.detail)
+            if stage.link
+              .credential-sources
+                +resourceLink(stage.link)

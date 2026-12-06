@@ -14,6 +14,16 @@
     "url": "https://github.com/selutin99",
     "icon": "github"
   },
+  "leetcode": {
+    "label": "LeetCode",
+    "url": "https://leetcode.com/u/selutin99/",
+    "icon": "leetcode"
+  },
+  "hackerrank": {
+    "label": "HackerRank",
+    "url": "https://www.hackerrank.com/profile/galua",
+    "icon": "hackerrank"
+  },
   "linkedin": {
     "label": "LinkedIn",
     "url": "https://www.linkedin.com/in/alexander-selyutin-java/",
@@ -33,7 +43,7 @@
       "en": "Habr Career"
     },
     "url": "https://career.habr.com/selutin99",
-    "icon": "briefcase"
+    "icon": "habr-career"
   },
   "institute": {
     "label": {
@@ -56,19 +66,81 @@
   "scopus": {
     "label": "Scopus",
     "url": "https://www.scopus.com/authid/detail.uri?authorId=57821992100",
-    "icon": "search"
+    "icon": "scopus"
   },
   "wos": {
     "label": "Web of Science",
     "url": "https://publons.com/researcher/PLR-9288-2026",
-    "icon": "globe"
+    "icon": "wos"
   },
   "elibrary": {
-    "label": {
-      "ru": "eLIBRARY.RU · РИНЦ",
-      "en": "eLIBRARY.RU"
-    },
+    "label": "eLIBRARY.ru",
     "url": "https://elibrary.ru/author_profile.asp?id=1187175",
-    "icon": "books"
+    "icon": "elibrary"
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "url": "https://wa.me/37124890230",
+    "icon": "whatsapp"
+  },
+  "email": {
+    "label": {
+      "ru": "Почта",
+      "en": "Mail"
+    },
+    "url": {
+      "ru": "mailto:aseliutin@ya99.ru",
+      "en": "mailto:selutin991@gmail.com"
+    },
+    "icon": "mail"
+  },
+  "youtube": {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/@galua",
+    "icon": "youtube"
+  },
+  "lumbarPresentation": {
+    "url": "https://youtu.be/Z7Yj8Qme7VU?si=dgRfqfta09nHalf_"
+  },
+  "umnikAnnouncement": {
+    "url": "https://vk.com/wall-30668616_2645"
+  },
+  "educationRepositories": {
+    "url": "https://github.com/selutin99?tab=repositories"
+  },
+  "alfaBank": {
+    "url": "https://alfabank.ru/"
+  },
+  "sberCreditCard": {
+    "url": "https://www.sberbank.com/ru/person/bank_cards/credit_cards/credit_sberkarta"
+  },
+  "ebscoLibraries": {
+    "url": "https://www.ebsco.com/academic-libraries"
+  },
+  "ebscoAccount": {
+    "url": "https://www.ebsco.com/products/ebscohost-collection-manager/request-account"
+  },
+  "o2uk": {
+    "url": "https://www.o2.co.uk/"
+  },
+  "o2Shop": {
+    "url": "https://www.o2.co.uk/shop/phones?cnd=new"
+  },
+  "sstu": {
+    "url": "https://www.sstu.ru/",
+    "label": {
+      "ru": "Саратовский государственный технический университет имени Гагарина Ю. А.",
+      "en": "Yuri Gagarin State Technical University of Saratov"
+    }
+  },
+  "saratovScienceCentre": {
+    "url": "http://xn--80azbkd5a.xn--p1ai/",
+    "label": {
+      "ru": "Федеральный исследовательский центр «Саратовский научный центр РАН»",
+      "en": "Federal Research Center “Saratov Scientific Centre of the Russian Academy of Sciences”"
+    }
+  },
+  "iptmu": {
+    "url": "https://iptmuran.ru/"
   }
 }

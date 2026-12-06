@@ -7,6 +7,7 @@
     "ru": "К основному содержимому",
     "en": "Skip to content"
   },
+  "menuLabel": { "ru": "Меню", "en": "Menu" },
   "navigationLabel": {
     "ru": "Страницы сайта",
     "en": "Main navigation"
@@ -19,13 +20,9 @@
         "en": "About"
       },
       "icon": "user",
-      "title": {
-        "ru": "Александр Селютин — личный сайт",
-        "en": "Alexander Selyutin — personal website"
-      },
       "description": {
-        "ru": "Разработка, исследования, преподавание и игры. Карьера и контакты Александра Селютина.",
-        "en": "Software engineering, research, teaching and browser games. Career and contact details for Alexander Selyutin."
+        "ru": "Александр Селютин, Java/Kotlin разработчик и кандидат технических наук. Опыт работы, исследования качества ПО, проекты и курсы на Stepik.",
+        "en": "Alexander Selyutin is a Java/Kotlin developer and Candidate of Technical Sciences. Explore his career, software quality research, projects and Stepik courses."
       }
     },
     {
@@ -35,15 +32,23 @@
         "en": "Career"
       },
       "icon": "briefcase",
-      "title": {
-        "ru": "Карьера — Александр Селютин",
-        "en": "Career — Alexander Selyutin"
-      },
       "description": {
         "ru": "Опыт работы Александра Селютина в Java-разработке.",
         "en": "Alexander Selyutin’s professional experience in Java development."
       },
       "script": "experience"
+    },
+    {
+      "id": "education",
+      "label": {
+        "ru": "Образование",
+        "en": "Education"
+      },
+      "icon": "graduation",
+      "description": {
+        "ru": "Бакалавриат и магистратура Александра Селютина в СГТУ, аспирантура ФИЦ СНЦ РАН и диссертация на степень кандидата технических наук.",
+        "en": "Alexander Selyutin’s bachelor’s and master’s degrees at Saratov State Technical University, postgraduate research and Candidate of Technical Sciences degree."
+      }
     },
     {
       "id": "technologies",
@@ -52,10 +57,6 @@
         "en": "Technologies"
       },
       "icon": "layers",
-      "title": {
-        "ru": "Технологии — Александр Селютин",
-        "en": "Technologies — Alexander Selyutin"
-      },
       "description": {
         "ru": "Технологии Александра Селютина по направлениям разработки.",
         "en": "Alexander Selyutin’s technology stack, grouped by field."
@@ -68,10 +69,6 @@
         "en": "Projects"
       },
       "icon": "projects",
-      "title": {
-        "ru": "Проекты — Александр Селютин",
-        "en": "Projects — Alexander Selyutin"
-      },
       "description": {
         "ru": "lumbar-spine для анализа МРТ, курсы galua-study на Stepik и игры galua-gameforge.",
         "en": "lumbar-spine for MRI analysis, galua-study courses on Stepik and galua-gameforge games."
@@ -84,17 +81,29 @@
         "en": "Articles"
       },
       "icon": "articles",
-      "title": {
-        "ru": "Статьи — Александр Селютин",
-        "en": "Articles — Alexander Selyutin"
-      },
       "description": {
         "ru": "Научные публикации и статьи Александра Селютина на Хабре с прямыми ссылками на оригиналы.",
         "en": "Research publications and Habr articles by Alexander Selyutin, with links to the originals."
       },
       "script": "publications"
+    },
+    {
+      "id": "certificates",
+      "label": {
+        "ru": "Сертификаты",
+        "en": "Certificates"
+      },
+      "icon": "award",
+      "description": {
+        "ru": "Сертификаты и профессиональные курсы Александра Селютина.",
+        "en": "Professional certificates and training completed by Alexander Selyutin."
+      }
     }
   ],
+  "preferencesLabel": {
+    "ru": "Язык и тема",
+    "en": "Language and theme"
+  },
   "languageLabel": {
     "ru": "Язык сайта",
     "en": "Site language"
@@ -107,8 +116,8 @@
     {
       "id": "auto",
       "label": {
-        "ru": "Тема браузера",
-        "en": "Use browser theme"
+        "ru": "Системная",
+        "en": "System"
       },
       "icon": "monitor"
     },
@@ -129,14 +138,38 @@
       "icon": "moon"
     }
   ],
-  "researchTitle": {
-    "ru": "Научные профили",
-    "en": "Research profiles"
-  },
-  "socialLinks": ["telegram", "hh", "github", "linkedin", "habr", "habrCareer"],
-  "researchLinks": ["institute", "orcid", "scopus", "wos", "elibrary"],
   "backToTop": {
     "ru": "Наверх",
     "en": "Back to top"
+  },
+  "profileGroups": {
+    "general": {
+      "title": {
+        "ru": "Общие ссылки",
+        "en": "General links"
+      },
+      "links": ["telegram", "whatsapp", "email", "youtube", "habr"]
+    },
+    "career": {
+      "title": {
+        "ru": "Карьера",
+        "en": "Career"
+      },
+      "links": [
+        "hh",
+        "habrCareer",
+        "linkedin",
+        "github",
+        "leetcode",
+        "hackerrank"
+      ]
+    },
+    "research": {
+      "title": {
+        "ru": "Научные профили",
+        "en": "Research profiles"
+      },
+      "links": ["institute", "orcid", "scopus", "wos", "elibrary"]
+    }
   }
 }

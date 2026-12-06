@@ -1,90 +1,62 @@
 {
-  "filtersLabel": {
-    "ru": "Фильтр публикаций",
-    "en": "Publication filter"
-  },
-  "filters": [
-    {
-      "id": "all",
-      "label": {
-        "ru": "Все",
-        "en": "All"
-      },
-      "icon": "grid"
+  "filtersLabel": { "ru": "Фильтр публикаций", "en": "Publication filter" },
+  "filters": ["all", "rinc", "vak", "wos", "scopus", "other"],
+  "categories": {
+    "all": { "label": { "ru": "Все", "en": "All" }, "icon": "grid" },
+    "rinc": {
+      "label": { "ru": "РИНЦ", "en": "RINTs" },
+      "icon": "research",
+      "filterIcon": "books"
     },
-    {
-      "id": "rinc",
-      "label": {
-        "ru": "РИНЦ",
-        "en": "RINTs"
-      },
-      "icon": "books"
+    "vak": {
+      "label": { "ru": "ВАК", "en": "VAK" },
+      "icon": "research",
+      "filterIcon": "award"
     },
-    {
-      "id": "vak",
-      "label": {
-        "ru": "ВАК",
-        "en": "VAK"
-      },
-      "icon": "award"
+    "wos": {
+      "label": "Web of Science Core Collection",
+      "icon": "wos",
+      "shortLabel": "Web of Science"
     },
-    {
-      "id": "wos",
-      "label": "Web of Science",
-      "icon": "globe",
-      "title": "Web of Science Core Collection"
-    },
-    {
-      "id": "scopus",
-      "label": "Scopus",
-      "icon": "search"
-    },
-    {
-      "id": "other",
-      "label": {
-        "ru": "Другие материалы",
-        "en": "Other publications"
-      },
+    "scopus": { "label": "Scopus", "icon": "scopus" },
+    "other": {
+      "label": { "ru": "Другие материалы", "en": "Other publications" },
       "icon": "document"
+    },
+    "habr": {
+      "label": { "ru": "Хабр", "en": "Habr" },
+      "icon": "habr",
+      "filter": "other"
+    },
+    "monograph": {
+      "label": { "ru": "Монография", "en": "Monograph" },
+      "icon": "research",
+      "filter": "other"
+    },
+    "research": {
+      "label": { "ru": "Научная публикация", "en": "Research publication" },
+      "icon": "research",
+      "filter": "other"
     }
-  ],
+  },
   "years": [
     {
       "year": "2025",
       "papers": [
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "IEEE · MLSD",
           "title": "Distance of Coupling as a Software Code Quality Metric for Large-Scale Systems",
           "url": "https://doi.org/10.1109/MLSD65526.2025.11220715",
-          "language": {
-            "ru": "en",
-            "en": null
-          },
-          "summary": {
-            "ru": "Исследуем, что связи между классами говорят о качестве архитектуры крупной системы.",
-            "en": "We examine what dependencies between classes reveal about the design of a large software system."
-          }
+          "language": { "ru": "en", "en": null }
         },
         {
-          "tags": ["other"],
-          "icon": "habr",
-          "category": {
-            "ru": "Хабр",
-            "en": "Habr"
-          },
-          "venue": "Java",
+          "categories": ["habr"],
           "title": {
             "ru": "jpeek – когда SonarQube мало",
             "en": "jpeek: When SonarQube Isn’t Enough"
           },
-          "url": "https://habr.com/ru/articles/912556/",
-          "summary": {
-            "ru": "Разбираю отчёт jpeek на примере Java-проекта и показываю, как читать метрики связности классов.",
-            "en": "I walk through a jpeek report from a Java project and explain how to read its class cohesion metrics."
-          }
+          "url": "https://habr.com/ru/articles/912556/"
         }
       ]
     },
@@ -92,12 +64,7 @@
       "year": "2024",
       "papers": [
         {
-          "tags": ["vak"],
-          "icon": "orcid",
-          "category": {
-            "ru": "ВАК",
-            "en": "VAK"
-          },
+          "categories": ["vak"],
           "venue": {
             "ru": "Автоматизация. Современные технологии",
             "en": "Automation. Modern Technologies"
@@ -106,16 +73,10 @@
             "ru": "Модели и методы управления качеством ERP-систем",
             "en": "Models and Methods for ERP System Quality Management"
           },
-          "url": "https://www.mashin.ru/eshop/journals/avtomatizaciya_i_sovremennye_tehnologii/2029/25/",
-          "summary": {
-            "ru": "Моделируем, как со временем меняется 21 характеристика качества промышленной ERP-системы.",
-            "en": "We model how 21 quality characteristics of an industrial ERP system change over time."
-          }
+          "url": "https://www.mashin.ru/eshop/journals/avtomatizaciya_i_sovremennye_tehnologii/2029/25/"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "IEEE · MLSD",
           "title": {
             "ru": "Системно-динамическая модель оценки качества информационных модулей ERP-систем",
@@ -124,16 +85,8 @@
           "url": "https://doi.org/10.1109/MLSD61779.2024.10739587"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "ВСПУ-2024",
-            "en": "VSPU 2024"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "ВСПУ-2024", "en": "VSPU 2024" },
           "title": {
             "ru": "Модель системной динамики для оценки качества ERP-систем",
             "en": "A System Dynamics Model for Assessing ERP System Quality"
@@ -141,12 +94,7 @@
           "url": "https://vspu2024.ipu.ru/node/14496"
         },
         {
-          "tags": ["vak"],
-          "icon": "orcid",
-          "category": {
-            "ru": "ВАК",
-            "en": "VAK"
-          },
+          "categories": ["vak"],
           "venue": {
             "ru": "Естественные и технические науки",
             "en": "Natural and Technical Sciences"
@@ -155,35 +103,21 @@
             "ru": "Количественный анализ качества ERP-систем",
             "en": "Quantitative Analysis of ERP System Quality"
           },
-          "url": "https://rucont.ru/efd/818607"
+          "url": "https://elibrary.ru/item.asp?id=67927834"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "Springer · Lecture Notes in Networks and Systems",
           "title": "Modeling and Characterization of the Air Transport System Using System Dynamics",
           "url": "https://doi.org/10.1007/978-3-031-54813-0_11",
-          "language": {
-            "ru": "en",
-            "en": null
-          }
+          "language": { "ru": "en", "en": null }
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "Springer · CoMeSySo",
           "title": "Neural Network Development for Quality Analysis of ERP Systems",
           "url": "https://doi.org/10.1007/978-3-031-53549-9_24",
-          "language": {
-            "ru": "en",
-            "en": null
-          },
-          "summary": {
-            "ru": "Предлагаем нейросетевую модель для оценки качества систем управления ресурсами предприятия.",
-            "en": "We develop a neural network to assess the quality of enterprise resource planning software."
-          }
+          "language": { "ru": "en", "en": null }
         }
       ]
     },
@@ -191,12 +125,7 @@
       "year": "2023",
       "papers": [
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
+          "categories": ["rinc"],
           "venue": {
             "ru": "Математическое и компьютерное моделирование в экономике, страховании и управлении рисками",
             "en": "Mathematical and Computer Modeling in Economics, Insurance and Risk Management"
@@ -208,12 +137,7 @@
           "url": "https://www.sgu.ru/sites/default/files/page/files/mkmesur-2023.pdf#page=127"
         },
         {
-          "tags": ["vak", "wos", "scopus"],
-          "icon": "orcid",
-          "category": {
-            "ru": "ВАК · Web of Science Core Collection · Scopus",
-            "en": "VAK · Web of Science Core Collection · Scopus"
-          },
+          "categories": ["vak", "wos", "scopus"],
           "venue": {
             "ru": "Автоматика и телемеханика",
             "en": "Automation and Remote Control"
@@ -225,9 +149,7 @@
           "url": "https://iptmuran.ru/publications/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%B8-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82/"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "IEEE · MLSD",
           "title": {
             "ru": "Разработка нейросетевой модели для анализа качества ERP-систем",
@@ -236,9 +158,7 @@
           "url": "https://doi.org/10.1109/mlsd58227.2023.10303871"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "IEEE · MLSD",
           "title": {
             "ru": "Модель и методы поддержки принятия решений для анализа последствий атмосферных выбросов химически опасных веществ на нефтеперерабатывающем предприятии",
@@ -247,33 +167,15 @@
           "url": "https://doi.org/10.1109/mlsd58227.2023.10303973"
         },
         {
-          "tags": ["other"],
-          "icon": "habr",
-          "category": {
-            "ru": "Хабр",
-            "en": "Habr"
-          },
-          "venue": {
-            "ru": "Личный опыт",
-            "en": "Personal experience"
-          },
+          "categories": ["habr"],
           "title": {
             "ru": "УМНИК Нейронет: стоило ли ввязываться",
             "en": "UMNIK Neuronet: Was It Worth It?"
           },
-          "url": "https://habr.com/ru/articles/767544/",
-          "summary": {
-            "ru": "Рассказываю, как получил грант на разработку программы анализа МРТ и что потребовалось для отчётности.",
-            "en": "My experience securing a grant for MRI analysis software and completing the reporting that came with it."
-          }
+          "url": "https://habr.com/ru/articles/767544/"
         },
         {
-          "tags": ["other"],
-          "icon": "orcid",
-          "category": {
-            "ru": "Монография",
-            "en": "Monograph"
-          },
+          "categories": ["monograph"],
           "venue": {
             "ru": "СГУ · ISBN 978-5-292-04823-7",
             "en": "Saratov State University · ISBN 978-5-292-04823-7"
@@ -285,12 +187,7 @@
           "url": "https://elibrary.ru/item.asp?id=54686252"
         },
         {
-          "tags": ["vak", "scopus"],
-          "icon": "orcid",
-          "category": {
-            "ru": "ВАК · Scopus",
-            "en": "VAK · Scopus"
-          },
+          "categories": ["vak", "scopus"],
           "venue": {
             "ru": "Мехатроника, автоматизация, управление",
             "en": "Mechatronics, Automation, Control"
@@ -302,12 +199,7 @@
           "url": "https://doi.org/10.17587/mau.24.451-461"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
+          "categories": ["rinc"],
           "venue": {
             "ru": "Проблемы управления в социально-экономических и технических системах",
             "en": "Control Problems in Socioeconomic and Technical Systems"
@@ -316,15 +208,10 @@
             "ru": "Анализ качества ERP-систем с открытым исходным кодом с использованием модели нечеткого вывода",
             "en": "Analyzing Open-Source ERP System Quality with a Fuzzy Inference Model"
           },
-          "url": "http://kpu.sstu.ru/files/file_1690906299.pdf"
+          "url": "https://elibrary.ru/item.asp?id=54367085"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
+          "categories": ["rinc"],
           "venue": {
             "ru": "Проблемы управления в социально-экономических и технических системах",
             "en": "Control Problems in Socioeconomic and Technical Systems"
@@ -333,39 +220,24 @@
             "ru": "Разработка алгоритмов компьютерной коррекции результатов нейросетевой сегментации межпозвоночных дисков и количественной оценки параметров обнаруженных патологий",
             "en": "Algorithms for Correcting Neural Network Disc Segmentation and Quantifying Detected Pathologies"
           },
-          "url": "http://kpu.sstu.ru/files/file_1690906299.pdf"
+          "url": "https://elibrary.ru/item.asp?id=54366892"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "Springer · Networks and Systems in Cybernetics",
           "title": "Data Forecasting Models and Decision-Making Methods in the Management System of a Flooded Object or Territory",
           "url": "https://doi.org/10.1007/978-3-031-35317-8_9",
-          "language": {
-            "ru": "en",
-            "en": null
-          }
+          "language": { "ru": "en", "en": null }
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "Springer · Networks and Systems in Cybernetics",
           "title": "Models and Algorithms for Process Management of Enterprises Equipment Repair in the Oil and Gas Industry",
           "url": "https://doi.org/10.1007/978-3-031-35317-8_7",
-          "language": {
-            "ru": "en",
-            "en": null
-          }
+          "language": { "ru": "en", "en": null }
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
+          "categories": ["rinc"],
           "venue": {
             "ru": "Информационные системы и технологии",
             "en": "Information Systems and Technologies"
@@ -377,41 +249,20 @@
           "url": "https://samsmu.ru/files/news/2023/0106/sbornik_190623.pdf#page=84"
         },
         {
-          "tags": ["vak"],
-          "icon": "orcid",
-          "category": {
-            "ru": "ВАК",
-            "en": "VAK"
-          },
-          "venue": {
-            "ru": "Современная наука",
-            "en": "Modern Science"
-          },
+          "categories": ["vak"],
+          "venue": { "ru": "Современная наука", "en": "Modern Science" },
           "title": {
             "ru": "Анализ качества Oracle ERP Cloud",
             "en": "Quality Analysis of Oracle ERP Cloud"
           },
-          "url": "http://www.nauteh-journal.ru/index.php/3/2023/%E2%84%9604/2/84791642-6130-4acc-98b4-7a17dd269c7c",
-          "summary": {
-            "ru": "Рассматриваем, по каким характеристикам можно оценивать качество облачной ERP-системы.",
-            "en": "We explore which characteristics are useful for assessing a cloud ERP system."
-          }
+          "url": "http://www.nauteh-journal.ru/index.php/3/2023/%E2%84%9604/2/84791642-6130-4acc-98b4-7a17dd269c7c"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "Springer · AIES",
           "title": "Computer Analysis of Lumbar Spine Magnetic Resonance Imaging Scans via Neural Network Algorithms",
           "url": "https://doi.org/10.1007/978-3-031-22938-1_39",
-          "language": {
-            "ru": "en",
-            "en": null
-          },
-          "summary": {
-            "ru": "Применяем нейросетевые алгоритмы для анализа МРТ поясничного отдела позвоночника.",
-            "en": "We apply neural networks to magnetic resonance images of the lumbar spine."
-          }
+          "language": { "ru": "en", "en": null }
         }
       ]
     },
@@ -419,9 +270,7 @@
       "year": "2022",
       "papers": [
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "IEEE · MLSD",
           "title": {
             "ru": "Повышение качества программного обеспечения у систем поддержки принятия решений и управления по критерию минимума потерь от вредных воздействий загрязнителей атмосферы",
@@ -430,9 +279,7 @@
           "url": "https://doi.org/10.1109/mlsd55143.2022.9934572"
         },
         {
-          "tags": ["scopus"],
-          "icon": "orcid",
-          "category": "Scopus",
+          "categories": ["scopus"],
           "venue": "IEEE · MLSD",
           "title": {
             "ru": "Мониторинг качества программного обеспечения компрессорной станции с использованием внешних программных комплексов",
@@ -441,37 +288,25 @@
           "url": "https://doi.org/10.1109/mlsd55143.2022.9934446"
         },
         {
-          "tags": ["wos", "scopus"],
-          "icon": "orcid",
-          "category": "Web of Science Core Collection · Scopus",
+          "categories": ["wos", "scopus"],
           "venue": "IFAC-PapersOnLine",
           "title": "Management of compressed air production at an industrial enterprise according to technical and economic criteria",
           "url": "https://doi.org/10.1016/j.ifacol.2022.07.032",
-          "language": {
-            "ru": "en",
-            "en": null
-          }
+          "language": { "ru": "en", "en": null }
         },
         {
-          "tags": ["wos", "scopus"],
-          "icon": "orcid",
-          "category": "Web of Science Core Collection · Scopus",
+          "categories": ["wos", "scopus"],
           "venue": "Springer · CSOC",
           "title": "Models and Algorithms for Analysis the Software Quality of the System of Automatic Segmentation and Pathology Analysis of the Lumbar Spine MRI Images",
           "url": "https://doi.org/10.1007/978-3-031-09070-7_37",
-          "language": {
-            "ru": "en",
-            "en": null
-          }
+          "language": { "ru": "en", "en": null }
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
+          "categories": ["rinc"],
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
           },
-          "venue": "eLIBRARY.RU",
           "title": {
             "ru": "Разработка программного обеспечения для интерактивного редактирования DICOM снимков",
             "en": "Developing Software for Interactive Editing of DICOM Images"
@@ -479,16 +314,8 @@
           "url": "https://elibrary.ru/item.asp?id=49354712"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "СибАК",
-            "en": "SibAC"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "СибАК", "en": "SibAC" },
           "title": {
             "ru": "Сравнительный анализ современных систем обработки снимков МРТ",
             "en": "A Comparative Analysis of Modern MRI Processing Systems"
@@ -496,22 +323,12 @@
           "url": "https://sibac.info/studconf/tech/cxii/246558"
         },
         {
-          "tags": ["other"],
-          "icon": "habr",
-          "category": {
-            "ru": "Хабр",
-            "en": "Habr"
-          },
-          "venue": "DevOps",
+          "categories": ["habr"],
           "title": {
             "ru": "Настройка CI/CD с AWS и Github Actions",
             "en": "Setting Up CI/CD with AWS and GitHub Actions"
           },
-          "url": "https://habr.com/ru/articles/657549/",
-          "summary": {
-            "ru": "Показываю, как собрать пайплайн для Flask-приложения с GitHub Actions и развернуть его в AWS.",
-            "en": "I build a deployment pipeline for a Flask application using GitHub Actions and AWS."
-          }
+          "url": "https://habr.com/ru/articles/657549/"
         }
       ]
     },
@@ -519,13 +336,11 @@
       "year": "2021",
       "papers": [
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
+          "categories": ["rinc"],
+          "venue": {
+            "ru": "Актуальные научные исследования в современном мире",
+            "en": "Actual Scientific Research in the Modern World"
           },
-          "venue": "eLIBRARY.RU",
           "title": {
             "ru": "Цифровое решение: рекомендательная система для пользователей московских библиотек",
             "en": "A Digital Recommendation System for Moscow Library Users"
@@ -533,12 +348,7 @@
           "url": "https://www.elibrary.ru/item.asp?id=47213969"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
+          "categories": ["rinc"],
           "venue": {
             "ru": "Проблемы управления в социально-экономических и технических системах",
             "en": "Control Problems in Socioeconomic and Technical Systems"
@@ -550,13 +360,11 @@
           "url": "https://www.elibrary.ru/item.asp?id=47189651"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
+          "categories": ["rinc"],
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
           },
-          "venue": "eLIBRARY.RU",
           "title": {
             "ru": "Способ автоматического обнаружения грыж Шморля на снимках МРТ поясничного отдела позвоночника",
             "en": "Automatic Detection of Schmorl’s Nodes on Lumbar Spine MRI Scans"
@@ -564,16 +372,8 @@
           "url": "https://www.elibrary.ru/item.asp?id=47189650"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "СибАК",
-            "en": "SibAC"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "СибАК", "en": "SibAC" },
           "title": {
             "ru": "Системы сегментации и анализа патологий межпозвоночных дисков на снимках МРТ поясничного отдела позвоночника",
             "en": "Systems for Segmenting and Analyzing Intervertebral Disc Pathologies on Lumbar MRI Scans"
@@ -586,16 +386,8 @@
       "year": "2020",
       "papers": [
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "СибАК",
-            "en": "SibAC"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "СибАК", "en": "SibAC" },
           "title": {
             "ru": "Диагностика диабета по пульсовому давлению",
             "en": "Diagnosing Diabetes Using Pulse Pressure"
@@ -603,16 +395,8 @@
           "url": "https://sibac.info/studconf/natur/xciii/190231"
         },
         {
-          "tags": ["vak"],
-          "icon": "orcid",
-          "category": {
-            "ru": "ВАК",
-            "en": "VAK"
-          },
-          "venue": {
-            "ru": "Современная наука",
-            "en": "Modern Science"
-          },
+          "categories": ["vak"],
+          "venue": { "ru": "Современная наука", "en": "Modern Science" },
           "title": {
             "ru": "Разработка нейросетевой модели для диагностирования болезней желудочно-кишечного тракта у собак",
             "en": "Developing a Neural Network Model for Diagnosing Gastrointestinal Diseases in Dogs"
@@ -620,16 +404,8 @@
           "url": "http://www.nauteh-journal.ru/index.php/3/2020/%E2%84%9612/088c84b3-0cc1-4d62-8926-8e59532a43a9"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "Научный форум",
-            "en": "Nauchforum"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "Научный форум", "en": "Nauchforum" },
           "title": {
             "ru": "Разработка нейросетевой модели для диагностирования болей в пояснице",
             "en": "Developing a Neural Network Model for Diagnosing Low Back Pain"
@@ -637,16 +413,8 @@
           "url": "https://nauchforum.ru/journal/stud/118/75783"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "СибАК",
-            "en": "SibAC"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "СибАК", "en": "SibAC" },
           "title": {
             "ru": "Разработка нейросетевой модели, прогнозирующей вероятность успеха малого бизнеса в Саратовской области в условиях пандемии",
             "en": "A Neural Network Model for Predicting Small Business Success in the Saratov Region During the Pandemic"
@@ -654,16 +422,8 @@
           "url": "https://sibac.info/studconf/science/xcv/182492"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "СибАК",
-            "en": "SibAC"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "СибАК", "en": "SibAC" },
           "title": {
             "ru": "Разработка нейросетевой модели для диагностики сердечных заболеваний",
             "en": "Developing a Neural Network Model for Diagnosing Heart Disease"
@@ -671,13 +431,11 @@
           "url": "https://sibac.info/studconf/tech/xc/181340"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
+          "categories": ["rinc"],
+          "venue": {
+            "ru": "Проблемы управления в социально-экономических и технических системах",
+            "en": "Control Problems in Socioeconomic and Technical Systems"
           },
-          "venue": "eLIBRARY.RU",
           "title": {
             "ru": "Разработка программного обеспечения построения нечётких деревьев решений",
             "en": "Software for Building Fuzzy Decision Trees"
@@ -685,12 +443,7 @@
           "url": "https://www.elibrary.ru/item.asp?id=43787988"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
+          "categories": ["rinc"],
           "venue": {
             "ru": "Проблемы управления в социально-экономических и технических системах",
             "en": "Control Problems in Socioeconomic and Technical Systems"
@@ -707,13 +460,8 @@
       "year": "2019",
       "papers": [
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": "eLIBRARY.RU",
+          "categories": ["rinc"],
+          "venue": "Colloquium-journal",
           "title": {
             "ru": "Разработка информационной системы для классификации мозговых опухолей на снимках МРТ",
             "en": "An Information System for Classifying Brain Tumors on MRI Scans"
@@ -721,13 +469,8 @@
           "url": "https://www.elibrary.ru/item.asp?id=39246687"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": "eLIBRARY.RU",
+          "categories": ["rinc"],
+          "venue": "Colloquium-journal",
           "title": {
             "ru": "Разработка информационной системы для дифференцирования лихорадки, вызванной инфекционными заболеваниями от лихорадки неясного генеза",
             "en": "An Information System for Distinguishing Infectious Fever from Fever of Unknown Origin"
@@ -740,12 +483,7 @@
       "year": "2018",
       "papers": [
         {
-          "tags": ["other"],
-          "icon": "orcid",
-          "category": {
-            "ru": "Научная публикация",
-            "en": "Research publication"
-          },
+          "categories": ["research"],
           "venue": "FORTUS",
           "title": {
             "ru": "Эконометрический анализ факторов, формирующих курс российского рубля",
@@ -754,25 +492,13 @@
           "url": "https://fortus-science.ru/index.php/rgu3/article/view/91"
         },
         {
-          "tags": ["rinc"],
-          "icon": "orcid",
-          "category": {
-            "ru": "РИНЦ",
-            "en": "RINTs"
-          },
-          "venue": {
-            "ru": "Молодой учёный",
-            "en": "Young Scientist"
-          },
+          "categories": ["rinc"],
+          "venue": { "ru": "Молодой учёный", "en": "Young Scientist" },
           "title": {
             "ru": "Аппроксимация полиномов n степени методом наименьших квадратов",
             "en": "Approximating Polynomials of Degree n with Least Squares"
           },
-          "url": "https://moluch.ru/archive/202/49571/",
-          "summary": {
-            "ru": "Вывожу формулы для подбора коэффициентов полинома и показываю, как реализовал расчёт на C#.",
-            "en": "I derive formulas for fitting a polynomial and show how I implemented the calculation in C#."
-          }
+          "url": "https://moluch.ru/archive/202/49571/"
         }
       ]
     }

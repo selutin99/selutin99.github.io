@@ -1,0 +1,31 @@
+extends ../layout
+
+mixin credentialList(items, headingTag)
+  - const dateFormat = new Intl.DateTimeFormat(language, { month: "long", year: "numeric", timeZone: "UTC" })
+  - const hoursFormat = new Intl.NumberFormat(language, { style: "unit", unit: "hour", unitDisplay: "long" })
+  ul.credential-list
+    each item in items
+      li
+        time.credential-date(datetime=item.date)= dateFormat.format(new Date(item.date + "-01T00:00:00Z"))
+        div
+          #{headingTag}
+            if item.url
+              +tabLink(item.url).inline-link
+                span= item.title
+                +icon("award")
+            else
+              = item.title
+          p.credential-issuer
+            = item.issuer
+            if item.hours
+              = " · " + hoursFormat.format(item.hours)
+          if item.credentialId
+            p.credential-note= content.credentialLabel + " " + item.credentialId
+
+block main
+  main.wrap.inner-page#main(tabindex="-1")
+    +intro()
+    +credentialList(content.items, "h2")
+    section.professional-development(aria-labelledby="professional-development")
+      h2#professional-development= content.professionalDevelopment.title
+      +credentialList(content.professionalDevelopment.items, "h3")

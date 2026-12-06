@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, relative, resolve, sep } from "node:path";
-import { parseHTML } from "linkedom";
+import { DOMParser, parseHTML } from "linkedom";
 import { dist } from "./paths";
+import { publicBaseUrl } from "./seo";
 
 const localOrigin = "https://portfolio.invalid";
 const htmlFiles = readdirSync(dist, {
@@ -16,19 +17,61 @@ const pages = new Map(
   ]),
 );
 
+const robots = readFileSync(join(dist, "robots.txt"), "utf8");
+const sitemapUrl = /^Sitemap: (\S+)$/m.exec(robots)?.[1];
+const published =
+  publicBaseUrl() ?? (sitemapUrl ? new URL("./", sitemapUrl) : undefined);
+const siteBase = published ?? new URL(localOrigin + "/");
+assert.match(robots, /^User-agent: \*\r?\nAllow: \/$/m);
+if (published) {
+  assert.equal(sitemapUrl, new URL("sitemap.xml", published).href);
+  const sitemap = new DOMParser().parseFromString(
+    readFileSync(join(dist, "sitemap.xml"), "utf8"),
+    "text/xml",
+  );
+  const locations = Array.from(
+    sitemap.getElementsByTagName("loc"),
+    (node) => node.textContent,
+  );
+  assert.deepEqual(
+    locations.sort(),
+    [...pages.keys()].map((name) => new URL(name, published).href).sort(),
+  );
+}
+
+const spritePath = "assets/icons.svg";
+const sprite = new DOMParser().parseFromString(
+  readFileSync(join(dist, spritePath), "utf8"),
+  "image/svg+xml",
+);
+
 function checkReference(source: string, value: string) {
   const url = new URL(value, localOrigin + "/" + source);
   if (url.origin !== localOrigin) return;
   const target = decodeURIComponent(url.pathname.slice(1));
   assert(existsSync(join(dist, target)), `${source}: missing ${value}`);
-  if (url.hash)
-    assert(
-      pages.get(target)?.getElementById(decodeURIComponent(url.hash.slice(1))),
-      `${source}: missing anchor ${value}`,
-    );
+  if (url.hash) {
+    const id = decodeURIComponent(url.hash.slice(1));
+    if (target === spritePath) {
+      assert.equal(
+        sprite.getElementById(id)?.localName,
+        "symbol",
+        `${source}: missing icon ${value}`,
+      );
+    } else {
+      assert(
+        pages.get(target)?.getElementById(id),
+        `${source}: missing anchor ${value}`,
+      );
+    }
+  }
 }
 
 for (const [source, doc] of pages) {
+  assert(
+    !doc.querySelector('symbol[id^="icon-"]'),
+    `${source}: icon sprite is embedded in HTML`,
+  );
   for (const node of doc.querySelectorAll("[href], [src]")) {
     const value = node.getAttribute("href") ?? node.getAttribute("src");
     if (value) checkReference(source, value);
@@ -42,23 +85,76 @@ for (const [source, doc] of pages) {
       }
     }
   }
-  const active = doc.querySelectorAll('.menu [aria-current="page"]');
-  assert.equal(active.length, 1, source);
-  assert.equal(active[0].getAttribute("href"), source.split("/").pop(), source);
-  const partner = doc.querySelector('link[rel="alternate"]');
-  assert(partner, `${source}: missing language alternate`);
-  const target = new URL(
-    partner.getAttribute("href")!,
-    localOrigin + "/" + source,
-  );
-  const translated = pages.get(target.pathname.slice(1));
-  assert.equal(
-    translated?.documentElement.lang ||
-      translated?.documentElement.getAttribute("lang"),
-    partner.getAttribute("hreflang"),
-    source,
-  );
-  assert(doc.querySelector('a.back-to-top[href="#top"]'), source);
+  const section = doc.querySelector(
+    '.menu-wide [aria-current="page"] span',
+  )?.textContent;
+  const author = doc
+    .querySelector('meta[name="author"]')
+    ?.getAttribute("content");
+  assert(section && author, source);
+  assert.equal(doc.title, section + " | " + author, source);
+  for (const variant of [".menu-wide", ".menu-compact"]) {
+    const active = doc.querySelectorAll(variant + ' [aria-current="page"]');
+    assert.equal(active.length, 1, source);
+    assert.equal(
+      active[0].getAttribute("href"),
+      source.split("/").pop(),
+      source,
+    );
+  }
+  function checkHeadUrl(selector: string, path: string) {
+    const matches = doc.querySelectorAll(selector);
+    assert.equal(matches.length, 1, source + ": " + selector);
+    const href = matches[0].getAttribute("href");
+    assert(href, source);
+    const expected = new URL(path, siteBase);
+    assert.equal(
+      new URL(href, new URL(source, siteBase)).href,
+      expected.href,
+      source,
+    );
+    if (published) assert.equal(href, expected.href, source);
+  }
+
+  checkHeadUrl('link[rel="canonical"]', source);
+  const filename = source.split("/").pop()!;
+  for (const language of ["ru", "en"]) {
+    const target = (language === "en" ? "en/" : "") + filename;
+    assert.equal(
+      pages.get(target)?.documentElement.getAttribute("lang"),
+      language,
+      source,
+    );
+    checkHeadUrl('link[rel="alternate"][hreflang="' + language + '"]', target);
+  }
+  if (filename === "index.html") {
+    checkHeadUrl('link[hreflang="x-default"]', "./");
+    const profile = JSON.parse(
+      doc.querySelector('script[type="application/ld+json"]')!.textContent,
+    );
+    assert.equal(
+      profile.mainEntity.name,
+      doc.querySelector("h1")!.textContent.trim(),
+      source,
+    );
+  }
+  for (const link of doc.querySelectorAll("a[href]")) {
+    const href = link.getAttribute("href")!;
+    const destination = new URL(href, localOrigin + "/" + source);
+    if (destination.origin === localOrigin) {
+      assert.equal(link.getAttribute("target"), null, source + ": " + href);
+    } else {
+      assert.equal(link.getAttribute("target"), "_blank", source + ": " + href);
+      assert(
+        link.getAttribute("rel")?.split(/\s+/).includes("noopener"),
+        source,
+      );
+    }
+  }
+  for (const button of doc.querySelectorAll("button[data-scroll-to]")) {
+    assert(doc.getElementById(button.getAttribute("data-scroll-to")!), source);
+  }
+  assert(doc.querySelector('button.back-to-top[data-scroll-to="top"]'), source);
 }
 
 for (const file of readdirSync(join(dist, "assets/css"))) {

@@ -29,18 +29,14 @@
   font-weight: 540;
 }
 
-.location {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  margin-top: 0.4rem;
-  color: var(--muted);
-  font-size: 0.88rem;
+.profile-groups {
+  display: grid;
+  gap: 0.65rem;
+  margin-block: 1.5rem;
 }
 
-.location .icon {
-  width: 0.96rem;
-  height: 0.96rem;
+.profile-groups .profile-links {
+  justify-content: center;
 }
 
 .profile-description {
@@ -49,6 +45,8 @@
   color: var(--ink);
   font-size: clamp(1rem, 1.4vw, 1.07rem);
   line-height: 1.73;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .profile-description p + p {

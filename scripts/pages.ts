@@ -2,13 +2,13 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { renderFile } from "pug";
 import { src } from "./paths";
+import { profilePageJson } from "./seo";
 import type { Language } from "../src/shared/language";
 
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 interface Page {
   id: string;
   label: string;
-  title: string;
   description: string;
   icon: string;
   script?: string;
@@ -36,25 +36,48 @@ function localize(value: Json, language: Language): Json {
   );
 }
 
-export function renderPages() {
+export function renderPages(base?: URL) {
   const pages = [];
   const siteData = readData("site");
   const linkData = readData("links");
   for (const { id: language } of languages) {
-    const site = localize(siteData, language) as { pages: Page[] } & Record<
+    const site = localize(siteData, language) as {
+      name: string;
+      pages: Page[];
+    } & Record<string, unknown>;
+    const links = localize(linkData, language) as Record<
       string,
-      unknown
+      { url: string }
     >;
-    const links = localize(linkData, language);
     const prefix = language === "en" ? "../" : "";
+    const publicUrl = (path: string) =>
+      base ? new URL(path, base).href : prefix + path;
     for (const page of site.pages) {
+      const pathFor = (target: Language) =>
+        (target === "en" ? "en/" : "") + page.id + ".html";
+      const filename = pathFor(language);
+      const pageUrl = (target: Language) => publicUrl(pathFor(target));
       const languageUrl = (target: Language) =>
-        prefix +
-        (target === "en" ? "en/" : "") +
-        page.id +
-        ".html?lang=" +
-        target;
-      const filename = (language === "en" ? "en/" : "") + page.id + ".html";
+        prefix + pathFor(target) + "?lang=" + target;
+      const content = localize(
+        readData(page.id === "index" ? "home" : page.id),
+        language,
+      );
+      let profileJson: string | undefined;
+      if (page.id === "index") {
+        const home = content as { role: string; portrait: string };
+        profileJson = profilePageJson(pageUrl(language), language, {
+          name: site.name,
+          jobTitle: home.role,
+          image: publicUrl("assets/" + home.portrait),
+          sameAs: [
+            links.orcid.url,
+            links.github.url,
+            links.linkedin.url,
+            links.institute.url,
+          ],
+        });
+      }
       const html = renderFile(join(src, "templates/pages", page.id + ".pug"), {
         doctype: "html",
         pretty: true,
@@ -64,14 +87,13 @@ export function renderPages() {
         language,
         languages,
         languageUrl,
-        alternate: language === "ru" ? "en" : "ru",
+        pageUrl,
+        entryUrl: base?.href ?? prefix + "./",
+        profileJson,
         assets: prefix + "assets/",
-        content: localize(
-          readData(page.id === "index" ? "home" : page.id),
-          language,
-        ),
+        content,
       });
-      pages.push({ filename, html, language, title: page.title });
+      pages.push({ filename, html, language });
     }
   }
   return pages;

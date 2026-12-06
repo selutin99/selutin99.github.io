@@ -1,0 +1,86 @@
+{
+  "stages": [
+    {
+      "period": {
+        "ru": "Защита 18 декабря 2025",
+        "en": "Defended 18 December 2025"
+      },
+      "title": {
+        "ru": "Кандидат технических наук",
+        "en": "Candidate of Technical Sciences"
+      },
+      "institution": {
+        "link": "sstu"
+      },
+      "detail": {
+        "ru": "Диссертация «Методы и алгоритмы повышения эффективности программного обеспечения систем управления ресурсами промышленных предприятий»",
+        "en": "Dissertation on methods and algorithms for improving the efficiency of enterprise resource planning software in industrial enterprises."
+      },
+      "link": {
+        "label": {
+          "ru": "Диссертация на сайте СГТУ",
+          "en": "Dissertation on the university website (in Russian)"
+        },
+        "url": "https://www.sstu.ru/aspirantu/dissertation/selyutin-aleksandr-dmitrievich.html",
+        "hreflang": "ru",
+        "icon": "document"
+      }
+    },
+    {
+      "period": "2022–2025",
+      "title": {
+        "ru": "Аспирантура",
+        "en": "Postgraduate research"
+      },
+      "institution": {
+        "link": "saratovScienceCentre"
+      },
+      "detail": {
+        "ru": [
+          "Очная аспирантура в ",
+          {
+            "link": "iptmu",
+            "text": "ИПТМУ РАН"
+          },
+          ". Специальность 2.3.1 «Системный анализ, управление и обработка информации, статистика»"
+        ],
+        "en": [
+          "Full-time postgraduate research at the ",
+          {
+            "link": "iptmu",
+            "text": "Institute of Precision Mechanics and Control"
+          },
+          ". Specialty 2.3.1, System Analysis, Control and Information Processing, Statistics"
+        ]
+      }
+    },
+    {
+      "period": "2020–2022",
+      "title": {
+        "ru": "Магистратура",
+        "en": "Master’s degree"
+      },
+      "institution": {
+        "link": "sstu"
+      },
+      "detail": {
+        "ru": "09.04.02 Информационные системы и технологии. Диплом с отличием",
+        "en": "09.04.02 Information Systems and Technologies. Graduated with honours"
+      }
+    },
+    {
+      "period": "2016–2020",
+      "title": {
+        "ru": "Бакалавриат",
+        "en": "Bachelor’s degree"
+      },
+      "institution": {
+        "link": "sstu"
+      },
+      "detail": {
+        "ru": "09.03.02 Информационные системы и технологии. Диплом с отличием",
+        "en": "09.03.02 Information Systems and Technologies. Graduated with honours"
+      }
+    }
+  ]
+}

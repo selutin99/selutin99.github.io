@@ -1,0 +1,107 @@
+{
+  "credentialLabel": {
+    "ru": "Номер сертификата",
+    "en": "Credential ID"
+  },
+  "items": [
+    {
+      "title": {
+        "ru": "Введение в Kotlin",
+        "en": "Introduction to Kotlin"
+      },
+      "issuer": "Stepik",
+      "date": "2026-02",
+      "url": "https://stepik.org/cert/3149296"
+    },
+    {
+      "title": {
+        "ru": "Kubernetes для начинающих + практический опыт",
+        "en": "Kubernetes for beginners + hands-on experience"
+      },
+      "issuer": "Stepik",
+      "date": "2023-03",
+      "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/113/693/diploma/da9b169cae8b9c1c3bf565aacfa35eef.png"
+    },
+    {
+      "title": {
+        "ru": "Docker + Ansible - с нуля, деплой и управление Swarm",
+        "en": "Docker + Ansible: deployment and Swarm management from scratch"
+      },
+      "issuer": "Stepik",
+      "date": "2022-04",
+      "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/060/779/diploma/0def8bf23186d830819344c7cca2fb98.png"
+    },
+    {
+      "title": "CB030 - Essentials of Couchbase Enterprise NoSQL",
+      "issuer": "Couchbase",
+      "date": "2020-01",
+      "credentialId": "38172257"
+    },
+    {
+      "title": "CB130J - Intro to the Couchbase SDK (Java)",
+      "issuer": "Couchbase",
+      "date": "2019-12",
+      "credentialId": "38172259",
+      "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/283/710/diploma/5a8f4f414222732fd9326e83d88416c5.jpg"
+    },
+    {
+      "title": {
+        "ru": "Java-разработчик",
+        "en": "Java developer"
+      },
+      "issuer": {
+        "ru": "Учебный центр Netcracker",
+        "en": "Netcracker Training Center"
+      },
+      "date": "2019-06",
+      "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/013/377/diploma/994372c17c018b52429acf30f737ac33.jpg"
+    }
+  ],
+  "professionalDevelopment": {
+    "title": {
+      "ru": "Курсы повышения квалификации",
+      "en": "Continuing professional development"
+    },
+    "items": [
+      {
+        "title": {
+          "ru": "Коммерциализация инновационных проектов",
+          "en": "Commercialization of innovation projects"
+        },
+        "issuer": {
+          "ru": "АНО ФИРОН",
+          "en": "FIRON"
+        },
+        "date": "2023-02",
+        "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/113/696/diploma/681a31138eceffcdca254f432f26fb34.png",
+        "hours": 36
+      },
+      {
+        "title": {
+          "ru": "Объектно-ориентированное программирование на языке Java",
+          "en": "Object-oriented programming in Java"
+        },
+        "issuer": {
+          "ru": "СГТУ имени Ю. А. Гагарина",
+          "en": "Yuri Gagarin State Technical University of Saratov"
+        },
+        "date": "2021-12",
+        "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/049/420/diploma/01d1aa8e0bb42a69dc57bf5826219394.jpg",
+        "hours": 40
+      },
+      {
+        "title": {
+          "ru": "Информационные технологии в научно-исследовательской работе",
+          "en": "Information technology in scientific research"
+        },
+        "issuer": {
+          "ru": "СГТУ имени Ю. А. Гагарина",
+          "en": "Yuri Gagarin State Technical University of Saratov"
+        },
+        "date": "2019-11",
+        "url": "https://habrastorage.org/getpro/moikrug/uploads/additional_education/000/037/254/diploma/b9148c70a7f09a26691201b47bbb6122.jpg",
+        "hours": 16
+      }
+    ]
+  }
+}

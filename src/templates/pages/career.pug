@@ -1,8 +1,9 @@
 extends ../layout
 
 block main
-  main.wrap.inner-page.career-page#main
+  main.wrap.inner-page.career-page#main(tabindex="-1")
     +intro()
+      +profileGroup(site.profileGroups.career)
     section.career#experience(aria-labelledby="experience-title")
       .experience-heading
         h2#experience-title= content.heading
@@ -13,7 +14,8 @@ block main
             img.company-logo(src=assets + "images/companies/" + job.image width="48" height="48" alt="")
             div
               .job-info
-                a.company(id="company-" + job.id href=job.url)= job.name
+                +tabLink(job.url).company(id="company-" + job.id)
+                  = job.name
                 .date
                   time(datetime=job.start.value)= job.start.label
                   = " – "
@@ -24,10 +26,12 @@ block main
                   span.job-length
               .job-context= job.context
               h3(lang="en")= job.role
-              p= job.description
+              p
+                +richText(job.description)
               ul.job-details
                 each detail in job.details
-                  li= detail
+                  li
+                    +richText(detail, true)
               div(role="group" aria-labelledby="job-tech-" + job.id + " company-" + job.id)
                 h4.job-tech-label(id="job-tech-" + job.id)= content.technologiesLabel
                 +chips(job.technologies)

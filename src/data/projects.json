@@ -8,12 +8,8 @@
     },
     "image": "lumbar-spine.png",
     "description": {
-      "ru": "Разработал программу для анализа МРТ поясничного отдела позвоночника. Нейросеть выделяет межпозвоночные диски, чтобы рентгенолог мог оценить их состояние.",
-      "en": "I developed software for analyzing lumbar spine MRI scans. A neural network segments the intervertebral discs so a radiologist can assess their condition."
-    },
-    "historyTitle": {
-      "ru": "История проекта",
-      "en": "Project history"
+      "ru": "Разработал программу для анализа МРТ поясничного отдела позвоночника. Нейросеть выделяет межпозвоночные диски, чтобы рентгенолог мог оценить их состояние",
+      "en": "I developed software for analyzing lumbar spine MRI scans. A neural network segments the intervertebral discs so a radiologist can assess their condition"
     },
     "history": [
       {
@@ -21,7 +17,7 @@
           "ru": "Грант «УМНИК» № 16252ГУ/2021",
           "en": "UMNIK grant No. 16252ГУ/2021"
         },
-        "url": "https://fasie.ru/programs/programma-umnik/",
+        "url": "https://vk.ru/wall-30668616_2645",
         "icon": "medal"
       },
       {
@@ -70,8 +66,16 @@
     },
     "image": "galua-study.png",
     "description": {
-      "ru": "На Stepik веду два практических курса для тех, кто пишет на Python. В одном разбираю типы и проверку данных, в другом мы собираем веб-приложение на Flask.",
-      "en": "I teach two hands-on courses on Stepik for Python developers. One explores types and data validation. In the other, we build a web application with Flask. Both courses are in Russian."
+      "ru": "Создаю образовательные курсы и интерактивные учебные ресурсы для разработчиков",
+      "en": "I create courses and interactive learning resources for developers"
+    },
+    "profile": {
+      "label": {
+        "ru": "Профиль Stepik",
+        "en": "Stepik profile"
+      },
+      "url": "https://stepik.org/users/30316461/teach",
+      "icon": "book"
     },
     "courses": [
       {
@@ -79,7 +83,6 @@
           "ru": "Типизированный Python",
           "en": "Typed Python"
         },
-        "detail": "mypy, generics, Pydantic",
         "url": "https://stepik.org/course/294191/",
         "image": "stepik-294191.png"
       },
@@ -87,10 +90,6 @@
         "label": {
           "ru": "Flask: подробный курс веб-разработки",
           "en": "Web Development with Flask"
-        },
-        "detail": {
-          "ru": "Базы данных, авторизация, REST API",
-          "en": "Databases, authentication, REST APIs"
         },
         "url": "https://stepik.org/course/307044/",
         "image": "stepik-307044.png"
@@ -106,8 +105,8 @@
     },
     "image": "galua-gameforge.png",
     "description": {
-      "ru": "Делаю игры для компьютера и телефона. В моей версии 2048 есть бонусы, в судоку — три уровня сложности, а в Blackjack: World Tour — путешествие по пяти локациям с виртуальными фишками.",
-      "en": "I make games for desktop and mobile. My take on 2048 adds bonuses, Sudoku offers three difficulty levels, and Blackjack: World Tour takes players through five destinations with virtual chips."
+      "ru": "Создаю браузерные игры для настольных/планшетных/мобильных устройств",
+      "en": "I create browser games for desktops, tablets and mobile phones"
     },
     "play": {
       "label": {
@@ -127,14 +126,66 @@
       },
       {
         "label": {
-          "ru": "Судоку",
-          "en": "Sudoku"
+          "ru": "Судоку уровни",
+          "en": "Sudoku Levels"
         },
         "image": "game-sudoku.png"
       },
       {
         "label": "Blackjack: World Tour",
         "image": "game-blackjack.png"
+      }
+    ]
+  },
+  "channel": {
+    "image": "youtube.svg",
+    "name": {
+      "ru": "YouTube канал",
+      "en": "YouTube channel"
+    },
+    "description": {
+      "ru": "Рассказываю о технологиях. Показываю демо своих разработок",
+      "en": "I talk about technology. I share demos of my own projects"
+    },
+    "videos": [
+      {
+        "label": {
+          "ru": "Что такое IaaS, PaaS, SaaS?",
+          "en": "What are IaaS, PaaS and SaaS?"
+        },
+        "url": "https://www.youtube.com/watch?v=jSLv6uOu0TM"
+      },
+      {
+        "label": {
+          "ru": "ngrok. Обзорное видео. Что такое? Как установить?",
+          "en": "What is ngrok and how do you install it?"
+        },
+        "url": "https://www.youtube.com/watch?v=uHOSaErMgvM"
+      },
+      {
+        "label": {
+          "ru": "Система оценки качества ПО",
+          "en": "Software quality assessment system"
+        },
+        "url": "https://www.youtube.com/watch?v=80nRI9BemWI"
+      },
+      {
+        "label": {
+          "ru": "Система оценки качества ПО v2",
+          "en": "Software quality assessment system v2"
+        },
+        "url": "https://www.youtube.com/watch?v=f_lncY-dJhs"
+      },
+      {
+        "label": "bot-anywhere",
+        "url": "https://www.youtube.com/watch?v=-UNMxIosmiA"
+      },
+      {
+        "label": {
+          "ru": "lumbar-spine - презентация",
+          "en": "lumbar-spine project presentation"
+        },
+        "url": "https://www.youtube.com/watch?v=bC2dg2n0zu0"
       }
     ]
   }

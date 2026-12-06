@@ -8,9 +8,15 @@ html(lang=language)
     meta(name="color-scheme" content="light dark")
     meta(name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff")
     meta(name="theme-color" media="(prefers-color-scheme: dark)" content="#161820")
-    title= page.title
+    title= page.label + " | " + site.name
     meta(name="description" content=page.description)
-    link(rel="alternate" hreflang=alternate href=languageUrl(alternate))
+    meta(name="author" content=site.name)
+    link(rel="canonical" href=pageUrl(language))
+    each option in languages
+      link(rel="alternate" hreflang=option.id href=pageUrl(option.id))
+    if page.id === "index"
+      link(rel="alternate" hreflang="x-default" href=entryUrl)
+      script(type="application/ld+json")!= profileJson
     link(rel="icon" href=assets + "images/monogram.svg" type="image/svg+xml")
     script(src=assets + "js/language.js")
     script(src=assets + "js/theme.js")
@@ -20,10 +26,15 @@ html(lang=language)
     if page.script
       script(defer src=assets + "js/" + page.script + ".js")
   body
-    a.skip(href="#main")= site.skip
+    button.skip(type="button" data-scroll-to="main" hidden)= site.skip
+    noscript
+      a.skip(href="#main")= site.skip
     include components/header
     block main
-    a.back-to-top(href="#top")
+    button.back-to-top(type="button" data-scroll-to="top" hidden)
       +icon("arrow-up")
       span= site.backToTop
-    include components/icons.svg
+    noscript
+      a.back-to-top(href="#top")
+        +icon("arrow-up")
+        span= site.backToTop

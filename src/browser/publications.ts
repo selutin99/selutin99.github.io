@@ -14,17 +14,14 @@ if (controls) {
   for (const button of buttons) {
     const filter = button.dataset.filter!;
     const counter = button.querySelector("span");
-    if (counter)
-      counter.textContent = String(
-        papers.filter((paper) => matches(paper, filter)).length,
-      );
+    const count = papers.filter((paper) => matches(paper, filter)).length;
+    if (counter) counter.textContent = String(count);
     button.addEventListener("click", () => {
       for (const other of buttons)
         other.setAttribute("aria-pressed", String(other === button));
       for (const paper of papers) paper.hidden = !matches(paper, filter);
       for (const year of years)
         year.hidden = !year.querySelector(".paper:not([hidden])");
-      const count = papers.filter((paper) => !paper.hidden).length;
       const label =
         document.documentElement.lang === "en"
           ? "Publications shown: "

@@ -5,7 +5,7 @@
 .experience-heading {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 0.45rem 1rem;
 }
 
@@ -13,7 +13,14 @@
   color: var(--accent);
   background: var(--active);
   border-radius: 0.5rem;
-  padding: 0.3rem 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: clamp(1.65rem, 2.85vw, 2.3rem);
+  padding: 0.25rem 0.65rem;
+  line-height: 1.2;
+
+  // Align the badge with the visible letters, including descenders.
+  translate: 0 clamp(0.125rem, 0.2vw, 0.2rem);
   font-size: 0.95rem;
   font-weight: 580;
 }
@@ -33,7 +40,6 @@
   list-style-type: "–  ";
   padding-inline-start: 1.15rem;
   margin-block: 0.65rem;
-  line-height: 1.6;
 }
 
 .jobs {
@@ -95,6 +101,12 @@
   margin: 0.85rem 0 0.45rem;
   font-size: 0.9rem;
   font-weight: 650;
+}
+
+.jobs .tech-chips,
+.jobs .tech-chips > li {
+  justify-content: flex-start;
+  text-align: start;
 }
 
 @media (width <= 31rem) {

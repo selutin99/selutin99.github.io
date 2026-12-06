@@ -38,16 +38,6 @@
   border-radius: 0.2em;
 }
 
-.project-history-title {
-  margin-top: 1.1rem;
-  font-size: 1rem;
-  letter-spacing: normal;
-}
-
-.project-history-links {
-  margin-top: 0.55rem;
-}
-
 .scan-steps,
 .course-list,
 .game-list {
@@ -126,19 +116,9 @@
   object-fit: cover;
 }
 
-.resource strong,
-.resource small {
-  display: block;
-}
-
 .resource strong {
   font-size: 1rem;
   line-height: 1.35;
-}
-
-.resource small {
-  margin-top: 0.15rem;
-  font-size: 0.82rem;
 }
 
 .resource:hover strong {
@@ -167,6 +147,22 @@
   width: clamp(2.75rem, 5vw, 4.5rem);
   height: auto;
   border-radius: 0.8rem;
+}
+
+.video-list {
+  list-style: none;
+  padding: 0.65rem 1.1rem;
+  border-radius: 1.1rem;
+  background: var(--soft);
+}
+
+.video-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.video-list a {
+  display: flex;
+  padding-block: 0.6rem;
 }
 
 @media (width <=54rem) {

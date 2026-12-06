@@ -1,14 +1,15 @@
 extends ../layout
 
 block main
-  main.wrap.inner-page#main
+  main.wrap.inner-page#main(tabindex="-1")
     +intro()
-    include ../components/research-profiles
+      +profileGroup(site.profileGroups.research)
     .filters(role="group" aria-label=content.filtersLabel hidden)
-      each filter in content.filters
-        button(type="button" data-filter=filter.id title=filter.title aria-pressed=filter.id === "all" ? "true" : "false" aria-controls="papers")
-          +icon(filter.icon)
-          = filter.label
+      each id in content.filters
+        - const category = content.categories[id]
+        button(type="button" data-filter=id title=category.shortLabel ? category.label : null aria-pressed=id === "all" ? "true" : "false" aria-controls="papers")
+          +icon(category.filterIcon || category.icon)
+          = category.shortLabel || category.label
           span
     span.sr-only#results(aria-live="polite")
     #papers
@@ -17,13 +18,15 @@ block main
           h2(id="year-" + group.year)= group.year
           .year-papers
             each paper in group.papers
-              article.paper(data-tags=paper.tags.join(" "))
+              - const categories = paper.categories.map(id => content.categories[id])
+              - const filters = paper.categories.map(id => content.categories[id].filter || id)
+              article.paper(data-tags=filters.join(" "))
                 .paper-meta
                   span
-                    +icon(paper.icon)
-                    = paper.category
-                  span= paper.venue
+                    +icon(categories[0].icon)
+                    = categories.map(category => category.label).join(" · ")
+                  if paper.venue
+                    span= paper.venue
                 h3
-                  a(href=paper.url lang=paper.language)= paper.title
-                if paper.summary
-                  p= paper.summary
+                  +tabLink(paper.url)(lang=paper.language)
+                    = paper.title

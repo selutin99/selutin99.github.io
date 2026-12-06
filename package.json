@@ -10,6 +10,7 @@
     "dev": "tsx scripts/dev.ts",
     "build": "npm run typecheck && tsx scripts/build.ts",
     "typecheck": "tsc --noEmit",
+    "start": "npm run build && npm run preview",
     "preview": "tsx scripts/preview.ts",
     "lint": "eslint \"src/**/*.ts\" \"scripts/**/*.ts\" \"test/**/*.ts\" eslint.config.js && stylelint \"src/styles/**/*.scss\"",
     "lint:fix": "eslint --fix \"src/**/*.ts\" \"scripts/**/*.ts\" \"test/**/*.ts\" eslint.config.js && stylelint --fix \"src/styles/**/*.scss\"",

@@ -12,7 +12,7 @@ function readTheme(): Theme {
     const saved = localStorage.getItem(storageKey);
     if (isTheme(saved)) return saved;
   } catch {
-    /* Local file previews can disable storage. */
+    /* Browser privacy settings can disable storage. */
   }
   return "auto";
 }
@@ -39,12 +39,7 @@ function paint() {
 }
 
 function relayTheme() {
-  if (
-    location.protocol !== "file:" &&
-    !new URL(location.href).searchParams.has("theme") &&
-    !changedHere
-  )
-    return;
+  if (!new URL(location.href).searchParams.has("theme") && !changedHere) return;
   for (const link of document.querySelectorAll<HTMLAnchorElement>(
     "a[data-site-link]",
   )) {
@@ -73,13 +68,9 @@ document.addEventListener("DOMContentLoaded", () => {
       /* The links can carry the choice. */
     }
     const current = new URL(location.href);
-    if (current.protocol === "file:" || current.searchParams.has("theme")) {
+    if (current.searchParams.has("theme")) {
       current.searchParams.set("theme", mode);
-      try {
-        history.replaceState(null, "", current.href);
-      } catch {
-        /* Restricted file origin. */
-      }
+      history.replaceState(null, "", current.href);
     }
     paint();
     relayTheme();

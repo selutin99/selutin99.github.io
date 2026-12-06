@@ -19,13 +19,11 @@ function refresh() {
     const end = through
       ? Math.min(currentMonth, monthIndex(through.dateTime))
       : currentMonth;
-    periods.push({ start, end });
+    const period = { start, end };
+    periods.push(period);
     const length = job.querySelector(".job-length");
     if (length)
-      length.textContent = formatDuration(
-        Math.max(0, end - start + 1),
-        language,
-      );
+      length.textContent = formatDuration(monthsWorked([period]), language);
   }
   const total = document.querySelector<HTMLElement>("#experience-total");
   if (total) {

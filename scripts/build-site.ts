@@ -6,39 +6,21 @@ import {
   rmSync,
   writeFileSync,
 } from "node:fs";
-import { dirname, join, relative, resolve } from "node:path";
+import { dirname, join, relative } from "node:path";
 import { buildSync } from "esbuild";
 import { compile } from "sass";
 import { dist, publicDir, root, src } from "./paths";
 import { renderPages } from "./pages";
+import { publicBaseUrl, sitemapXml } from "./seo";
 
 function write(filename: string, value: string | Uint8Array) {
   mkdirSync(dirname(filename), { recursive: true });
   writeFileSync(filename, value);
 }
 
-// Keep links to the old local HTML files usable after moving the deployable site to dist.
-function localEntry(filename: string, language: string) {
-  const target = relative(dirname(filename), join("dist", filename)).replaceAll(
-    "\\",
-    "/",
-  );
-  const label = language === "ru" ? "Открыть страницу" : "Open page";
-  return `<!doctype html>
-<html lang="${language}">
-<head>
-  <meta charset="utf-8">
-  <title>${label}</title>
-  <script>location.replace("${target}" + location.search + location.hash);</script>
-  <noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript>
-</head>
-<body><a href="${target}">${label}</a></body>
-</html>
-`;
-}
-
 export function buildSite() {
-  const pages = renderPages();
+  const base = publicBaseUrl();
+  const pages = renderPages(base);
   const styles = [
     "common",
     ...pages
@@ -78,9 +60,13 @@ export function buildSite() {
   for (const output of scripts.outputFiles) write(output.path, output.contents);
   for (const { name, css } of compiledStyles)
     write(join(dist, "assets/css", name + ".css"), css + "\n");
-  for (const { filename, html, language } of pages) {
+  for (const { filename, html } of pages)
     write(join(dist, filename), html.trimStart() + "\n");
-    write(resolve(root, filename), localEntry(filename, language));
+  const robots = ["User-agent: *", "Allow: /"];
+  if (base) {
+    write(join(dist, "sitemap.xml"), sitemapXml(base, pages));
+    robots.push("Sitemap: " + new URL("sitemap.xml", base).href);
   }
+  write(join(dist, "robots.txt"), robots.join("\n") + "\n");
   console.log(`Built ${pages.length} pages in dist/`);
 }

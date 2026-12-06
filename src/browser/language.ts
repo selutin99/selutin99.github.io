@@ -6,8 +6,12 @@ const pageLanguage = document.documentElement.lang;
 const filename = current.pathname.split("/").pop() || "index.html";
 
 function matchLanguage() {
+  // Only the entry directory negotiates language. Localized page URLs stay stable.
+  const entry = pageLanguage === "ru" && current.pathname.endsWith("/");
   const language = preferredLanguage(
-    requested,
+    requested === "ru" || requested === "en" || entry
+      ? requested
+      : pageLanguage,
     navigator.languages.length ? navigator.languages : [navigator.language],
   );
   const legacy = legacyPage(filename, location.hash);
