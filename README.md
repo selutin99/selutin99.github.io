@@ -16,16 +16,9 @@
 
 ## Публикация
 
-GitHub Actions публикует сайт на [selutin99.github.io](https://selutin99.github.io/) после каждого пуша в `main`. Воркфлоу `cd.yml` вызывает проверки из `ci.yml` и передаёт проверенную сборку из `dist/` в GitHub Pages. Публикацию также можно запустить вручную на вкладке Actions.
+GitHub Actions публикует сайт на [selutin99.github.io](https://selutin99.github.io/) после каждого пуша в `main`. Воркфлоу `cd.yml` вызывает проверки из `ci.yml` и передает проверенную сборку из `dist/` в GitHub Pages. Публикацию также можно запустить вручную на вкладке Actions.
 
-Для локальной проверки сборки с публичными адресами используйте PowerShell.
-
-```powershell
-$env:SITE_URL = 'https://selutin99.github.io/'
-npm run check
-```
-
-Сборка добавляет абсолютные адреса `canonical` и `hreflang` и указывает [карту сайта](https://selutin99.github.io/sitemap.xml) в `robots.txt`. Этот адрес карты можно отправить в Google Search Console и Яндекс Вебмастер.
+Сборка добавляет абсолютные адреса `canonical` и `hreflang` и указывает [карту сайта](https://selutin99.github.io/sitemap.xml) в `robots.txt`
 
 ## Где вносить изменения
 
@@ -36,5 +29,3 @@ npm run check
 - `src/browser/` — поведение страниц. В `src/shared/` находятся правила выбора языка и подсчета опыта, для них есть тесты в `test/`
 - `public/assets/` — изображения и локальные шрифты. Сборка копирует их в `dist/assets/`
 - `scripts/` — сборка, сервер разработки и проверка ссылок
-
-GitHub Actions запускает `npm run check` при push и для pull request.
