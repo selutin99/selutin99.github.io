@@ -12,6 +12,7 @@ interface Page {
   description: string;
   icon: string;
   script?: string;
+  stylesheet?: string;
 }
 
 const languages = [
@@ -85,12 +86,14 @@ export function renderPages(base?: URL) {
           ],
         });
       }
+      const stylesheet = page.stylesheet ?? page.id;
       const html = renderFile(join(src, "templates/pages", page.id + ".pug"), {
         doctype: "html",
         pretty: true,
         site,
         links,
         page,
+        stylesheet,
         language,
         languages,
         languageUrl,
@@ -100,7 +103,7 @@ export function renderPages(base?: URL) {
         assets: prefix + "assets/",
         content,
       });
-      pages.push({ filename, html, language });
+      pages.push({ filename, html, stylesheet });
     }
   }
   return pages;

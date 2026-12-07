@@ -21,13 +21,8 @@ function write(filename: string, value: string | Uint8Array) {
 export function buildSite() {
   const base = publicBaseUrl();
   const pages = renderPages(base);
-  const styles = [
-    "common",
-    ...pages
-      .filter((page) => page.language === "ru")
-      .map((page) => page.filename.slice(0, -5)),
-  ];
-  const compiledStyles = styles.map((name) => ({
+  const styles = new Set(["common", ...pages.map((page) => page.stylesheet)]);
+  const compiledStyles = Array.from(styles, (name) => ({
     name,
     css: compile(
       join(
