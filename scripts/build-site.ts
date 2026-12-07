@@ -10,7 +10,7 @@ import { dirname, join, relative } from "node:path";
 import { buildSync } from "esbuild";
 import { compile } from "sass";
 import { dist, publicDir, root, src } from "./paths";
-import { renderPages } from "./pages";
+import { renderNotFound, renderPages } from "./pages";
 import { publicBaseUrl, sitemapXml } from "./seo";
 
 function write(filename: string, value: string | Uint8Array) {
@@ -62,6 +62,7 @@ export function buildSite() {
     write(join(dist, "assets/css", name + ".css"), css + "\n");
   for (const { filename, html } of pages)
     write(join(dist, filename), html.trimStart() + "\n");
+  write(join(dist, "404.html"), renderNotFound(base) + "\n");
   const robots = ["User-agent: *", "Allow: /"];
   if (base) {
     write(join(dist, "sitemap.xml"), sitemapXml(base, pages));

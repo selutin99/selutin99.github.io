@@ -1,0 +1,18 @@
+doctype html
+html(lang="ru")
+  head
+    include components/head
+    title 404 | Александр Селютин
+    meta(name="robots" content="noindex")
+    link(rel="icon" href=rootPath + "assets/images/monogram.svg" type="image/svg+xml")
+    link(rel="stylesheet" href=rootPath + "assets/css/common.css")
+    script(defer src=rootPath + "assets/js/theme.js")
+  body
+    main.wrap.inner-page
+      .page-intro
+        h1 404
+        p Страница не найдена
+        a.text-link(href=rootPath + "index.html?lang=ru") На главную
+      .page-intro(lang="en")
+        p Page not found
+        a.text-link(href=rootPath + "en/index.html?lang=en") Go to the homepage

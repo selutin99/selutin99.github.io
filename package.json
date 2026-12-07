@@ -17,6 +17,7 @@
     "format": "prettier --write src scripts test .github README.md package.json tsconfig.json eslint.config.js .htmlvalidate.json .stylelintrc.json",
     "format:check": "prettier --check src scripts test .github README.md package.json tsconfig.json eslint.config.js .htmlvalidate.json .stylelintrc.json",
     "test": "tsx --test test/*.test.ts",
+    "test:performance": "npm run build && tsx scripts/check-performance.ts",
     "validate": "html-validate \"dist/**/*.html\" && tsx scripts/check-links.ts",
     "check": "npm run lint && npm run format:check && npm test && npm run build && npm run validate"
   },
@@ -30,6 +31,7 @@
     "globals": "16.5.0",
     "html-validate": "11.26.0",
     "linkedom": "0.18.15",
+    "playwright-core": "1.65.2",
     "prettier": "3.10.2",
     "pug": "3.0.4",
     "sass": "1.108.2",

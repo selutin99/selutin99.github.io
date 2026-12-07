@@ -88,6 +88,15 @@
       "script": "publications"
     },
     {
+      "id": "competitions",
+      "label": { "ru": "Конкурсы", "en": "Competitions" },
+      "icon": "medal",
+      "description": {
+        "ru": "Результаты Александра Селютина в олимпиадах по программированию, хакатонах и конкурсах исследовательских работ.",
+        "en": "Alexander Selyutin’s results in programming olympiads, hackathons and research competitions."
+      }
+    },
+    {
       "id": "certificates",
       "label": {
         "ru": "Сертификаты",
