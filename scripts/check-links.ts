@@ -23,6 +23,40 @@ const published =
   publicBaseUrl() ?? (sitemapUrl ? new URL("./", sitemapUrl) : undefined);
 const siteBase = published ?? new URL(localOrigin + "/");
 assert.match(robots, /^User-agent: \*\r?\nAllow: \/$/m);
+const verificationFile = "yandex_ccfdc1a8956b2dae.html";
+assert.equal(
+  pages.get(verificationFile)?.body.textContent.trim(),
+  "Verification: ccfdc1a8956b2dae",
+);
+const notFound = pages.get("404.html");
+assert(notFound);
+assert.equal(
+  notFound.querySelector('meta[name="robots"]')?.getAttribute("content"),
+  "noindex",
+);
+const errorRefs = Array.from(
+  notFound.querySelectorAll("[href], [src]"),
+  (node) => node.getAttribute("href") ?? node.getAttribute("src")!,
+);
+for (const value of errorRefs) {
+  const resolved = new URL(value, new URL("missing/nested/page", siteBase));
+  assert.equal(resolved.origin, siteBase.origin);
+  assert(resolved.pathname.startsWith(siteBase.pathname));
+  assert(
+    existsSync(join(dist, resolved.pathname.slice(siteBase.pathname.length))),
+    value,
+  );
+}
+for (const filename of ["index.html?lang=ru", "en/index.html?lang=en"])
+  assert(
+    errorRefs.includes(
+      new URL(filename, siteBase).pathname + new URL(filename, siteBase).search,
+    ),
+  );
+
+const contentPages = new Map(pages);
+contentPages.delete("404.html");
+contentPages.delete(verificationFile);
 if (published) {
   assert.equal(sitemapUrl, new URL("sitemap.xml", published).href);
   const sitemap = new DOMParser().parseFromString(
@@ -35,7 +69,9 @@ if (published) {
   );
   assert.deepEqual(
     locations.sort(),
-    [...pages.keys()].map((name) => new URL(name, published).href).sort(),
+    [...contentPages.keys()]
+      .map((name) => new URL(name, published).href)
+      .sort(),
   );
 }
 
@@ -67,7 +103,7 @@ function checkReference(source: string, value: string) {
   }
 }
 
-for (const [source, doc] of pages) {
+for (const [source, doc] of contentPages) {
   assert(
     !doc.querySelector('symbol[id^="icon-"]'),
     `${source}: icon sprite is embedded in HTML`,
@@ -167,5 +203,5 @@ for (const file of readdirSync(join(dist, "assets/css"))) {
   }
 }
 console.log(
-  `Validated local links, assets, icons and language alternates on ${pages.size} pages.`,
+  `Validated local links, assets, icons and language alternates on ${contentPages.size} content pages.`,
 );

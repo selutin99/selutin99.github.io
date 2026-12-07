@@ -3,10 +3,7 @@ include components/ui
 doctype html
 html(lang=language)
   head
-    meta(charset="utf-8")
-    meta(http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
-    meta(name="viewport" content="width=device-width, initial-scale=1")
-    meta(name="color-scheme" content="light dark")
+    include components/head
     meta(name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff")
     meta(name="theme-color" media="(prefers-color-scheme: dark)" content="#161820")
     title= page.label + " | " + site.name
@@ -21,8 +18,8 @@ html(lang=language)
       link(rel="alternate" hreflang="x-default" href=entryUrl)
       script(type="application/ld+json")!= profileJson
     link(rel="icon" href=assets + "images/monogram.svg" type="image/svg+xml")
-    script(src=assets + "js/language.js")
-    script(src=assets + "js/theme.js")
+    script(defer src=assets + "js/language.js")
+    script(defer src=assets + "js/theme.js")
     link(rel="stylesheet" href=assets + "css/common.css")
     link(rel="stylesheet" href=assets + "css/" + page.id + ".css")
     script(defer src=assets + "js/back-to-top.js")

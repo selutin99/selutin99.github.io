@@ -1,0 +1,14 @@
+extends ../layout
+
+block main
+  main.wrap.inner-page#main(tabindex="-1")
+    +intro()
+    ol.credential-list
+      each event in content.events
+        li
+          p.credential-date= event.year
+          div
+            h2
+              +tabLink(event.url).inline-link
+                = event.title
+            p.credential-issuer= event.result

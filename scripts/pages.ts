@@ -36,6 +36,13 @@ function localize(value: Json, language: Language): Json {
   );
 }
 
+export function renderNotFound(base?: URL): string {
+  return renderFile(join(src, "templates/not-found.pug"), {
+    doctype: "html",
+    rootPath: base?.pathname ?? "/",
+  });
+}
+
 export function renderPages(base?: URL) {
   const pages = [];
   const siteData = readData("site");

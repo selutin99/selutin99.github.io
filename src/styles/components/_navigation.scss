@@ -163,7 +163,7 @@
   box-shadow: 0 0 0 1px var(--line);
 }
 
-@media (width <= 68rem) {
+@media (width <= 78rem) {
   .masthead {
     --header-height: 3.5rem;
     --header-gutter: clamp(1rem, 3vw, 2rem);
