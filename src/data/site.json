@@ -40,6 +40,7 @@
     },
     {
       "id": "education",
+      "stylesheet": "credentials",
       "label": {
         "ru": "Образование",
         "en": "Education"
@@ -89,6 +90,7 @@
     },
     {
       "id": "olympiads",
+      "stylesheet": "credentials",
       "label": { "ru": "Олимпиады", "en": "Competitions" },
       "icon": "medal",
       "description": {
@@ -98,6 +100,7 @@
     },
     {
       "id": "certificates",
+      "stylesheet": "credentials",
       "label": {
         "ru": "Сертификаты",
         "en": "Certificates"
