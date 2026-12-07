@@ -8,7 +8,7 @@ block main
         li
           p.credential-date= event.year
           div
-            h2= event.title
+            h2
+              +tabLink(event.url).inline-link
+                = event.title
             p.credential-issuer= event.result
-            .credential-sources
-              +resourceLink(event.source)

@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "year": "2021",
+      "title": {
+        "ru": "Всероссийский конкурс дипломных работ Be First!",
+        "en": "Be First! national thesis competition"
+      },
+      "result": {
+        "ru": "1-е место среди бакалаврских работ в номинации «Компьютерные и информационные технологии»",
+        "en": "First place among bachelor’s theses in the Computer and Information Technology category"
+      },
+      "url": "https://antiplagiat.ru/news/befirst-final-2021/"
+    },
+    {
+      "year": "2019",
+      "title": {
+        "ru": "Хакатон «Цифровой прорыв»",
+        "en": "Digital Breakthrough hackathon"
+      },
+      "result": {
+        "ru": "На региональном этапе в Саратове наша команда вышла в финал по направлению «Транспорт и логистика». Мы спроектировали сеть велодорожек и предложили порядок их строительства",
+        "en": "Our team qualified for the final in the Transport and Logistics track at the Saratov regional round. We mapped bicycle routes and proposed which ones to build first"
+      },
+      "url": "https://www.sstu.ru/news/studenty-inpit-vyigrali-regionalnyy-etap-vserossiyskogo-khakatona-tsifrovoy-proryv.html"
+    },
+    {
+      "year": "2019",
+      "title": {
+        "ru": "Хакатон «Оттепель»",
+        "en": "Ottepel hackathon"
+      },
+      "result": {
+        "ru": "3-е командное место в Саратове. За 48 часов мы создали мобильное приложение для оформления европротокола при ДТП",
+        "en": "Third place in Saratov. In 48 hours our team built a mobile app for completing a European Accident Statement after a minor collision"
+      },
+      "url": "https://www.linkedin.com/in/alexander-selyutin-java/details/honors/"
+    },
+    {
+      "year": "2018",
+      "title": {
+        "ru": "Хакатон «Оттепель»",
+        "en": "Ottepel hackathon"
+      },
+      "result": {
+        "ru": "2-е командное место в Саратове. За 48 часов мы разработали прототип сервиса таргетированной рекламы",
+        "en": "Second place in Saratov. In 48 hours our team built a prototype for targeted advertising"
+      },
+      "url": "https://www.linkedin.com/in/alexander-selyutin-java/details/honors/"
+    }
+  ]
+}

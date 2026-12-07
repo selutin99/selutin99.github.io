@@ -85,14 +85,14 @@ try {
             .first()
             .waitFor({ state: "visible" });
           await page.locator(".preferences-toggle").click();
-          const competition = page.locator(
-            '.menu-compact a[href*="competitions.html"]',
+          const olympiadsLink = page.locator(
+            '.menu-compact a[href*="olympiads.html"]',
           );
-          await competition.click();
-          await page.waitForURL(new URL("competitions.html", url).href);
+          await olympiadsLink.click();
+          await page.waitForURL(new URL("olympiads.html", url).href);
           assert.equal(
             await page.locator("h1").innerText(),
-            language === "ru" ? "Конкурсы" : "Competitions",
+            language === "ru" ? "Олимпиады" : "Competitions",
           );
           assert.deepEqual(errors, []);
           console.log(

@@ -10,27 +10,29 @@ import { renderNotFound, renderPages } from "../scripts/pages";
 import { publicBaseUrl, sitemapXml } from "../scripts/seo";
 import { serve } from "../scripts/serve";
 
-test("competition pages appear in both menus and in the sitemap", () => {
+test("olympiad pages appear in both menus and in the sitemap", () => {
   const base = new URL("https://example.org/portfolio/");
   const pages = renderPages(base);
   const sitemap = sitemapXml(base, pages);
   for (const language of ["ru", "en"]) {
-    const filename =
-      language === "ru" ? "competitions.html" : "en/competitions.html";
+    const filename = language === "ru" ? "olympiads.html" : "en/olympiads.html";
     const page = pages.find((p) => p.filename === filename);
     assert(page);
     const { document } = parseHTML(page.html);
     assert.equal(document.documentElement.lang, language);
     assert.equal(
       document.querySelectorAll(
-        'nav a[href="competitions.html"][aria-current="page"]',
+        'nav a[href="olympiads.html"][aria-current="page"]',
       ).length,
       2,
     );
     assert(document.querySelectorAll("main li").length > 0);
     for (const item of document.querySelectorAll("main li")) {
-      assert(item.querySelector("h2")?.textContent.trim());
-      assert(item.querySelector('a[href^="https://"]'));
+      const link = item.querySelector('h2 a[href^="https://"]');
+      assert(link);
+      assert(link.textContent.trim());
+      assert.equal(link.getAttribute("target"), "_blank");
+      assert.equal(item.querySelectorAll("a").length, 1);
     }
     assert(sitemap.includes("<loc>" + new URL(filename, base).href + "</loc>"));
   }
