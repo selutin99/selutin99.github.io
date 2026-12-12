@@ -20,6 +20,12 @@ mixin richText(parts, italicizeNumbers = false)
         = part.text || links[part.link].label
     else if part.em
       em= part.em
+    else if part.experience
+      - const [before, after] = part.experience.split("{years}")
+      strong
+        = before
+        span(data-experience-years=experience.periods)= experience.years
+        = after
     else if part.strong
       strong
         if italicizeNumbers

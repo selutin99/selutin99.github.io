@@ -1,35 +1,35 @@
 # selutin99.github.io
 
-Личный сайт
+Personal website
 
-## Разработка
+## Development
 
-Для разработки используйте npm с Node.js 22 (от 22.22.2), 24 (от 24.15.0) или 26 и новее. Установка зависимостей командой `npm ci`
+Use npm with Node.js 22 (22.22.2 or later), 24 (24.15.0 or later), or 26 and above. Install the dependencies with `npm ci`
 
-| Команда                               | Результат                                                                     |
-| ------------------------------------- | ----------------------------------------------------------------------------- |
-| `npm run dev`                         | Локальный сервер на порту 5173. Правки в `src/` и `public/` пересобирают сайт |
-| `npm run build`                       | Проверка типов и сборка страниц сайта в `dist/`                               |
-| `npm run preview`                     | Просмотр собранного сайта на порту 4173                                       |
-| `npm run check`                       | Линтеры, форматирование, тесты, сборка, проверка HTML и локальных ссылок      |
-| `npm run lint:fix` и `npm run format` | Автоматическое исправление стилей кода и форматирования                       |
+| Command                                 | Result                                                                                          |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `npm run dev`                           | Starts a local server on port 5173. Changes in `src/` and `public/` trigger a rebuild           |
+| `npm run build`                         | Checks types and builds the site in `dist/`                                                     |
+| `npm run preview`                       | Serves the built site on port 4173                                                              |
+| `npm run check`                         | Runs linters, checks formatting, runs tests, builds the site and validates HTML and local links |
+| `npm run lint:fix` and `npm run format` | Automatically fixes code style and formatting issues                                            |
 
-### Проверка при тротлинге
+### Testing with network and CPU throttling
 
-Команда `npm run test:performance` собирает сайт и проверяет обе версии главной в установленном Google Chrome. Размер экрана 390 × 844, кеш отключён, загрузка ограничена 1,6 Мбит/с, отдача 0,6 Мбит/с, задержка 150 мс, процессор замедлен в четыре раза. Тест выводит время первой отрисовки содержимого и загрузки страницы. Отдельно он удерживает ответ с портретом и проверяет видимость текста и переход через мобильное меню. Для проверки опубликованной версии задайте `PERFORMANCE_URL`.
+Run `npm run test:performance` to build the site and test both language versions of the homepage in your local installation of Google Chrome. The test uses a 390 × 844 viewport with caching disabled, download and upload speeds limited to 1.6 Mbps and 0.6 Mbps respectively, 150 ms of latency and a 4× CPU slowdown. It reports First Contentful Paint and page load time. In a separate check, it delays the portrait response and verifies that the text is visible and visitors can navigate using the mobile menu. Set `PERFORMANCE_URL` to test the published site.
 
-## Публикация
+## Deployment
 
-GitHub Actions публикует сайт на [selutin99.github.io](https://selutin99.github.io/) после каждого пуша в `main`. Воркфлоу `cd.yml` вызывает проверки из `ci.yml` и передает проверенную сборку из `dist/` в GitHub Pages. Публикацию также можно запустить вручную на вкладке Actions.
+GitHub Actions deploys the site to [selutin99.github.io](https://selutin99.github.io/) after every push to `main`. The `cd.yml` workflow runs the checks defined in `ci.yml` and deploys the verified build from `dist/` to GitHub Pages. You can also start a deployment manually from the Actions tab.
 
-Сборка добавляет абсолютные адреса `canonical` и `hreflang` и указывает [карту сайта](https://selutin99.github.io/sitemap.xml) в `robots.txt`
+The build adds absolute `canonical` and `hreflang` URLs and lists the [sitemap](https://selutin99.github.io/sitemap.xml) in `robots.txt`
 
-## Где вносить изменения
+## Where to make changes
 
-- `src/data/` — тексты, ссылки, опыт работы, проекты, публикации и технологии. Общие значения записаны один раз, переводы находятся в полях `ru` и `en`
-- `src/templates/` — макет, компоненты и шаблоны страниц
-- `public/assets/icons.svg` — общий набор значков. Страницы ссылаются на значки через SVG-элемент `use`
-- `src/styles/` — общие стили, оформление компонентов и стили отдельных страниц
-- `src/browser/` — поведение страниц. В `src/shared/` находятся правила выбора языка и подсчета опыта, для них есть тесты в `test/`
-- `public/assets/` — изображения и локальные шрифты. Сборка копирует их в `dist/assets/`
-- `scripts/` — сборка, сервер разработки и проверка ссылок
+- `src/data/` — text, links, work experience, projects, publications and technologies. Shared values are stored once, with translations in the `ru` and `en` fields
+- `src/templates/` — layout, components and page templates
+- `public/assets/icons.svg` — shared icon set. Pages reference icons with the SVG `use` element
+- `src/styles/` — shared styles, component styles and page-specific styles
+- `src/browser/` — browser behaviour. The logic for selecting the language and calculating work experience is in `src/shared/`, with tests in `test/`
+- `public/assets/` — images and local fonts. The build copies them to `dist/assets/`
+- `scripts/` — build tools, development server and link checker
