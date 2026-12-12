@@ -7,7 +7,10 @@
     "ru": "К основному содержимому",
     "en": "Skip to content"
   },
-  "menuLabel": { "ru": "Меню", "en": "Menu" },
+  "menuLabel": {
+    "ru": "Меню",
+    "en": "Menu"
+  },
   "navigationLabel": {
     "ru": "Страницы сайта",
     "en": "Main navigation"
@@ -21,9 +24,10 @@
       },
       "icon": "user",
       "description": {
-        "ru": "Александр Селютин, Java/Kotlin разработчик и кандидат технических наук. Опыт работы, исследования качества ПО, проекты и курсы на Stepik.",
-        "en": "Alexander Selyutin is a Java/Kotlin developer and Candidate of Technical Sciences. Explore his career, software quality research, projects and Stepik courses."
-      }
+        "ru": "Александр Селютин, Java/Go Technical Lead и кандидат технических наук. Разработка на Java, Kotlin и Go, исследования качества ПО, проекты и курсы на Stepik.",
+        "en": "Alexander Selyutin is a Backend Technical Lead and Candidate of Technical Sciences. Explore his work in Java, Kotlin and Go, software quality research and Stepik courses."
+      },
+      "script": "experience"
     },
     {
       "id": "career",
@@ -33,8 +37,8 @@
       },
       "icon": "briefcase",
       "description": {
-        "ru": "Опыт работы Александра Селютина в Java-разработке.",
-        "en": "Alexander Selyutin’s professional experience in Java development."
+        "ru": "Опыт работы Александра Селютина в М.Видео-Эльдорадо, Альфа-Банке, Сбере, EPAM и Netcracker. Бэкенд на Java, Kotlin и Go, миграция с Java на Go.",
+        "en": "Alexander Selyutin’s work at MediaMarktSaturn Marketplace, Alfa-Bank, Sberbank, EPAM and Netcracker, including the migration from Java to Go."
       },
       "script": "experience"
     },
@@ -91,7 +95,10 @@
     {
       "id": "olympiads",
       "stylesheet": "credentials",
-      "label": { "ru": "Олимпиады", "en": "Competitions" },
+      "label": {
+        "ru": "Олимпиады",
+        "en": "Competitions"
+      },
       "icon": "medal",
       "description": {
         "ru": "Результаты Александра Селютина в олимпиадах по программированию, хакатонах и конкурсах исследовательских работ.",

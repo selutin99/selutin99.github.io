@@ -1,15 +1,15 @@
 {
   "portrait": "images/alexander-selyutin.jpg",
   "role": {
-    "ru": "Инженер-программист, кандидат технических наук",
-    "en": "Software engineer, Candidate of Technical Sciences"
+    "ru": "Java/Go Technical Lead, кандидат технических наук",
+    "en": "Backend Technical Lead, Candidate of Technical Sciences"
   },
-  "paragraphs": [
-    {
-      "ru": [
-        "Java/Kotlin разработчик с ",
+  "paragraphs": {
+    "ru": [
+      [
+        "Java/Kotlin/Go разработчик с ",
         {
-          "strong": "более чем 6-летним"
+          "experience": "более чем {years}-летним"
         },
         " коммерческим опытом работы в командах от ",
         {
@@ -19,9 +19,9 @@
         {
           "em": "удаленно, так и на месте"
         },
-        ". Имею полугодовой ",
+        ". Имею ",
         {
-          "strong": "опыт управления командой"
+          "strong": "годовой опыт управления командой"
         },
         " разработки. Также имею опыт работы с полным циклом разработки ПО: от сбора бизнес-требований, проектирования и реализации технических решений до функционального и нагрузочного тестирования и выпуска в продакшн. Мои ключевые компетенции: ",
         {
@@ -39,30 +39,82 @@
         {
           "em": "Apache Camel"
         },
-        " и ",
+        ", ",
         {
           "em": "Oracle PL/SQL"
         },
+        " и ",
+        {
+          "em": "Go"
+        },
         "."
       ],
-      "en": [
-        "I’m a Java/Kotlin developer with ",
+      [
+        "Помимо основной экспертизы, я реализовал собственный MedTech AI проект (",
         {
-          "strong": "more than six years"
+          "link": "lumbarPresentation",
+          "text": "lumbar-spine"
         },
-        " of professional experience in teams of ",
+        ", 2021–2023), получив грант ",
         {
-          "strong": "2 to 30 people"
+          "link": "umnikAnnouncement",
+          "text": "№16252ГУ/2021"
         },
-        ", working both ",
+        " от Фонда Содействия Инновациям. Активно развиваю личный бренд, преподавая через свои ",
         {
-          "em": "remotely and on site"
+          "link": "teaching",
+          "text": "образовательные проекты"
         },
-        ". I have six months of ",
+        " и публикуя ",
         {
-          "strong": "experience leading a development team"
+          "link": "habr",
+          "text": "статьи"
         },
-        ". I’ve worked across the full software development lifecycle, from gathering business requirements and designing and implementing technical solutions to functional and load testing and production releases. My core skills are ",
+        " на IT-тематику. Также занимаюсь ",
+        {
+          "link": "orcid",
+          "text": "научными исследованиями"
+        },
+        " в области качества программного обеспечения с коллегами из ",
+        {
+          "link": "institute",
+          "text": "ИПТМУ РАН"
+        },
+        " (ФИЦ СНЦ РАН)."
+      ]
+    ],
+    "en": [
+      [
+        "I’m a Backend Technical Lead with ",
+        {
+          "experience": "over {years} years"
+        },
+        " of commercial experience in software development, specialising in ",
+        {
+          "em": "Java, Kotlin and Go"
+        },
+        ", with a focus on FinTech and e-commerce"
+      ],
+      [
+        "I’ve worked in teams ranging from ",
+        {
+          "strong": "2 to 30 members"
+        },
+        ", both ",
+        {
+          "em": "remotely and on-site"
+        },
+        ". I have ",
+        {
+          "strong": "one year of experience leading a development team"
+        },
+        ". In my current role, I’m leading the migration from Java to Go and have established Go development standards across ",
+        {
+          "strong": "8 engineering teams"
+        }
+      ],
+      [
+        "My experience covers the full software development lifecycle, including gathering business requirements, designing and implementing technical solutions, conducting functional and performance testing, and deploying software to production. My core expertise includes ",
         {
           "em": "Spring Boot"
         },
@@ -78,80 +130,42 @@
         {
           "em": "Apache Camel"
         },
-        " and ",
+        ", ",
         {
           "em": "Oracle PL/SQL"
         },
-        "."
-      ]
-    },
-    {
-      "ru": [
-        "Помимо основной экспертизы, я реализовал собственный MedTech AI проект (",
+        " and ",
         {
-          "link": "lumbarPresentation",
-          "text": "lumbar-spine"
-        },
-        ", 2021–2023), получив грант ",
-        {
-          "link": "umnikAnnouncement",
-          "text": "№16252ГУ/2021"
-        },
-        " от Фонда Содействия Инновациям. Активно развиваю личный бренд, преподавая Java через свои ",
-        {
-          "link": "educationRepositories",
-          "text": "образовательные проекты"
-        },
-        " и публикуя ",
-        {
-          "link": "habr",
-          "text": "статьи на IT-тематику"
-        },
-        ". Также занимаюсь ",
-        {
-          "link": "orcid",
-          "text": "научными исследованиями"
-        },
-        " в области качества программного обеспечения с коллегами из ",
-        {
-          "link": "institute",
-          "text": "ИПТМУ РАН"
-        },
-        " (ФИЦ СНЦ РАН)."
+          "em": "Go"
+        }
       ],
-      "en": [
-        "I also built ",
+      [
+        "Alongside my professional work, I developed my own AI-powered MedTech project (",
         {
           "link": "lumbarPresentation",
           "text": "lumbar-spine"
         },
-        " (2021–2023), a medical AI project supported by grant ",
+        ", 2021–2023). I also teach Java through my ",
         {
-          "link": "umnikAnnouncement",
-          "text": "No. 16252ГУ/2021"
-        },
-        " from the Foundation for Assistance to Innovations. I develop my public profile by teaching Java through my ",
-        {
-          "link": "educationRepositories",
+          "link": "teaching",
           "text": "educational projects"
         },
-        " and publishing ",
+        ", write ",
         {
           "link": "habr",
-          "text": "articles on IT"
+          "text": "technical articles"
         },
-        ". I also ",
+        " and ",
         {
           "link": "orcid",
-          "text": "research software quality"
+          "text": "conduct research"
         },
-        " with colleagues at the ",
+        " on software quality with colleagues at the ",
         {
           "link": "institute",
-          "text": "Institute of Precision Mechanics and Control"
-        },
-        " of the Russian Academy of Sciences, part of its Saratov Scientific Centre."
+          "text": "Saratov Research Center"
+        }
       ]
-    }
-  ]
+    ]
+  }
 }

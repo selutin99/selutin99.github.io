@@ -13,12 +13,242 @@
   },
   "jobs": [
     {
+      "id": "marketplace",
+      "name": {
+        "ru": "М.Видео-Эльдорадо",
+        "en": "MediaMarktSaturn Marketplace"
+      },
+      "url": {
+        "ru": "https://www.mvideo.ru/",
+        "en": "https://www.mediamarktsaturn.com/"
+      },
+      "image": {
+        "ru": "company-mvideo.png",
+        "en": "company-mediamarktsaturn.svg"
+      },
+      "start": {
+        "value": "2026-04",
+        "label": {
+          "ru": "Апр 2026",
+          "en": "Apr 2026"
+        }
+      },
+      "context": {
+        "ru": "Электронная коммерция · Маркетплейс",
+        "en": "E-commerce · Marketplace"
+      },
+      "role": "Java/Go Technical Lead",
+      "description": {
+        "ru": [
+          "Разрабатываю платформенные сервисы личного кабинета поставщика и ",
+          {
+            "link": "sellerApi",
+            "text": "публичные API"
+          },
+          " маркетплейса М.Видео"
+        ],
+        "en": [
+          "I build backend services and public APIs for the MediaMarktSaturn Marketplace, helping third-party sellers manage catalogs, inventory, pricing, and orders across Europe"
+        ]
+      },
+      "details": [
+        {
+          "ru": [
+            "Руковожу процессом перехода с Java на Go стек. Разработал и внедрил стандарты разработки Go-сервисов и библиотек для ",
+            {
+              "strong": "8 команд"
+            },
+            " платформы \"Коммерция\""
+          ],
+          "en": [
+            "Leading the migration from Java to Go. Established Go development standards for microservices and shared libraries across ",
+            {
+              "strong": "8 engineering teams"
+            }
+          ]
+        },
+        {
+          "ru": [
+            "Разработал и внедрил сервис на основе протокола ",
+            {
+              "link": "omniNet",
+              "text": "Omni-Net"
+            },
+            " для обмена ценами, остатками и заказами с партнерами. Через этот протокол на витрину М.Видео вышли ",
+            {
+              "strong": "более 4 500 товаров Hoff"
+            },
+            " с доставкой в ",
+            {
+              "strong": "4 городах"
+            }
+          ],
+          "en": [
+            "Built a service using ",
+            {
+              "link": "mirakl",
+              "text": "Mirakl APIs"
+            },
+            " and Apache Kafka to sync prices, inventory, and orders with retail partners. This enabled a major European retailer to list ",
+            {
+              "strong": "4,500+ products"
+            }
+          ]
+        },
+        {
+          "ru": [
+            "Разработал и внедрил генерацию Java- и Go-библиотек из OpenAPI для ",
+            {
+              "strong": "101 модуля контрактов"
+            },
+            ". Создал монорепозиторий общих Go-библиотек, которые используют ",
+            {
+              "strong": "17 сервисов"
+            },
+            " платформы и биллинга"
+          ],
+          "en": [
+            "Automated Java and Go client generation from OpenAPI specifications for ",
+            {
+              "strong": "101 API modules"
+            },
+            ". Created a monorepo of shared Go libraries used by ",
+            {
+              "strong": "17 marketplace and billing microservices"
+            }
+          ]
+        },
+        {
+          "ru": [
+            "Руковожу миграцией сервисов из Yandex.Cloud в onprem-инфраструктуру М.Видео. Разработал методики бесшовной миграции баз данных и миграции ",
+            {
+              "strong": "11 ТБ данных"
+            },
+            " из файловых хранилищ"
+          ],
+          "en": [
+            "Leading the migration from on-premises infrastructure to Google Cloud. Designed zero-downtime database migrations and built tools to transfer ",
+            {
+              "strong": "11 TB of data"
+            },
+            " to Google Cloud Storage"
+          ]
+        },
+        {
+          "ru": [
+            "Разработал и внедрил с нуля сервис лимитирования запросов, избавившись от вендорского решения StormWall, что позволило сэкономить компании ",
+            {
+              "strong": "500 тыс. ₽ в год"
+            },
+            " на подписке"
+          ],
+          "en": [
+            "Built a distributed API rate limiter in Go using Redis and Apache Kafka, replacing a third-party solution with an estimated annual subscription cost of ",
+            {
+              "strong": "$6,000"
+            }
+          ]
+        },
+        {
+          "ru": [
+            "С нуля разработал и внедрил сервис защиты товаров поставщиков на складах М.Видео от рисков атак БПЛА, что позволило заработать ",
+            {
+              "strong": "около 250 тыс. ₽ в месяц"
+            },
+            " на страховках"
+          ],
+          "en": [
+            "Launched an inventory insurance service with an external insurer, protecting sellers’ goods in fulfillment centers and creating a new revenue stream with a projected annual profit of ",
+            {
+              "strong": "$36,000"
+            }
+          ]
+        }
+      ],
+      "technologies": {
+        "ru": [
+          "Java",
+          "Go",
+          "Spring Boot",
+          "Spring MVC",
+          "Spring Cloud OpenFeign",
+          "Spring Data JPA",
+          "MapStruct",
+          "pgx",
+          "golang-migrate",
+          "franz-go",
+          "go-redis",
+          "kin-openapi",
+          "zerolog",
+          "PostgreSQL",
+          "Redis",
+          "Valkey",
+          "Apache Kafka",
+          "S3",
+          "REST API",
+          "OpenAPI",
+          "ELK (Elasticsearch, Logstash, Kibana)",
+          "Prometheus",
+          "Grafana",
+          "Sentry",
+          "JUnit",
+          "Mockito",
+          "Testcontainers",
+          "Docker",
+          "Kubernetes",
+          "Helm",
+          "GitLab CI/CD",
+          "Gradle"
+        ],
+        "en": [
+          "Java",
+          "Go",
+          "Spring Boot",
+          "Spring MVC",
+          "Spring Cloud",
+          "Spring Data JPA",
+          "MapStruct",
+          "pgx",
+          "golang-migrate",
+          "franz-go",
+          "go-redis",
+          "kin-openapi",
+          "zerolog",
+          "PostgreSQL",
+          "Redis",
+          "Valkey",
+          "Apache Kafka",
+          "REST APIs",
+          "OpenAPI",
+          "Mirakl",
+          "Google Cloud Platform (GCP)",
+          "Google Kubernetes Engine (GKE)",
+          "Google Cloud Storage",
+          "ELK (Elasticsearch, Logstash, Kibana)",
+          "Prometheus",
+          "Grafana",
+          "Sentry",
+          "JUnit 5",
+          "Mockito",
+          "Testcontainers",
+          "Docker",
+          "Kubernetes",
+          "Helm",
+          "Terraform",
+          "FluxCD",
+          "GitOps",
+          "GitLab CI/CD",
+          "Gradle"
+        ]
+      }
+    },
+    {
       "id": "alfa",
       "name": {
         "ru": "Альфа-Банк",
         "en": "Alfa-Bank"
       },
-      "url": "https://www.alfabank.ru/",
+      "url": "https://alfabank.ru/",
       "image": "company-alfa.png",
       "start": {
         "value": "2022-03",
@@ -27,27 +257,34 @@
           "en": "Mar 2022"
         }
       },
+      "end": {
+        "value": "2026-04",
+        "label": {
+          "ru": "Апр 2026",
+          "en": "Apr 2026"
+        }
+      },
       "context": {
         "ru": "Финансовый сектор · Банк",
         "en": "Financial sector · Bank"
       },
-      "role": "Java Technical Lead",
+      "role": "Java/Kotlin Technical Lead",
       "description": {
         "ru": [
-          "Разрабатываю брокерскую систему ",
+          "Разрабатывал ",
           {
-            "link": "alfaBank",
-            "text": "Альфа-Банка"
+            "link": "alfaBrokerage",
+            "text": "брокерскую систему Альфа-Банка"
           },
           " для поддержки операций с финансовыми инструментами"
         ],
         "en": [
-          "I develop ",
+          "I developed backend services for ",
           {
-            "link": "alfaBank",
-            "text": "Alfa-Bank’s"
+            "link": "alfaBrokerage",
+            "text": "Alfa-Bank’s brokerage platform"
           },
-          " brokerage system for trading financial instruments."
+          " to support trading and corporate actions"
         ]
       },
       "details": [
@@ -60,9 +297,9 @@
           ],
           "en": [
             {
-              "strong": "Built and deployed a microservice from scratch"
+              "strong": "Designed and implemented a microservice from scratch"
             },
-            " that uses the FIX protocol to integrate with external trading systems"
+            " using the FIX protocol to integrate with external trading systems"
           ]
         },
         {
@@ -74,11 +311,10 @@
             " русскоязычных финансовых инструментов"
           ],
           "en": [
-            "Developed custom fuzzy search for Cyrillic text in Elasticsearch, expanding match coverage across ",
+            "Developed custom fuzzy search for Cyrillic text in Elasticsearch, improving search coverage for ",
             {
-              "strong": "more than 200,000"
-            },
-            " Russian-language financial instruments"
+              "strong": "over 200,000 financial instruments"
+            }
           ]
         },
         {
@@ -90,11 +326,11 @@
             ", повысив стабильность в часы пиковой загрузки"
           ],
           "en": [
-            "Optimized resource allocation for Kafka containers, cutting memory use ",
+            "Optimized Kafka container resource allocation, reducing memory usage by ",
             {
-              "strong": "by 1.5 GB per container"
+              "strong": "1.5 GB per container"
             },
-            " and improving stability at peak load"
+            " and improving stability under peak load"
           ]
         },
         {
@@ -106,11 +342,11 @@
             " для работы с корпоративными действиями"
           ],
           "en": [
-            "Built and deployed ",
+            "Designed and implemented ",
             {
               "strong": "two Java microservices"
             },
-            " from scratch to handle corporate actions"
+            " from scratch to process corporate actions"
           ]
         },
         {
@@ -121,9 +357,9 @@
             }
           ],
           "en": [
-            "Migrated the project’s services to OpenAPI, cutting onboarding time for new developers ",
+            "Migrated project services to OpenAPI specifications, improving documentation quality and reducing onboarding time for new developers ",
             {
-              "strong": "from two weeks to 3–4 days"
+              "strong": "from 2 weeks to 3–4 days"
             }
           ]
         },
@@ -136,11 +372,10 @@
             " финансовых инструментах"
           ],
           "en": [
-            "Led the migration from Tarantool to ElasticSearch to support full-text search across ",
+            "Led the migration from Tarantool to Elasticsearch, enabling full-text search across ",
             {
-              "strong": "more than 500,000"
-            },
-            " financial instruments"
+              "strong": "500,000+ financial instruments"
+            }
           ]
         }
       ],
@@ -150,7 +385,10 @@
         "Spring Boot",
         "Python",
         "Camunda",
-        "Oracle DB",
+        {
+          "ru": "Oracle DB",
+          "en": "Oracle Database"
+        },
         "PostgreSQL",
         "OpenAPI",
         "Apache Kafka",
@@ -158,30 +396,48 @@
         "Tarantool",
         "Microsoft SQL Server",
         "Redis",
-        "ELK",
-        "Prometheus.io",
+        {
+          "ru": "ELK",
+          "en": "ELK (Elasticsearch, Logstash, Kibana)"
+        },
+        {
+          "ru": "Prometheus.io",
+          "en": "Prometheus"
+        },
         "Grafana",
         "Cucumber",
-        "JUnit5",
+        {
+          "ru": "JUnit5",
+          "en": "JUnit 5"
+        },
         "pytest",
         "Ansible",
         "Docker",
-        "K8S",
+        {
+          "ru": "K8S",
+          "en": "Kubernetes"
+        },
         "Renovate",
-        "Sonarqube",
+        {
+          "ru": "Sonarqube",
+          "en": "SonarQube"
+        },
         "IBM MQ",
         "Jenkins",
         "CI/CD",
-        "RESTful WebServices"
+        {
+          "ru": "RESTful WebServices",
+          "en": "REST APIs"
+        }
       ]
     },
     {
       "id": "sber",
       "name": {
         "ru": "Сбер",
-        "en": "Sber"
+        "en": "Sberbank"
       },
-      "url": "https://rabota.sber.ru/",
+      "url": "https://www.sberbank.ru/",
       "image": "company-sber.png",
       "start": {
         "value": "2021-09",
@@ -201,22 +457,25 @@
         "ru": "Финансовый сектор · Банк",
         "en": "Financial sector · Bank"
       },
-      "role": "Senior Java Developer",
+      "role": {
+        "ru": "Senior Java Developer",
+        "en": "Senior Java Software Engineer"
+      },
       "description": {
         "ru": [
-          "Разрабатывал систему доставки кредитных карт на дом для ",
+          "Разрабатывал систему ",
           {
             "link": "sberCreditCard",
-            "text": "Сбербанка"
-          }
+            "text": "доставки кредитных карт"
+          },
+          " на дом для Сбербанка"
         ],
         "en": [
-          "I developed ",
+          "I developed a home delivery system for ",
           {
             "link": "sberCreditCard",
-            "text": "Sberbank’s"
-          },
-          " system for delivering credit cards to customers’ homes."
+            "text": "Sberbank’s credit cards"
+          }
         ]
       },
       "details": [
@@ -228,9 +487,9 @@
             }
           ],
           "en": [
-            "Moved the system’s core components to Sberbank’s new internal engine for rendering dynamic UI forms, shortening development time for new forms by ",
+            "Migrated core components of the application to Sberbank’s new in-house engine for rendering dynamic UI forms, reducing development time for new forms by ",
             {
-              "strong": "about two months"
+              "strong": "~2 months"
             }
           ]
         },
@@ -242,9 +501,9 @@
             }
           ],
           "en": [
-            "Introduced end-to-end automated tests with Cucumber, increasing regression test coverage ",
+            "Implemented automated end-to-end tests using Cucumber, increasing regression test coverage by ",
             {
-              "strong": "by 20%"
+              "strong": "20%"
             }
           ]
         },
@@ -257,11 +516,11 @@
             " для автоматизации создания документов клиентов"
           ],
           "en": [
-            "Integrated dynamic reporting with ",
+            "Integrated ",
             {
-              "em": "Jasper Reports"
+              "em": "JasperReports"
             },
-            " to automate the creation of customer documents"
+            " to automate the generation of personalized customer documents"
           ]
         }
       ],
@@ -269,20 +528,32 @@
         "Java",
         "Spring Boot",
         "Oracle Database",
-        "Jasper Reports",
+        {
+          "ru": "Jasper Reports",
+          "en": "JasperReports"
+        },
         "Docker",
-        "K8S",
+        {
+          "ru": "K8S",
+          "en": "Kubernetes"
+        },
         "Istio",
         "Jetty",
         "TestNG",
         "Cucumber",
-        "RESTful WebServices"
+        {
+          "ru": "RESTful WebServices",
+          "en": "REST APIs"
+        }
       ]
     },
     {
       "id": "epam",
-      "name": "EPAM Systems Inc.",
-      "url": "https://www.epam-group.ru/",
+      "name": {
+        "ru": "EPAM Systems Inc.",
+        "en": "EPAM Systems"
+      },
+      "url": "https://www.epam.com/",
       "image": "company-epam.png",
       "start": {
         "value": "2020-10",
@@ -302,48 +573,50 @@
         "ru": "Информационные технологии, системная интеграция, интернет",
         "en": "Information technology, systems integration, internet"
       },
-      "role": "Middle Java Developer",
+      "role": {
+        "ru": "Middle Java Developer",
+        "en": "Java Software Engineer"
+      },
       "description": {
         "ru": [
           "Разрабатывал микросервисы миграции данных для ",
           {
             "link": "ebscoLibraries",
-            "text": "EBSCO (отдел по работе с академическими библиотеками)"
-          }
+            "text": "EBSCO"
+          },
+          " (отдел по работе с академическими библиотеками)"
         ],
         "en": [
           "I developed data migration microservices for ",
           {
             "link": "ebscoLibraries",
-            "text": "EBSCO’s academic libraries division"
-          },
-          "."
+            "text": "EBSCO’s Academic Libraries department"
+          }
         ]
       },
       "details": [
         {
           "ru": [
-            "Разработал ",
+            "Разработал микросервис для преобразования ",
             {
               "link": "ebscoAccount",
-              "text": "микросервис для преобразования пользовательских данных в новый формат"
+              "text": "пользовательских данных"
             },
-            ", уменьшив затраты на ручную миграцию примерно на ",
+            " в новый формат, уменьшив затраты на ручную миграцию ",
             {
-              "strong": "6 месяцев"
+              "strong": "примерно на 6 месяцев"
             }
           ],
           "en": [
-            "Built ",
+            "Built a microservice to convert legacy ",
             {
               "link": "ebscoAccount",
-              "text": "a microservice to convert user data to a new format"
+              "text": "user data"
             },
-            ", saving about ",
+            " into a new format, saving approximately ",
             {
-              "strong": "six months"
-            },
-            " of manual migration work"
+              "strong": "6 months of manual work"
+            }
           ]
         },
         {
@@ -354,9 +627,9 @@
             }
           ],
           "en": [
-            "Set up LocalStack to run AWS services locally, shortening integration testing by about ",
+            "Set up LocalStack for local emulation of AWS services, reducing integration testing time by ",
             {
-              "strong": "two months"
+              "strong": "~2 months"
             }
           ]
         },
@@ -369,7 +642,7 @@
             " в период пиковой нагрузки"
           ],
           "en": [
-            "Ran load tests with JMeter to identify bottlenecks. Increased peak microservice throughput ",
+            "Conducted performance and load testing with Apache JMeter, identified bottlenecks and increased peak throughput ",
             {
               "strong": "from 1,000 to 2,500 events per second"
             }
@@ -384,13 +657,22 @@
         "CI/CD",
         "Docker",
         "Istio",
-        "JMeter",
-        "RESTful WebServices"
+        {
+          "ru": "JMeter",
+          "en": "Apache JMeter"
+        },
+        {
+          "ru": "RESTful WebServices",
+          "en": "REST APIs"
+        }
       ]
     },
     {
       "id": "netcracker",
-      "name": "NetCracker Technology Corp.",
+      "name": {
+        "ru": "NetCracker Technology Corp.",
+        "en": "Netcracker Technology"
+      },
       "url": "https://www.netcracker.com/",
       "image": "company-netcracker.png",
       "start": {
@@ -411,7 +693,10 @@
         "ru": "Информационные технологии, системная интеграция, интернет · Разработка программного обеспечения",
         "en": "Information technology, systems integration, internet · Software development"
       },
-      "role": "Junior Java Developer",
+      "role": {
+        "ru": "Junior Java Developer",
+        "en": "Junior Java Software Engineer"
+      },
       "description": {
         "ru": [
           "Разрабатывал систему обработки и передачи данных для английского телеком оператора ",
@@ -421,12 +706,11 @@
           }
         ],
         "en": [
-          "I developed a data processing and transmission system for the British telecom operator ",
+          "I developed a data processing and transfer system for UK telecommunications provider ",
           {
             "link": "o2uk",
-            "text": "O2UK"
-          },
-          "."
+            "text": "O2"
+          }
         ]
       },
       "details": [
@@ -439,28 +723,29 @@
             " пользователей в службу поддержки"
           ],
           "en": [
-            "Built and deployed a RESTful API to handle more than ",
+            "Designed and implemented a RESTful API to handle ",
             {
-              "strong": "1,500 daily customer support requests"
-            }
+              "strong": "1,500+ customer support requests per day"
+            },
+            ", streamlining customer service workflows"
           ]
         },
         {
           "ru": [
-            "Разработал API для ",
+            "Разработал API для интеграции с ",
             {
               "link": "o2Shop",
-              "text": "интеграции с витриной"
+              "text": "витриной"
             },
             ", повысив скорость отображения каталога товаров"
           ],
           "en": [
-            "Developed an API to ",
+            "Developed an API for ",
             {
               "link": "o2Shop",
-              "text": "integrate the storefront"
+              "text": "online storefront"
             },
-            ", speeding up product catalogue display"
+            " integration, reducing product catalog load times"
           ]
         },
         {
@@ -471,9 +756,9 @@
             }
           ],
           "en": [
-            "Configured and optimized full-text search with Apache Lucene, cutting search response times ",
+            "Configured and optimized full-text search using Apache Lucene, reducing search response time ",
             {
-              "strong": "from 2 seconds to 0.5 seconds"
+              "strong": "from 2 seconds to 500 ms"
             }
           ]
         }
@@ -486,8 +771,14 @@
         "Docker",
         "Hystrix",
         "Apache Camel",
-        "Lucene",
-        "RESTful WebServices"
+        {
+          "ru": "Lucene",
+          "en": "Apache Lucene"
+        },
+        {
+          "ru": "RESTful WebServices",
+          "en": "REST APIs"
+        }
       ]
     }
   ]

@@ -6,7 +6,7 @@
   },
   "hh": {
     "label": "hh.ru",
-    "url": "https://saratov.hh.ru/resume/7dce73d2ff057c39b80039ed1f6f7a6767324c",
+    "url": "https://hh.ru/resume/7dce73d2ff057c39b80039ed1f6f7a6767324c",
     "icon": "hh"
   },
   "github": {
@@ -105,11 +105,20 @@
   "umnikAnnouncement": {
     "url": "https://vk.com/wall-30668616_2645"
   },
-  "educationRepositories": {
-    "url": "https://github.com/selutin99?tab=repositories"
+  "teaching": {
+    "url": "https://stepik.org/users/30316461/teach"
   },
-  "alfaBank": {
-    "url": "https://alfabank.ru/"
+  "sellerApi": {
+    "url": "https://api.sellers.mvideo.ru/"
+  },
+  "omniNet": {
+    "url": "https://omni-net.sellers.mvideo.ru/"
+  },
+  "mirakl": {
+    "url": "https://developer.mirakl.com/"
+  },
+  "alfaBrokerage": {
+    "url": "https://alfabank.ru/corporate/investments/"
   },
   "sberCreditCard": {
     "url": "https://www.sberbank.com/ru/person/bank_cards/credit_cards/credit_sberkarta"
@@ -124,7 +133,7 @@
     "url": "https://www.o2.co.uk/"
   },
   "o2Shop": {
-    "url": "https://www.o2.co.uk/shop/phones?cnd=new"
+    "url": "https://www.o2.co.uk/shop"
   },
   "sstu": {
     "url": "https://www.sstu.ru/",

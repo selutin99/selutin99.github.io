@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { renderFile } from "pug";
 import { src } from "./paths";
 import { profilePageJson } from "./seo";
+import { experienceYears, jobPeriod } from "../src/shared/experience";
 import type { Language } from "../src/shared/language";
 
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
@@ -48,6 +49,13 @@ export function renderPages(base?: URL) {
   const pages = [];
   const siteData = readData("site");
   const linkData = readData("links");
+  const career = readData("career") as {
+    jobs: { start: { value: string }; end?: { value: string } }[];
+  };
+  const periods = career.jobs.map(({ start, end }) =>
+    jobPeriod(start.value, end?.value),
+  );
+  const experience = { periods, years: experienceYears(periods) };
   for (const { id: language } of languages) {
     const site = localize(siteData, language) as {
       name: string;
@@ -67,8 +75,9 @@ export function renderPages(base?: URL) {
       const pageUrl = (target: Language) => publicUrl(pathFor(target));
       const languageUrl = (target: Language) =>
         prefix + pathFor(target) + "?lang=" + target;
+      const dataName = page.id === "index" ? "home" : page.id;
       const content = localize(
-        readData(page.id === "index" ? "home" : page.id),
+        dataName === "career" ? career : readData(dataName),
         language,
       );
       let profileJson: string | undefined;
@@ -100,6 +109,7 @@ export function renderPages(base?: URL) {
         pageUrl,
         entryUrl: base?.href ?? prefix + "./",
         profileJson,
+        experience,
         assets: prefix + "assets/",
         content,
       });

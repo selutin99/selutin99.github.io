@@ -21,6 +21,22 @@
   },
   {
     "label": {
+      "ru": "Go-стек",
+      "en": "Go stack"
+    },
+    "icon": "code",
+    "technologies": [
+      "Go",
+      "pgx",
+      "golang-migrate",
+      "franz-go",
+      "go-redis",
+      "kin-openapi",
+      "zerolog"
+    ]
+  },
+  {
+    "label": {
       "ru": "СУБД и SQL",
       "en": "DBMS & SQL"
     },

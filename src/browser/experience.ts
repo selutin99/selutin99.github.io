@@ -1,33 +1,36 @@
 import {
   formatDuration,
-  monthIndex,
+  experienceYears,
+  jobPeriod,
   monthsWorked,
   type Period,
 } from "../shared/experience";
 
 const language = document.documentElement.lang;
 const jobs = document.querySelectorAll<HTMLElement>(".jobs > li");
+const years = document.querySelector<HTMLElement>("[data-experience-years]");
+const periods: Period[] = years
+  ? JSON.parse(years.dataset.experienceYears!)
+  : Array.from(jobs, (job) => {
+      const [from, through] = job.querySelectorAll<HTMLTimeElement>("time");
+      return jobPeriod(from.dateTime, through?.dateTime);
+    });
 let timer: number;
 
 function refresh() {
   const today = new Date();
-  const currentMonth = today.getFullYear() * 12 + today.getMonth();
-  const periods: Period[] = [];
-  for (const job of jobs) {
-    const [from, through] = job.querySelectorAll<HTMLTimeElement>("time");
-    const start = monthIndex(from.dateTime);
-    const end = through
-      ? Math.min(currentMonth, monthIndex(through.dateTime))
-      : currentMonth;
-    const period = { start, end };
-    periods.push(period);
+  if (years) years.textContent = String(experienceYears(periods, today));
+  jobs.forEach((job, index) => {
     const length = job.querySelector(".job-length");
     if (length)
-      length.textContent = formatDuration(monthsWorked([period]), language);
-  }
+      length.textContent = formatDuration(
+        monthsWorked([periods[index]], today),
+        language,
+      );
+  });
   const total = document.querySelector<HTMLElement>("#experience-total");
   if (total) {
-    total.textContent = formatDuration(monthsWorked(periods), language);
+    total.textContent = formatDuration(monthsWorked(periods, today), language);
     total.hidden = false;
   }
   const tomorrow = new Date(
