@@ -1,4 +1,4 @@
-import type { Language } from "../src/shared/language";
+import { pagePath, type Language } from "../src/shared/language";
 
 interface Person {
   name: string;
@@ -43,7 +43,7 @@ export function sitemapXml(
   pages: ReadonlyArray<{ filename: string }>,
 ) {
   const entries = pages.map(({ filename }) => {
-    const url = new URL(filename, base).href
+    const url = new URL(pagePath(filename), base).href
       .replaceAll("&", "&amp;")
       .replaceAll("<", "&lt;")
       .replaceAll(">", "&gt;");

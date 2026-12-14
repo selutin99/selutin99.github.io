@@ -22,7 +22,7 @@ Run `npm run test:performance` to build the site and test both language versions
 
 GitHub Actions deploys the site to [selutin99.github.io](https://selutin99.github.io/) after every push to `main`. The `cd.yml` workflow runs the checks defined in `ci.yml` and deploys the verified build from `dist/` to GitHub Pages. You can also start a deployment manually from the Actions tab.
 
-The build adds absolute `canonical` and `hreflang` URLs and lists the [sitemap](https://selutin99.github.io/sitemap.xml) in `robots.txt`
+The build adds absolute `canonical` and `hreflang` URLs and lists the [sitemap](https://selutin99.github.io/sitemap.xml) in `robots.txt`. The Russian homepage is at `/` and the English homepage is at `/en/` regardless of browser language. The language switcher links directly to the translated page. Old `index.html` URLs, `?lang=` links and section bookmarks still work.
 
 ## Where to make changes
 
@@ -30,6 +30,6 @@ The build adds absolute `canonical` and `hreflang` URLs and lists the [sitemap](
 - `src/templates/` — layout, components and page templates
 - `public/assets/icons.svg` — shared icon set. Pages reference icons with the SVG `use` element
 - `src/styles/` — shared styles, component styles and page-specific styles
-- `src/browser/` — browser behaviour. The logic for selecting the language and calculating work experience is in `src/shared/`, with tests in `test/`
+- `src/browser/` — browser behaviour. URL helpers and work experience calculations are in `src/shared/`, with tests in `test/`
 - `public/assets/` — images and local fonts. The build copies them to `dist/assets/`
 - `scripts/` — build tools, development server and link checker

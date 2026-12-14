@@ -1,7 +1,7 @@
 mixin pageMenu(variant, label)
   nav.menu(class=variant aria-label=label)
     each item in site.pages
-      a(href=item.id + ".html" data-site-link aria-current=item.id === page.id ? "page" : null)
+      a(href=pagePath(item.id + ".html") data-site-link aria-current=item.id === page.id ? "page" : null)
         +icon(item.icon)
         span= item.label
 

@@ -15,12 +15,13 @@ try {
     for (const language of ["ru", "en"]) {
       const prefix = language === "en" ? "en/" : "";
       const url = new URL(
-        prefix + "index.html",
+        prefix || "./",
         new URL(origin.endsWith("/") ? origin : origin + "/"),
       );
       const context = await browser.newContext({
         viewport: { width: 390, height: 844 },
-        locale: language,
+        // The URL must win even when the browser prefers the other language.
+        locale: language === "ru" ? "en-US" : "ru-RU",
         serviceWorkers: "block",
       });
       try {
@@ -38,6 +39,8 @@ try {
         });
         await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
         assert.equal((await page.goto(url.href))?.status(), 200);
+        assert.equal(page.url(), url.href);
+        assert.equal(await page.locator("html").getAttribute("lang"), language);
         await page.waitForFunction(
           () =>
             performance.getEntriesByName("first-contentful-paint").length > 0,

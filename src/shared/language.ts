@@ -1,15 +1,7 @@
 export type Language = "ru" | "en";
 
-export function preferredLanguage(
-  explicit: string | null,
-  preferences: readonly string[],
-): Language {
-  if (explicit === "ru" || explicit === "en") return explicit;
-  for (const tag of preferences) {
-    const language = tag.split("-")[0].toLowerCase();
-    if (language === "ru" || language === "en") return language;
-  }
-  return "en";
+export function pagePath(filename: string): string {
+  return filename.replace(/(^|\/)index\.html$/, "$1") || "./";
 }
 
 const legacySections: Record<string, string> = {
@@ -19,6 +11,23 @@ const legacySections: Record<string, string> = {
   "career.html#tech-title": "technologies.html",
 };
 
-export function legacyPage(filename: string, hash: string): string | undefined {
-  return legacySections[filename + hash];
+export function legacyDestination(
+  current: URL,
+  language: string,
+): URL | undefined {
+  const filename = current.pathname.split("/").pop() || "index.html";
+  const section = legacySections[filename + current.hash];
+  const requested = current.searchParams.get("lang");
+  const explicit = requested === "ru" || requested === "en";
+  if (!section && !explicit && !current.pathname.endsWith("/index.html"))
+    return;
+
+  let prefix = "";
+  if (explicit && requested !== language)
+    prefix = requested === "en" ? "en/" : "../";
+  const next = new URL(pagePath(prefix + (section ?? filename)), current);
+  next.search = current.search;
+  if (explicit) next.searchParams.delete("lang");
+  if (!section) next.hash = current.hash;
+  return next;
 }
