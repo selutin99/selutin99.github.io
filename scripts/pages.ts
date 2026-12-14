@@ -4,7 +4,7 @@ import { renderFile } from "pug";
 import { src } from "./paths";
 import { profilePageJson } from "./seo";
 import { experienceYears, jobPeriod } from "../src/shared/experience";
-import type { Language } from "../src/shared/language";
+import { pagePath, type Language } from "../src/shared/language";
 
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 interface Page {
@@ -67,14 +67,14 @@ export function renderPages(base?: URL) {
     >;
     const prefix = language === "en" ? "../" : "";
     const publicUrl = (path: string) =>
-      base ? new URL(path, base).href : prefix + path;
+      base ? new URL(pagePath(path), base).href : pagePath(prefix + path);
     for (const page of site.pages) {
       const pathFor = (target: Language) =>
         (target === "en" ? "en/" : "") + page.id + ".html";
       const filename = pathFor(language);
       const pageUrl = (target: Language) => publicUrl(pathFor(target));
       const languageUrl = (target: Language) =>
-        prefix + pathFor(target) + "?lang=" + target;
+        pagePath(prefix + pathFor(target));
       const dataName = page.id === "index" ? "home" : page.id;
       const content = localize(
         dataName === "career" ? career : readData(dataName),
@@ -106,8 +106,8 @@ export function renderPages(base?: URL) {
         language,
         languages,
         languageUrl,
+        pagePath,
         pageUrl,
-        entryUrl: base?.href ?? prefix + "./",
         profileJson,
         experience,
         assets: prefix + "assets/",
